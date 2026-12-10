@@ -1,0 +1,135 @@
+[
+  {
+    "section": "metric-radius",
+    "theorem": "TruncatedSquare.Proof.IndependentGeneral.rectangleRadiusSingleton",
+    "solution": "SolutionBroadcastGeneral.lean",
+    "challenge": "verification-fixtures/ChallengeBroadcastGeneral.lean",
+    "packet": "broadcast-general"
+  },
+  {
+    "section": "clipped-capacity",
+    "theorem": "TruncatedSquare.Proof.IndependentGeneral.rectangleShellAndBallCounts",
+    "solution": "SolutionBroadcastGeneral.lean",
+    "challenge": "verification-fixtures/ChallengeBroadcastGeneral.lean",
+    "packet": "broadcast-general"
+  },
+  {
+    "section": "clipped-capacity",
+    "theorem": "TruncatedSquare.Proof.IndependentGeneral.clippedReceptionCapacity",
+    "solution": "SolutionBroadcastGeneral.lean",
+    "challenge": "verification-fixtures/ChallengeBroadcastGeneral.lean",
+    "packet": "broadcast-general"
+  },
+  {
+    "section": "periodic-witnesses",
+    "theorem": "TruncatedSquare.Proof.IndependentGeneral.periodicFourTwo",
+    "solution": "SolutionBroadcastGeneral.lean",
+    "challenge": "verification-fixtures/ChallengeBroadcastGeneral.lean",
+    "packet": "broadcast-general"
+  },
+  {
+    "section": "periodic-witnesses",
+    "theorem": "TruncatedSquare.Proof.IndependentGeneral.periodicFourThree",
+    "solution": "SolutionBroadcastGeneral.lean",
+    "challenge": "verification-fixtures/ChallengeBroadcastGeneral.lean",
+    "packet": "broadcast-general"
+  },
+  {
+    "section": "periodic-witnesses",
+    "theorem": "TruncatedSquare.Proof.IndependentGeneral.periodicFourFour",
+    "solution": "SolutionBroadcastGeneral.lean",
+    "challenge": "verification-fixtures/ChallengeBroadcastGeneral.lean",
+    "packet": "broadcast-general"
+  },
+  {
+    "section": "exact-density-two-two",
+    "theorem": "TruncatedSquare.Proof.IndependentGeneral.DensityTwoTwo",
+    "solution": "SolutionBroadcastGeneral.lean",
+    "challenge": "verification-fixtures/ChallengeBroadcastGeneral.lean",
+    "packet": "broadcast-general"
+  },
+  {
+    "section": "rectangle-transfers",
+    "theorem": "TruncatedSquare.Proof.IndependentGeneral.rectangleTwoOneUpper",
+    "solution": "SolutionBroadcastGeneral.lean",
+    "challenge": "verification-fixtures/ChallengeBroadcastGeneral.lean",
+    "packet": "broadcast-general"
+  },
+  {
+    "section": "rectangle-transfers",
+    "theorem": "TruncatedSquare.Proof.IndependentGeneral.rectangleThreeOneUpper",
+    "solution": "SolutionBroadcastGeneral.lean",
+    "challenge": "verification-fixtures/ChallengeBroadcastGeneral.lean",
+    "packet": "broadcast-general"
+  },
+  {
+    "section": "rectangle-transfers",
+    "theorem": "TruncatedSquare.Proof.IndependentGeneral.rectangleThreeTwoUpper",
+    "solution": "SolutionBroadcastGeneral.lean",
+    "challenge": "verification-fixtures/ChallengeBroadcastGeneral.lean",
+    "packet": "broadcast-general"
+  },
+  {
+    "section": "rectangle-transfers",
+    "theorem": "TruncatedSquare.Proof.IndependentGeneral.rectangleFourOneUpper",
+    "solution": "SolutionBroadcastGeneral.lean",
+    "challenge": "verification-fixtures/ChallengeBroadcastGeneral.lean",
+    "packet": "broadcast-general"
+  },
+  {
+    "section": "infinite-capacity",
+    "theorem": "TruncatedSquare.Proof.IndependentGeneral.infiniteDensityBounds",
+    "solution": "SolutionBroadcastGeneral.lean",
+    "challenge": "verification-fixtures/ChallengeBroadcastGeneral.lean",
+    "packet": "broadcast-general"
+  },
+  {
+    "section": "finite-feasibility",
+    "theorem": "TruncatedSquare.Proof.IndependentGeneral.finiteRectangleFeasibility",
+    "solution": "SolutionBroadcastGeneral.lean",
+    "challenge": "verification-fixtures/ChallengeBroadcastGeneral.lean",
+    "packet": "broadcast-general"
+  },
+  {
+    "section": "infinite-capacity",
+    "theorem": "TruncatedSquare.Proof.IndependentGeneral.infiniteCapacityFeasibility",
+    "solution": "SolutionBroadcastGeneral.lean",
+    "challenge": "verification-fixtures/ChallengeBroadcastGeneral.lean",
+    "packet": "broadcast-general"
+  },
+  {
+    "section": "exact-density-four-one",
+    "theorem": "TruncatedSquare.Proof.DensityFourOneSpec.main",
+    "solution": "DensityFourOneSpec.lean",
+    "challenge": "verification-fixtures/ChallengeDensityFourOneDef.lean",
+    "packet": "density-four-one"
+  },
+  {
+    "section": "exact-density-three-one",
+    "theorem": "TruncatedSquare.DensityThreeOneSpec.main",
+    "solution": "SolutionDensityThreeOne.lean",
+    "challenge": "verification-fixtures/ChallengeDensityThreeOne.lean",
+    "packet": "density-three-one"
+  },
+  {
+    "section": "exact-density-three-two",
+    "theorem": "TruncatedSquare.DensityThreeTwoSpec.main",
+    "solution": "SolutionDensityThreeTwo.lean",
+    "challenge": "verification-fixtures/ChallengeDensityThreeTwo.lean",
+    "packet": "density-three-two"
+  },
+  {
+    "section": "integer-demand-period",
+    "theorem": "IntegerDemand.Proof.DemandSpec.main",
+    "solution": "SolutionDemandQ.lean",
+    "challenge": "verification-fixtures/ChallengeDemandQ.lean",
+    "packet": "integer-demand-general"
+  },
+  {
+    "section": "integer-dual-bound",
+    "theorem": "IntegerDemand.Spec.RECT2",
+    "solution": "RectSpec.lean",
+    "challenge": "verification-fixtures/ChallengeRect2.lean",
+    "packet": "integer-demand-two"
+  }
+]

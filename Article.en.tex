@@ -1,0 +1,532 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\AtBeginDocument{\DeclareFontShape{T1}{lmr}{m}{n}{<-10> ec-lmr10 <10-12> ec-lmr10 <12-> ec-lmr12}{}}
+\usepackage[margin=23mm,top=20mm,bottom=20mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\DeclareMathSizes{12}{12}{9}{7}
+\DeclareMathSizes{10}{10}{8}{8}
+\DeclareMathSizes{11}{11}{8}{8}
+\DeclareMathSizes{10.95}{10.95}{8}{8}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}\linespread{1.02}
+\setlength{\emergencystretch}{3em}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\raggedbottom
+\theoremstyle{definition}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\pos}[1]{(#1)_+}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\ball}{B}
+\title{Exact Broadcast Densities and Integer-Demand Domination Bounds on Grid Graphs}
+\author{Timur Bakhodirkhodzhaev}
+\date{10 December 2026}
+\hypersetup{pdftitle={Exact Broadcast Densities and Integer-Demand Domination Bounds on Grid Graphs},pdfauthor={Timur Bakhodirkhodzhaev},pdfkeywords={broadcast domination; truncated square tiling; integer domination; density; grid graphs; rational packing; formal verification},pdfsubject={DOI: 10.5281/zenodo.25020020; Combinatorics; graph theory; MSC2020 05C69, 05C12, 05C63, 05C72}}
+\begin{document}
+\begin{center}\vspace*{-3mm}
+{\fontsize{21}{25}\selectfont\bfseries
+Exact Broadcast Densities and\\
+Integer-Demand Domination Bounds\\
+on Grid Graphs\par}
+\vspace{2mm}{\normalsize Timur Bakhodirkhodzhaev\par}
+\vspace{1mm}{\normalsize\href{https://orcid.org/0009-0009-0068-8582}{\underline{ORCID: 0009-0009-0068-8582}}\par}
+\vspace{1mm}{\small 10 December 2026\quad\href{https://doi.org/10.5281/zenodo.25020020}{\underline{DOI}}\par}
+\end{center}\vspace{1mm}
+\par\smallskip\begingroup\leftskip=4mm\rightskip=4mm plus 1.5em\relax\fontsize{11}{13.5}\selectfont\noindent{\fontsize{12}{14}\selectfont\bfseries Abstract}\par\smallskip\noindent
+We study two local covering problems on grid graphs. For binary $(t,r)$ broadcasts on the truncated square tiling, we establish the unrestricted optimal densities $1/2$, $1/8$, $1/6$, and $1/16$ for parameter pairs $(2,2)$, $(3,1)$, $(3,2)$, and $(4,1)$, respectively. The lower bounds use square-cell obstructions, spatially cancelling corner inequalities, directed credits, and a capacitated Hall argument with four finite contradiction certificates. We also obtain an exact rectangular radius formula, clipped reception bounds, finite boundary transfers, and feasibility criteria for arbitrary positive strength and demand. Three previously proposed periodic constructions are verified explicitly. \par
+For integer-weight domination on Cartesian products of paths, a boundary-corrected rational packing strengthens a published fractional lower bound and yields strict improvement after rounding on sufficiently large rectangles. For each fixed rectangle we prove an eventually affine law in the integer demand along every optimal fractional denominator. The two graph models are distinct; their common theme is the use of local reception constraints and boundary geometry to control covering mass. The results are accompanied by formal proofs and exact finite certificates.
+\par\smallskip\par\endgroup\smallskip
+
+\begingroup\renewcommand{\thefootnote}{}\footnotetext{\normalfont \textbf{Keywords:} broadcast domination; truncated square tiling; integer domination; density; grid graphs; rational packing; formal verification. \par\textbf{MSC2020:} 05C69 (primary); 05C12, 05C63, 05C72 (secondary).}\endgroup
+
+\section{Introduction}
+Broadcast domination extends ordinary graph domination by allowing a transmitter to contribute a signal decreasing with graph distance. Cervantes and Harris \cite{CH2026} study this parameter on the truncated square tiling, including open questions on infinite density, finite rectangular bounds, and periodic constructions. The usual volume bound is often inadequate: overlapping signals and local constraints can force a strictly greater density. Clipped reception bounds were developed for other grids by Shlomi \cite{Shlomi}; we use that principle with the exact geometry of the truncated square tiling. Related distance domination constructions on octagonal grids appear in Carevi\'c \cite{Carevic}, and square-grid eccentricity formulas are considered in \cite{Naeem}.
+
+Integer-demand domination on Cartesian path grids is a separate model. Here vertices carry nonnegative integer weights, with a threshold on the sum in each closed neighborhood. Earlier work includes Hare's integer and fractional domination studies \cite{Hare1990,Hare1994}, Kuan's thesis \cite{Kuan}, and the fixed-width questions of Lee and Liu \cite{LeeLiu}. The parameter is not ordinary two-domination, Roman domination or double domination; see \cite{Bonomo} for distinctions. We obtain a uniform lower bound by a two-axis rational packing, then establish eventual periodicity of the excess over the optimal fractional slope for fixed rectangles.
+
+The principal contributions in the first model are exact unrestricted density arguments and the rectangular and boundary-sensitive estimates below. Previously published or proposed upper constructions are explicitly attributed; their verification is not a claim of new constructions. The fractional comparison in the second model is specifically with the accessible bound in \cite{Hare1994}. No worldwide priority assertion is made for the earlier integer-demand literature.
+
+\section{Geometry and density conventions}\label{sec:geometry}
+Let $H$ have vertices $(x,y,i)$ with $(x,y)\in\Z^2$ and $i\in\{0,1,2,3\}$, denoted N, E, S, W. Let
+\[
+ e_0=(0,1),\quad e_1=(1,0),\quad e_2=(0,-1),\quad e_3=(-1,0).
+\]
+The four ports of each cell form a cycle in this order; port $i$ is joined to port $\bar i=i+2\bmod4$ of the cell displaced by $e_i$. This is the graph of vertices and edges of the $4.8.8$ tiling. Equivalently, embed each port at $3(x,y)+e_i$ and join distinct retained points at Chebyshev distance one.
+
+For $m,n\ge1$, let $H_{m,n}$ be the union of an $m$ by $n$ rectangle of octagonal faces. It is the induced port graph on cells $0\le x\le n$, $0\le y\le m$, retaining a port exactly when its bridge partner also has its cell in the box. Indeed, each coarse unit square contributes four bridges and four cycle turns; their endpoints and incident turns exhaust the face union. Interior cells have four ports, edge cells three, and corner cells two. Put
+\[
+ N=|V(H_{m,n})|=4mn+2m+2n,\qquad b=2(m+n+2).
+\]
+The number $b$ counts the outward ports omitted from the coarse box.
+
+For a graph $G$, positive integers $t,r$, and $T\subseteq V(G)$, the broadcast condition is
+\[
+ \sum_{v\in T}\pos{t-d_G(v,u)}\ge r\qquad(u\in V(G)).
+\]
+Write $\gamma_{t,r}(G)$ for the minimum cardinality of a feasible set when it exists. In the infinite graph the reception sum is finite at each vertex. The conventional range $1\le r\le t$ is that of \cite{CH2026}; our feasibility and capacity results also cover $r>t$.
+
+Let $A_\ell=[-\ell,\ell]^2\cap\Z^2$, $V_\ell=A_\ell\times\{0,1,2,3\}$, and $F_\ell$ the retained vertex set of the centered $2\ell$ by $2\ell$ octagonal-face rectangle. For $\ell\ge1$,
+\[
+ |V_\ell|=4(2\ell+1)^2,\quad |F_\ell|=16\ell^2+8\ell,\quad
+ F_\ell\subseteq V_\ell,\quad |V_\ell\setminus F_\ell|=8\ell+4.
+\]
+For every $T$, the two normalized counts differ by $O(1/\ell)$, uniformly in $T$. We define $\delta_{t,r}(H)$ as the infimum, over all feasible sets, of the lower limit of $|T\cap F_\ell|/|F_\ell|$. Thus, a density limit or periodicity is not required for a lower bound. If a periodic feasible set attains a lower bound, its ordinary density exists and attains this infimum.
+
+\section{Exact metric and rectangular radius}\label{metric-radius}
+Write $c(i,j)=\min((i-j)\bmod4,(j-i)\bmod4)$ for cyclic port distance. Relative to the root $(0,0,\mathrm N)$, put $X=|x|$, $Y=|y|$; let $h,v$ be the signed horizontal and vertical directions when their respective coordinates are nonzero.
+\begin{lemma}[Exact port-graph distance]\label{lem:metric}
+The distance to $(x,y,a)$ is $c(0,a)$ when $X=Y=0$. Otherwise, it is
+\[
+ D(x,y,a)=
+ \begin{cases}
+ 3X+Y-2+c(0,h)+c(\bar h,a),&X>Y,\\
+ 3Y+X-2+c(0,v)+c(\bar v,a),&Y>X,\\
+ 4X-1+\min\{c(0,h)+c(\bar v,a),\\
+ \hspace{35mm}c(0,v)+c(\bar h,a)\},&X=Y>0 .
+ \end{cases}
+\]
+\end{lemma}
+\begin{proof}
+For $X>Y$, use a monotone crossing sequence starting and ending horizontally, inserting each of the $Y$ vertical steps between horizontal steps. There are $X+Y$ bridges, $X-Y-1$ consecutive pairs of same-direction crossings (cost two inside the intermediate cell), and $2Y$ turns (cost one). Add the initial and final port distances. The vertical-major case is symmetric. When $X=Y>0$, the sequence alternates strictly; either initial axis is possible and the smaller endpoint cost is chosen. These walks attain $D$.
+
+For the converse, $D=0$ at the root and changes by at most one along every edge. Cycle edges have this property since each endpoint cost is a cyclic distance, and a minimum of two such shifted functions is also 1-Lipschitz. For bridges, the verification reduces to a finite set of edge types as follows. If both endpoint cells have both absolute coordinates at least two, their coordinate signs agree; subtract the common sign vector from both cells. The edge, signs and major/equal cases are preserved, and both values of $D$ decrease by four. Repeat until one endpoint has smaller absolute coordinate at most one, the other at most two. If both absolute-coordinate gaps are at least two, both endpoints have the same strict major axis and sign. Subtract a step in that common major direction from both; both values decrease by three, the minor coordinate is unchanged, and the major axis remains strict. Repeat until one gap is at most one and the other at most two. Now both cells have absolute coordinates at most four. The finite edge check in the accompanying metric certificate checker enumerates the 324 retained points in this box and all 468 edges using the Chebyshev embedding; on every edge the displayed formula changes by at most one. These finite checks are also represented in the formal proof. The two reductions establish the property on every bridge. Summing along an arbitrary path proves its length is at least $D$.
+\end{proof}
+
+\begin{lemma}[Isometric rectangular retraction]\label{lem:retraction}
+The distance between any two retained vertices of $H_{m,n}$ equals their distance in $H$.
+\end{lemma}
+\begin{proof}
+Clamp the $x$ coordinate to $[0,n]$ and replace an outward horizontal port at the new boundary by its inward opposite. The endpoints of a cycle edge remain adjacent or collapse; a bridge in a collapsed horizontal interval collapses to the same inward port, while every other horizontal or vertical bridge is preserved. Apply the analogous $y$ clamp and outward vertical-port reversal. The composition fixes every retained vertex, maps every edge to an edge or a point, and takes values in $H_{m,n}$. Projecting any path proves the finite distance is no greater than the infinite distance; inclusion gives the opposite inequality.
+\end{proof}
+
+\begin{theorem}[Exact rectangular radius]\label{thm:radius}
+For $1\le m\le n$, put $A=\lceil n/2\rceil$ and $B=\lceil m/2\rceil$. Then
+\[
+ \operatorname{rad}(H_{m,n})=
+ \begin{cases}
+ 3A+B-(n\bmod2),& A>B,\\
+ 4A+\ind_{\{m,n\ {\rm even}\}},& A=B.
+ \end{cases}
+\]
+For $m>n$, exchange the dimensions. For every $t,r\ge1$ a one-tower broadcast exists if and only if $t\ge r+\operatorname{rad}(H_{m,n})$; equivalently the feasible minimum is one exactly at this threshold.
+\end{theorem}
+\begin{proof}
+Use Lemmas \ref{lem:metric}--\ref{lem:retraction}. Let the central cell be $(\lfloor n/2\rfloor,\lfloor m/2\rfloor)$, and denote absolute displacements from it by $a,b'$.
+
+Suppose $A>B$. Choose its E port when $n$ is odd and its N port when $n$ is even. For horizontal-major displacement $a=A$, the target is on the side; the terminal cost from the incoming horizontal port is at most one, and the initial cost is zero in the odd case and one in the even case. The metric gives $D\le3A+B-(n\bmod2)$. If $a<A$ and $a>b'$, the two endpoint costs total at most four, giving $D\le3(A-1)+B+2$. If $b'>a$ then $D\le4B+1$. If $a=b'>0$, one of the first directions has initial cost at most one and terminal cost at most two, giving $D\le4B+2$. All these estimates are within the claimed radius; the same-cell distance is at most two.
+
+Suppose $A=B$. When both dimensions are even, use any central port. For unequal displacements the bound is $4A+1$, while equal displacements strictly smaller than $A$ give at most $4A-1$. Equal maximal displacements reach a corner; one first axis has initial cost at most one, and the terminal cost is at most one. If at least one dimension is odd, $m$ is odd. Choose the N port toward the unique far vertical side. Equal maximal displacements permit a first vertical step with initial cost zero and terminal cost at most one, giving $4A$. Equal smaller displacements give at most $4A-1$. In the unequal case, a major displacement of $A$ reaches a side, so terminal cost is at most one and the bound is $3A+(A-1)-2+3=4A$; smaller displacements give no larger bound.
+
+For the lower bound, choose a far horizontal side at displacement $a\ge A$ and a far vertical side at $b'\ge B$ from an arbitrary starting cell. If $A>B$ and $b'\ge a$, the distance to the chosen corner is at least $2(a+b')-1\ge4A-1\ge3A+B$. If $a>b'$, choose the corner port perpendicular to the incoming major direction, with terminal cost one; the distance is at least $3a+b'-1$. For even $n$, if $a>A$, the bound already exceeds the required value. Otherwise, the horizontal coordinate is central and either far horizontal direction is available; choose one not equal to the initial port, giving initial cost at least one. This proves the claimed lower bound for $A>B$.
+
+If $A=B$, a far corner with $a+b'>2A$ has distance at least $2(a+b')-1\ge4A+1$. Otherwise, $a=b'=A$. An alternating walk of length $4A-1$ must have zero initial and terminal costs; at most one corner port permits this. Hence, some corner port is at distance at least $4A$. When both dimensions are even and the cell is central, choose a quadrant with one first direction opposite the initial port and the other perpendicular. A total endpoint cost at most one can reach at most one corner port, so the other has distance at least $4A+1$. This covers the remaining case.
+
+Finally, a single transmitter at $u$ supplies demand $r>0$ to all vertices exactly when $t\ge r+\max_v d(u,v)$. The graph is nonempty, so the empty set is infeasible.
+\end{proof}
+
+\section{Clipped reception and feasibility}\label{clipped-capacity}
+Let $B_s$ denote the cardinality of a closed radius-$s$ ball in $H$. Translation and quarter-turn symmetry make it independent of the root.
+\begin{lemma}[All-radius ball cardinality]\label{lem:ball}
+For $s\ge0$,
+\[
+ B_s=\left\lfloor\frac{4s^2+4s+5}{3}\right\rfloor.
+\]
+\end{lemma}
+\begin{proof}
+The formula also follows by summing the coordination sequence recorded in \cite{CH2026}, in the context of the coordination-sequence methods of Goodman-Strauss and Sloane \cite{GoodmanStraussSloane}. For completeness, Lemma \ref{lem:metric} gives an exact independent derivation. Set $C(z)=1+2z+z^2$. The origin cell contributes $C(z)$ to the shell generating function. For strict-major cells with minor magnitude $b'\ge0$ and gap $d\ge1$, the distance is $3d+4b'-2$ plus the endpoint costs; summing the four major directions and four terminal ports gives $C(z)^2$, and the minor coordinate has one sign at zero and two otherwise. The contribution is
+\[
+ \frac{C(z)^2 z(1+z^4)}{(1-z^3)(1-z^4)}.
+\]
+For equal magnitudes $b'\ge1$, in the two upward quadrants the minimal endpoint cost equals the cost from the incoming horizontal port to the terminal port, and in the two downward quadrants it equals one plus the cost from the incoming vertical port to the terminal port. This follows because distances from adjacent ports differ by at most one. Their contribution is $2(1+z)C(z)z^3/(1-z^4)$. Adding and simplifying gives
+\[
+ 1+\frac{3z+5z^2}{1-z^3}+
+ \frac{8z^3(1+z+z^2)}{(1-z^3)^2}.
+\]
+Thus shell sizes are $a_0=1$, $a_{3k}=8k$ for $k\ge1$, $a_{3k+1}=8k+3$, and $a_{3k+2}=8k+5$ for $k\ge0$. Summation yields $B_{3k}=12k^2+4k+1$, $B_{3k+1}=12k^2+12k+4$, and $B_{3k+2}=12k^2+20k+9$, equivalent to the claimed floor.
+\end{proof}
+
+For positive $t,r$ define the exact infinite capacity and the maximum finite capacity by
+\[
+ K(t,r)=\sum_{s=\max(0,t-r)}^{t-1}B_s,\qquad
+ K_G(t,r)=\max_{v\in V(G)}
+ \sum_{s=\max(0,t-r)}^{t-1}|\ball_s^G(v)|.
+\]
+\begin{theorem}[Clipped reception bounds]\label{thm:capacity}
+For all feasible positive parameters on $G=H_{m,n}$,
+\[
+ \gamma_{t,r}(G)\ge
+ \left\lceil\frac{rN}{K_G(t,r)}\right\rceil
+ \ge\left\lceil\frac{rN}{K(t,r)}\right\rceil .
+\]
+The infinite single-tower capacity $K$ is attained as a finite maximum when the rectangle contains an entire radius-$t-1$ ball, for example when both dimensions are at least $2t$. If $t,r>1$, the real bound $rN/K$ strictly exceeds $N/B_{t-1}$. Strict improvement of the rounded bounds is ensured by
+\[
+ N(rB_{t-1}-K)\ge K B_{t-1}.
+\]
+\end{theorem}
+\begin{proof}
+As in the clipping principle of \cite{Shlomi}, replacing each nonnegative signal $w$ by $\min(r,w)$ preserves the inequality that their sum is at least $r$: if a signal reaches $r$, that signal alone still suffices; otherwise nothing changes. The integer layer identity
+\[
+ \min\{r,\pos{t-d}\}
+ =\sum_{s=\max(0,t-r)}^{t-1}\ind_{\{d\le s\}}
+\]
+gives the capacities above. Double counting clipped signals over all receivers gives $rN\le K_G|T|\le K|T|$. The latter inequality follows from intrinsic distances and inclusion into the infinite graph. A full ball makes the capacity exact. For $t,r>1$ the last shell is nonempty and contributes one instead of $r$, so $K<rB_{t-1}$. The stated condition makes the real difference at least one, ensuring strictness after rounding. Without that condition strictness of ceilings need not follow.
+\end{proof}
+
+\subsection{Finite feasibility and a constructive upper bound}\label{finite-feasibility}
+Put $w(v,u)=\pos{t-d_G(v,u)}$ and $S(u)=\sum_{v\in V(G)}w(v,u)$. Let
+\[
+ L=\{v\in V(G): S(u)-w(v,u)\ge r\text{ for every }u\in V(G)\}.
+\]
+\begin{theorem}[Finite feasibility and tower removal]\label{thm:finite-feasibility}
+A finite broadcast exists exactly when $\min_u S(u)\ge r$. In that case, if $L=\varnothing$ then $\gamma_{t,r}(G)=N$. Otherwise, define
+$M=\max_{v\in L}|L\cap\ball_{2t-2}^G(v)|$. Then
+\[
+ \left\lceil\frac{rN}{K_G(t,r)}\right\rceil
+ \le \gamma_{t,r}(G)\le N-\left\lceil\frac{|L|}{M}\right\rceil .
+\]
+\end{theorem}
+\begin{proof}
+All vertices selected maximize every receiver's signal, proving feasibility. If no tower is individually removable, no feasible set can omit one. For nonempty $L$, take a maximal subset $R\subseteq L$ of mutual distance at least $2t-1$. Its radius-$t-1$ balls are disjoint, so removal of $R$ from the all-tower set loses at most one positive contribution at each receiver. The definition of $L$ guarantees coverage. Maximality gives $L\subseteq\bigcup_{v\in R}\ball_{2t-2}^G(v)$ and hence $|R|M\ge|L|$. The lower bound is Theorem \ref{thm:capacity}. This argument does not assume $r\le t$.
+\end{proof}
+
+\subsection{Infinite capacity}\label{infinite-capacity}
+\begin{theorem}[Unrestricted infinite capacity]\label{thm:infinite-capacity}
+On $H$, feasibility for positive $t,r$ is equivalent to
+$r\le\sum_{s=0}^{t-1}B_s$. For every feasible set,
+\[
+ \liminf_{\ell\to\infty}\frac{|T\cap F_\ell|}{|F_\ell|}
+ \ge\frac{r}{K(t,r)}.
+\]
+In particular $\delta_{t,1}\ge1/B_{t-1}$ for every $t\ge2$, proving the corresponding density lower bound in \cite[Conjecture 6.2]{CH2026}. For $t=2,r=1$ equality is attained at $1/4$. For feasible $t,r>1$ the real lower bound strictly improves the volume bound.
+\end{theorem}
+\begin{proof}
+Transitivity gives the same maximal reception $\sum_{s=0}^{t-1}B_s$ at each vertex, attained when all vertices are towers. Sum the clipped signal over $F_\ell$. Every contributing tower lies in $F_{\ell+t}$, since a path of length at most $t-1$ crosses at most that many coarse cell boundaries. Thus
+$r|F_\ell|\le K|T\cap F_{\ell+t}|$. The difference of window sizes is $O(\ell)$ for fixed $t$, and taking lower limits gives the displayed inequality without a periodicity hypothesis. For $(2,1)$, selecting all N ports supplies coverage: the E and W ports receive from their cell, and S from the N port below. This has density $1/4$, matching the bound. Strictness is as in Theorem \ref{thm:capacity}. At $t=1$ feasibility requires $r=1$ and the density is one.
+\end{proof}
+
+\section{Verified periodic upper constructions}\label{periodic-witnesses}
+For a lattice with basis $(w,0),(s,-h)$ in the upward-$y$ convention, use residue coordinates
+\[
+ j=(-y)\bmod h,\qquad
+ i=(x-s\lfloor-y/h\rfloor)\bmod w .
+\]
+A set of triples $(i,j,a)$ determines all selected ports. This is the convention obtained by reflecting the source's downward coordinate while retaining its named port identities. The periodic witnesses proposed in \cite[Figure 25]{CH2026} have the following parameters.
+\begin{theorem}[Verified periodic upper constructions]\label{thm:figures}
+There exist $(4,2)$, $(4,3)$, and $(4,4)$ broadcasts of densities $9/80$, $1/7$, and $1/6$, respectively.
+\end{theorem}
+\begin{proof}
+Use the masks in Appendix \ref{app:masks}, with the following exact data.
+\begin{center}
+\begin{tabular}{ccrrrr}
+\toprule
+$(t,r)$ & $(w,h,s)$ & towers & ports & min.\ signal & density\\
+\midrule
+$(4,2)$ & $(5,4,-1)$ & 9 & 80 & 2 & $9/80$\\
+$(4,3)$ & $(14,1,-4)$ & 8 & 56 & 3 & $1/7$\\
+$(4,4)$ & $(18,3,3)$ & 36 & 216 & 4 & $1/6$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For each of the $4wh$ representatives, enumerate distinct physical vertices in the closed radius-three ball by the port-neighbor rule in Section \ref{sec:geometry}. For each selected vertex add $4-d$, where $d$ is its first BFS layer. Equivalently sum the selected counts in the four nested closed balls. The finite minima in the table are obtained by this exact check and are certified by the formal witness proofs. The selection and reception are invariant under both period vectors, so every infinite receiver is covered; coincident residues in a ball are not identified as one physical tower. For density, complete fundamental tiles contribute exactly the stated mass, with only $O(\ell)$ cells in partial tiles at the edge of a large square; the same limit holds on $F_\ell$. These are verified upper constructions, not optimality assertions.
+\end{proof}
+
+\section{Four exact unrestricted densities}
+\subsection{Demand two at strength two}\label{exact-density-two-two}
+\begin{theorem}[Exact strength-two demand-two density]\label{thm:density22}
+$\delta_{2,2}(H)=1/2$.
+\end{theorem}
+\begin{proof}
+Each complete four-port cell must contain at least two towers. If there are none, each port can receive at most one unit from its bridge neighbor. If there is exactly one, its opposite port receives nothing from it and can again receive at most one external unit. Hence, every cell contains at least two towers. Selecting the opposite N and S ports of every cell suffices: a selected port supplies its own demand, and each other port receives one from each adjacent selected port. Full cell windows give the lower and upper density $1/2$; the face-window difference is negligible.
+\end{proof}
+
+\subsection{Strength three and demand one}\label{exact-density-three-one}
+\begin{theorem}[Exact strength-three demand-one density]\label{thm:density31}
+$\delta_{3,1}(H)=1/8$.
+\end{theorem}
+\begin{proof}
+A cell mask $m\in\{0,\ldots,15\}$ has one bit per port; let $k(m)$ be its population count. Radius-two coverage of the four center ports depends only on the center mask and its four cardinal neighbors. We use an integer corner-transfer certificate $F_i(m,n,e)$, with $i$ denoting a corner between directions $i$ and $i+1$. The certificate satisfies the two inequalities
+\begin{align}
+ 16k(m)+\sum_{i=0}^3 F_i(m,n_i,n_{i+1})&\ge8
+ \label{eq:star}\\
+ F_0(A,B,D)+F_1(B,C,A)+F_2(C,D,B)+F_3(D,A,C)&\le0 .
+ \label{eq:square}
+\end{align}
+The first is required for every center-feasible star $(m,n_0,\ldots,n_3)$, with indices modulo four. The second is required for every square of masks in bottom-left, top-left, top-right, bottom-right order.
+
+Here the finite table is part of the proof, not an approximate optimization claim. For its indexing, rotate all three masks by $-i$ and call the results $x,y,z$. Let $\sigma$ reflect bit $j$ to $1-j\bmod4$. Take the lexicographically smaller of $(x,y,z)$ and $(\sigma x,\sigma z,\sigma y)$. There are 2080 keys, in order of first occurrence in lexicographic enumeration of $(i,m,n,e)$. The accompanying integer table has 303 nonzero entries, each between $-7$ and $5$. The accompanying exact checker reconstructs radius-two balls using the physical embedding, evaluates all $16^5$ stars (1,041,680 feasible) and all $16^4$ squares, and verifies minimum left-hand star value 8 and maximum square sum 0. No linear-programming tolerance is used. The formal proof certifies the same universal finite inequalities.
+
+Sum \eqref{eq:star} over $A_\ell$. Every complete interior plaquette groups precisely four corner terms as in \eqref{eq:square}; remaining corner terms lie on $O(\ell)$ boundary plaquettes and are uniformly bounded. If $T_\ell$ counts towers in $V_\ell$, then
+\[
+ 16T_\ell\ge8(2\ell+1)^2-O(\ell).
+\]
+Dividing by $16\cdot4(2\ell+1)^2$ gives the lower limit at least $1/8$ for every broadcast. The matching construction, obtained from the known distance-two pattern in \cite{Carevic}, selects E at $(x,y)\equiv(0,1)\pmod2$ and N at $(1,0)\pmod2$. In the four representative cells, the nearest-tower distances in N,E,S,W order are $(2,2,2,2)$, $(1,0,1,2)$, $(0,1,2,1)$, $(2,2,1,1)$ for $(x,y)=(0,0),(0,1),(1,0),(1,1)$. These establish coverage and the density $2/16$. The face-window comparison completes the proof.
+\end{proof}
+
+\subsection{Strength three and demand two}\label{exact-density-three-two}
+\begin{theorem}[Exact strength-three demand-two density]\label{thm:density32}
+$\delta_{3,2}(H)=1/6$.
+\end{theorem}
+\begin{proof}
+Clip each individual signal at two. For an empty cell, let $f_i$ indicate a tower at the facing port of its neighbor in direction $i$, and let $a_i$ count towers at the two ports adjacent to that facing port. The clipped reception at port $i$ is
+\begin{equation}\label{eq:creditsignal}
+ 2f_i+a_i+f_{i-1}+f_{i+1}.
+\end{equation}
+The external endpoints within distance two are the bridge partner, its two cycle neighbors, and the bridge partners of the receiver's two cycle neighbors. The first is at distance one and the other four are distinct vertices at distance two. Internal endpoints are empty.
+
+Assign $f_i+s_i$ credits to the directed bridge into the empty cell, where
+$s_i=\ind_{\{f_i=0,\ a_i=2\}}$. If at least two facing indicators are one, there are at least two credits. If exactly one, say $f_i$, is one, let $j=i+2\bmod4$. Then $f_j=f_{j-1}=f_{j+1}=0$, so \eqref{eq:creditsignal} at port $j$ implies $a_j\ge2$ and a special credit. If none are one, all four $a_i$ equal two. Every empty cell receives at least two credits.
+
+A cell with $k$ towers sends $k$ facing credits. Special credits correspond to an unselected port with both cyclic neighbors selected; their maximum counts for $k=0,1,2,3,4$ are $0,0,2,1,0$. The total outgoing credit is at most $k+2(k-1)_+$. Each outgoing bridge slot has just one receiving slot. Write $N_\ell=(2\ell+1)^2$, $E_\ell$ for empty cells in $A_\ell$, and $T_\ell$ for towers in $V_\ell$. Incoming credits originate in $A_{\ell+1}$, whose additional $8(\ell+1)$ cells each emit at most ten credits. Thus
+\[
+ 2E_\ell\le\sum_{c\in A_\ell}\bigl(k(c)+2(k(c)-1)_+\bigr)+80(\ell+1).
+\]
+The pointwise identity $k+2(k-1)_++2=3k+2\ind_{\{k=0\}}$ yields
+$2N_\ell\le3T_\ell+80(\ell+1)$. Divide by $12N_\ell$ and take lower limits, giving density at least $1/6$. The normalized counts on $V_\ell$ and $F_\ell$ have the same lower limit by Section \ref{sec:geometry}.
+
+For the upper bound use \cite[Theorem 4.6]{CH2026}: select W,E,N,S at residues $y-x=0,2,3,5\pmod6$, respectively, and select none at residues 1 and 4. The following table gives the raw reception at the four ports, from distinct vertices at distances zero, one and two.
+\[
+ \begin{array}{c|rrrr}
+ y-x\bmod6&\mathrm N&\mathrm E&\mathrm S&\mathrm W\\\hline
+ 0&2&2&2&3\\1&3&2&3&2\\2&2&3&2&2\\
+ 3&3&2&2&2\\4&2&3&2&3\\5&2&2&3&2
+ \end{array}
+\]
+Every six consecutive cells along a row contain four towers, so density is $1/6$. This matches the unrestricted lower bound.
+\end{proof}
+
+\subsection{Strength four and demand one}\label{exact-density-four-one}
+\begin{theorem}[Exact strength-four demand-one density]\label{thm:density41}
+$\delta_{4,1}(H)=1/16$.
+\end{theorem}
+\begin{proof}
+First work on a rectangular even torus of periods at least 20. Write $P$ for its number of cells, $T$ for the number of towers, and $X$ for the set of N-port tower positions. Each radius-three ball contains 17 vertices: five of its own port type and four of each other type. The N projection of an N tower is the cross
+$K_0=\{(0,0),(\pm1,0),(0,\pm1)\}$. These finite incidence statements follow by the port-neighbor rule, or the exact radius-three checker in the accompanying certificates. At an N receiver $v$, let $a(v)$ count N towers and $b(v)$ other towers covering it; let
+\[
+ U=X+K_0,\qquad g(v)=a(v)+b(v)-\max(1,a(v)).
+\]
+Coverage implies $g(v)\ge0$. Summing gives $\sum a=5|X|$, $\sum b=4(T-|X|)$, and $\sum\max(1,a)=P+5|X|-|U|$. Therefore
+\begin{equation}\label{eq:hallidentity}
+ 4T-P=4|X|-|U|+\sum_v g(v).
+\end{equation}
+
+Connect distinct elements of $X$ if their crosses meet. Distinct connected components have disjoint cross unions. A strong edge (cell displacement of Manhattan length one or a unit diagonal) has overlap two. A component of $p$ towers containing such an edge has union size at most $5+4(p-1)-1=4p$, using a spanning tree containing that edge. In every component without strong edges, all edges are axial displacements of length two, so all centers share both coordinate parities. At most two crosses meet at any receiver: on the even torus the inverse cross has at most two points of a fixed pair of parities. Every intersection is an axial-edge midpoint, so for $e$ edges the union size is $5p-e$. Cyclic connected components have $e\ge p$ and no positive deficit. Only axial trees, including singletons, have deficit one. To make the right-hand side of \eqref{eq:hallidentity} nonnegative it suffices to assign each such tree a distinct integer token from the capacities $g(v)$.
+
+Lift an axial tree to the plane along its unique paths (each edge has a unique displacement). Choose its lowest-$y$, then rightmost, vertex as representative. It has no N tower at any of the eight strong displacements or at $(0,-2),(2,0)$ relative to it: a tower there would be in the same component, contradicting the absence of strong edges or the extremum choice. These ten forbidden displacements constitute its guard. Representatives of different components are at torus Manhattan distance greater than two.
+
+Allow a representative $z$ to receive one token at any point in
+\[
+ z+S_0,\qquad S_0=\{(-1,-2),(-1,0),(0,-1),(1,-2),(1,0)\},
+\]
+with $g(v)$ separate tokens available at $v$. If the capacitated Hall condition fails, choose an inclusion-minimal nonempty deficient subset $J$ of representatives. For any positive-capacity neighbor $v$, let $d$ be the number of adjacent representatives of $J$. Then $g(v)<d$; otherwise removing all $d$ of these representatives deletes at least $g(v)$ capacity, leaving a smaller deficient set (if no representative remains, the original set was not deficient).
+
+The inverse stencil is $\{(1,2),(1,0),(0,1),(-1,2),(-1,0)\}$. Since distinct representatives are at Manhattan distance greater than two, only the pairs $\{(-1,2),(1,0)\}$ and $\{(-1,0),(1,2)\}$ are possible at a shared receiver, and no triple is possible. Thus, every positive neighbor has $d=2,g(v)=1$. Regard each positive receiver as an edge, whose representatives differ by $(\pm2,\pm2)$. There are no duplicate edges. The resulting graph on $J$ is connected, since a deficient component would otherwise be a smaller deficient set. It has fewer edges than vertices, hence is a tree.
+
+Lift this tree along its unique paths and choose a highest-$y$ representative. Its only possible positive-capacity stencil points are $(-1,-2),(1,-2)$; any other positive point would force an upward neighbor, or would not be shareable at all. Each positive point is N-covered by its downward neighboring representative, so $a>0$ and $b=g=1$. At every other stencil point $g=0$, equivalent under coverage to $b\le1$ and the absence of simultaneous N and non-N coverage. The root and each indicated downward neighbor satisfy the ten-displacement guard.
+
+There are four possibilities for these two downward slots. The four local contradictions used here are explicitly finite certificate premises. Consider all 484 receivers in the $11$ by $11$ cell window with coordinates from $-5$ to $5$, and the 668 physical tower variables in the union of their radius-three balls. Put one positive coverage clause at each receiver, unit clauses for the root and neighbor guards, an exactly-one non-N condition at a positive point, and at every other stencil point an at-most-one non-N condition together with all pairwise exclusions between N and non-N towers. At-most-one is encoded by all negative pairs. No exterior tower is set to zero. The resulting four formulas have respectively 1125, 1077, 1077, 1029 clauses and each is contradictory: the accompanying certificate records reverse unit propagation (RUP) derivations of the empty clause, with respectively 5, 4, 4, 4 additions. The exact checker reconstructs the physical variables and all clauses; it checks each added clause by unit propagation under the negation of its literals, retaining previous clauses when deletion instructions occur. These contradictions also have formal certificate proofs. The construction imposes only necessary conditions on a true periodic cover, so the contradictions apply to the lifted root configuration.
+
+Consequently $J$ cannot exist. Hall's theorem assigns a token to every axial-tree component, and $\sum g\ge |U|-4|X|$. Equation \eqref{eq:hallidentity} yields $4T\ge P$, or density at least $1/16$ on the torus.
+
+For an arbitrary infinite cover, preserve its towers in an even rectangular cell window and fill the width-three inner boundary collar with all ports. Periodic repetition gives a cover of the corresponding torus: an interior receiver's radius-three witnesses remain inside, and a collar receiver is itself a tower. The number of added towers is $O(\ell)$ on a square window of side comparable to $\ell$, so the torus bound gives the same unrestricted lower limit as $\ell$ tends to infinity. An odd window size can be changed by one row or column at perimeter cost. Use the face-window comparison of Section \ref{sec:geometry}.
+
+Finally, the known distance-three pattern extracted from \cite{Carevic} selects E at $(x\bmod2,y\bmod4)=(0,0)$ and W at $(1,2)$. The nearest-tower distances are given in Appendix \ref{app:masks}; each is at most three. Its density is $2/32=1/16$, which attains the lower bound.
+\end{proof}
+
+\section{Finite rectangular upper bounds}\label{rectangle-transfers}
+\begin{theorem}[Finite rectangular upper bounds]\label{thm:finite-transfers}
+For every $m,n\ge1$,
+\begin{align*}
+ \gamma_{2,1}(H_{m,n})&\le mn+m+n,\\
+ \gamma_{3,1}(H_{m,n})&\le
+ \min\left\{\left\lfloor\frac{N+2b}{8}\right\rfloor,
+ \left\lfloor\frac{(m+1)(n+1)}2\right\rfloor\right\},\\
+ \gamma_{3,2}(H_{m,n})&\le
+ \min\left\{\left\lfloor\frac{N+2b}{6}\right\rfloor,mn+m+n\right\},\\
+ \gamma_{4,1}(H_{m,n})&\le
+ \min\left\{\left\lfloor\frac{N+4b}{12}\right\rfloor,
+ U(m,n),U(n,m)\right\},
+\end{align*}
+where $U(m,n)=(\lfloor n/2\rfloor+1)(\lceil m/2\rceil+1)$.
+The third upper bound is strictly smaller than $mn+m+n$ whenever $mn>4$.
+\end{theorem}
+\begin{proof}
+Let $W_j$ be the vertices at infinite graph distance at most $j$ from the finite vertex set. The first layer adds its $b$ outward omitted ports, each adjacent to retained ports. The second adds their $b$ distinct exterior bridge partners, and the third adds two cycle neighbors at each such exterior partner. Hence, $|W_1|=N+b$, $|W_2|=N+2b$, $|W_3|=N+4b$.
+
+For any infinite $(t,1)$ broadcast, the retraction of Lemma \ref{lem:retraction} maps the towers in $W_{t-1}$ to a finite broadcast: every receiver has a witness within distance $t-1$, which remains within that distance. Collisions cause no loss for demand one. For a periodic mask, average the number of towers in $W$ over its translation phases and four quarter-turns. This equals its density times $|W|$: translations average each port's residues, rotations average the four ports. Some transform therefore has at most the floor of that mean. Use density $1/8$ for $(3,1)$ and the source density $1/12$ for $(4,1)$ in \cite{CH2026} to obtain the displayed collar bounds.
+
+The first estimate has a direct witness: select the N port at each cell in rows $0\le y<m$, and one E port on each of the $n$ horizontal edges of the top row. These $(n+1)m+n$ towers cover every retained port (S receives from below, and horizontal top ports form bridge pairs). This reconstructs a known upper bound \cite[Theorem 4]{Carevic} and applies also to strips. It is not asserted here as an exact finite minimum.
+
+For the second alternative at $(3,1)$ use the unshifted period-two pattern from Theorem \ref{thm:density31}. There is no exterior tower in $W_2$: the possible exterior bridge partners at the left, right, bottom and top boundaries would require, respectively, E at odd $x$, W, N at odd $y$, and S. Inside the box, one tower occurs exactly in the cells with odd coordinate sum. Their number is $\lfloor(m+1)(n+1)/2\rfloor$.
+
+For $(3,2)$, one must also prove injectivity on the towers being projected. For the residue-six pattern in Theorem \ref{thm:density32}, a nontrivial retraction fiber in $W_2$ contains at most the retained inward port, the outward omitted port, and its exterior bridge partner. For outward directions N, S, E and W, the three possible residues for selection are respectively $(5,3,4)$, $(3,5,4)$, $(0,2,1)$, and $(2,0,1)$. They are distinct, and translation subtracts or adds the same residue to all three. Rotating the construction rotates the argument; at corners the horizontal and vertical fibers have different retained ports. Thus, no fiber merges two selected towers, preserving their additive signal. The phase mean gives the collar bound with density $1/6$. The first witness also supplies demand two at strength three: every vertex is either a selected tower or within distance one of one. For $mn>4$,
+$(N+2b)/6<mn+m+n$, hence the strict integer improvement over this integer upper estimate, which also occurs in the source comparison \cite{CH2026}.
+
+For the final alternative use the period-$2$ by $4$ pattern of Theorem \ref{thm:density41}. At an even selected row, the E towers inside the box number at most $\lfloor n/2\rfloor+1$, as do the W towers on their own rows including a possible right exterior bridge partner. The left exterior column $x=-1$ has no E tower. Within $W_3$, selected rows are even and lie between $0$ and $m+1$; there are at most $\lceil m/2\rceil+1$. Retraction supplies the bound $U(m,n)$, and transposing supplies $U(n,m)$. These alternatives do not assert strict improvement over all previously printed distance-domination estimates.
+\end{proof}
+
+\section{Integer-demand domination on Cartesian rectangles}\label{sec:integer}
+We now use the different graph $G=P_m\times P_n$, the Cartesian product of paths. Let $\mathcal A$ be its symmetric closed-neighborhood incidence matrix: $\mathcal A_{uv}=1$ if $u=v$ or $u$ and $v$ are adjacent, and zero otherwise. For an integer $q\ge0$ put
+\[
+ \Gamma_q(G)=\min\left\{\sum_v f_v:f\in\Z_{\ge0}^{V(G)},\
+ \mathcal A f\ge q\mathbf 1\right\}.
+\]
+Weights may be truncated at $q$ without destroying feasibility. The minimum exists since the all-$q$ vector is feasible and the truncated search is finite. For $q=2$ this is integer $\{2\}$-domination in the sense of \cite{LeeLiu}.
+
+\subsection{A two-axis rational packing}\label{integer-dual-bound}
+Let $F_0=0,F_1=1,F_{k+2}=F_{k+1}+F_k$ be Fibonacci numbers. For $k\ge3$ define
+\[
+ D_k=3F_k+F_{k-1},\quad
+ a_i^{(k)}=\frac{F_iF_{k+1-i}}{D_k}\quad(1\le i\le k),
+ \quad a_0^{(k)}=a_{k+1}^{(k)}=0,
+\]
+and put $C_k=\sum_i a_i^{(k)}$, $S_k=\sum_i(1/5-a_i^{(k)})_+$. Define
+\[
+ \mathcal L(m,n)=nC_m+mC_n-\frac{mn}{5}-2S_m-2S_n .
+\]
+For $m\le n$ let $\mathcal H(m,n)=nC_m+4F_{m-1}/D_m$ be the fractional lower bound from \cite[Theorem 3.7 and Corollary 3.8]{Hare1994}, oriented with the smaller dimension first; for $m>n$ transpose the dimensions.
+\begin{theorem}[Two-axis rational packing bound]\label{thm:integer-packing}
+For all $m,n\ge3$ and every integer $q\ge0$,
+\[
+ \Gamma_q(P_m\times P_n)\ge\lceil q\mathcal L(m,n)\rceil .
+\]
+For $\min(m,n)\ge11$,
+$\mathcal L(m,n)-\mathcal H(m,n)>42/275$. If $\min(m,n)\ge15$, then
+\[
+ \lceil 2\mathcal L(m,n)\rceil>\lceil2\mathcal H(m,n)\rceil .
+\]
+\end{theorem}
+\begin{proof}
+The profile satisfies $3a_i^{(k)}+a_{i-1}^{(k)}+a_{i+1}^{(k)}=1$ with zero endpoints. Indeed, the Binet product formula expresses its numerator as $(D_k-\phi^i\psi^{k+1-i}-\psi^i\phi^{k+1-i})/5$, where $\phi=(1+\sqrt5)/2,\psi=(1-\sqrt5)/2$. The two mixed terms have ratios $-\phi^2,-\phi^{-2}$, roots of $z^2+3z+1$; the constant term supplies the right-hand side. Summing the recurrence gives $C_k=k/5+2a_1^{(k)}/5$.
+
+For estimates, let $\tau=(3-\sqrt5)/2<2/5$. The same recurrence and zero endpoints give
+\[
+ a_i^{(k)}=\frac15-\frac{(-\tau)^i+(-\tau)^{k+1-i}}
+ {5(1+(-\tau)^{k+1})}.
+\]
+Uniqueness follows from strict diagonal dominance. The denominator factor exceeds $97/100$ for $k\ge3$. Only even exponents can make the two numerator terms positive, so
+\[
+ S_k\le\frac{2\tau^2}{5(1-\tau^2)(1-\tau^{k+1})}<\frac2{25},
+ \qquad
+ \min_{1\le i\le k}a_i^{(k)}>\frac18 .
+\]
+For the latter bound, use $1/5-2(4/25)(100/97)/5>1/8$.
+The ratio $F_{k-1}/F_k$ lies in $[1/2,2/3]$ for $k\ge3$ by the reciprocal recurrence. It follows that $a_1^{(k)}=a_k^{(k)}\ge3/11$ and $a_2^{(k)}\le2/11$.
+
+Write $a=a^{(m)},b'=a^{(n)}$. For each grid vertex $(i,j)$ define the corrected dual weight
+\begin{align*}
+ y_{ij}={}&a_i+b'_j-\frac15
+ -\ind_{\{i\in\{1,m\}\}}(1/5-b'_j)_+
+ -\ind_{\{j\in\{1,n\}\}}(1/5-a_i)_+ .
+\end{align*}
+Here each indicator denotes membership in the two endpoint indices. Let $u_{ij}=a_i+b'_j-1/5$, and $c=u-y\ge0$. Extend $u$ to the one-step ghost row or column using the zero endpoints. Its closed cross sum including ghosts is exactly one by the two recurrences. On the actual open grid,
+\[
+ (\mathcal Au)_{ij}=1-\ind_{\{i\in\{1,m\}\}}(b'_j-1/5)
+                       -\ind_{\{j\in\{1,n\}\}}(a_i-1/5).
+\]
+Therefore $c_{ij}\ge(\mathcal Au)_{ij}-1$; since the diagonal of $\mathcal A$ is one, $\mathcal Ac\ge c$, yielding $\mathcal Ay\le\mathbf1$. The weights are nonnegative: interior weights exceed $2/8-1/5$; single-boundary weights exceed either $3/11+1/8-1/5$ or $3/11+2/8-2/5$; and at corners both profiles are at least $3/11$, so no subtraction is needed. Summing the corrected weights gives exactly $\mathcal L(m,n)$.
+
+For feasible $f$, symmetry and nonnegativity imply
+\[
+ q\mathcal L(m,n)\le y^{\top}\mathcal Af
+   = f^{\top}\mathcal Ay\le\sum_v f_v .
+\]
+The mass is an integer, proving the ceiling bound. For $11\le m\le n$, use $\mathcal H=nC_m+4a_2^{(m)}$ and the sum identity to obtain
+\[
+ \mathcal L-\mathcal H
+ =\frac{2m b'_1}{5}-2S_m-2S_n-4a_2^{(m)}
+ >\frac{6m}{55}-\frac8{25}-\frac8{11}\ge\frac{42}{275}.
+\]
+For $m\ge15$ the strict difference exceeds $162/275>1/2$, so twice the difference exceeds one and the ceilings are strictly ordered. Transposition proves the other orientation. The comparison uses the exact expression from the published fractional bound, not an approximate printed constant, and does not claim that $\mathcal H$ was an exact integer optimum.
+\end{proof}
+
+\subsection{Fixed-rectangle scaling in the demand}\label{integer-demand-period}
+\begin{theorem}[Eventual demand scaling]\label{thm:period}
+Fix a rectangle $G=P_m\times P_n$ with $m,n\ge3$. Let
+\[
+ \rho=\min\{\mathbf1^{\top}z:z\ge0,\ \mathcal Az\ge\mathbf1\}.
+\]
+The fractional optimum is rational and attained by a rational vector. For any rational optimum $z$ and positive integer $d$ such that $dz$ is integral, put $w=d\rho$. Then
+\[
+ \Gamma_{td}(G)=tw\quad(t\in\Z_{\ge0}),\qquad
+ \Gamma_{q+d}(G)=\Gamma_q(G)+w\quad(q\ge Q)
+\]
+for some integer $Q$ depending on the fixed graph and denominator. In addition, the lower bound of Theorem \ref{thm:integer-packing} holds at every demand.
+\end{theorem}
+\begin{proof}
+Truncating fractional coordinates at one preserves feasibility: any affected receiver has at least one coordinate still equal to one, and other receivers are unchanged. The resulting nonempty bounded polytope has rational coefficients, so a linear objective attains its minimum at a rational vertex. For any $q>0$, dividing an integer feasible vector by $q$ gives a feasible fractional vector, hence $\Gamma_q\ge q\rho$; the same lower bound holds trivially at $q=0$. The integral vector $tdz$ attains this bound at demand $td$, establishing the first formula.
+
+Adding the integer feasible vector $dz$ to an optimum at demand $q$ gives
+$\Gamma_{q+d}\le\Gamma_q+w$. Thus, the excess $E(q)=\Gamma_q-q\rho$ is nonnegative, and along each residue class modulo $d$ it is nonincreasing. Since $\rho=w/d$, these excesses belong to the discrete lattice $(1/d)\Z$. Each residue sequence therefore becomes constant after finitely many strict decreases. There are finitely many residues; take a common threshold. Constancy gives the second formula. The argument applies to every chosen integral scaling of every rational optimum, with no assertion of a uniform threshold over different dimensions.
+\end{proof}
+
+\section{Scope, limitations and reproducibility}
+The exact density results refer to all feasible infinite broadcasts, not merely periodic patterns. The periodic constructions for strengths and demands $(4,2),(4,3),(4,4)$ give upper bounds only. The capacity and finite transfer theorems do not constitute an exact classification of finite broadcast minima. In the integer model, $\mathcal L$ is a certified lower packing, not a formula for the fractional optimum. The eventual demand law gives a fixed-graph structural result, not a closed formula in all dimensions or an explicit uniform transient bound.
+
+The accessible fractional theorem of Hare \cite{Hare1994} is the baseline of our strict comparison. Bibliographic and abstract information for \cite{Hare1990,Kuan} was available, but not their full texts; we make no claim of improvement over all of their results. Earlier fixed-width results and the known upper constructions are not presented as new. In particular neither an exact general $(3,3)$ broadcast density nor a complete integer-weight optimum classification is asserted.
+
+The accompanying reproducibility materials contain the exact finite certificate tables, their checking programs, formal statements and proofs in Lean, and independently checked proof exports. The metric, coverage, capacity, finite transfer and demand-scaling statements are bound to their precise graph and quantifiers. The infinite-density statements are formalized by cofinal rational inequalities on the source face windows, with the elementary lower-limit interpretation given above. The two computational lower-bound arguments explicitly include the finite certificate premises and analytic global implications; computational checks of sample grids are not used in place of universal proof. The formal solution statements were compared with separately stated challenges using the Lean and NanoDa kernels, with altered-statement and admitted-proof rejection controls. The mathematical article does not require the reader to run those tools to understand the arguments.
+
+This work was carried out with substantial assistance from GPT-6.2.
+
+\appendix
+\section{Explicit periodic masks and witness distances}\label{app:masks}
+For Theorem \ref{thm:figures}, masks are listed as $(i,j,a)$ in the residue convention of Section \ref{periodic-witnesses}. The port letters denote physical N,E,S,W.
+\begin{align*}
+ W_2=\{&(0,0,N),(0,3,E),(1,1,S),(2,0,N),(2,3,E),\\
+ &(3,1,N),(3,2,W),(4,1,N),(4,2,E)\},\\
+ W_3=\{&(1,0,N),(2,0,E),(4,0,W),(5,0,S),\\
+ &(7,0,W),(8,0,S),(10,0,W),(13,0,E)\},\\
+ W_4=\{&(0,0,W),(0,1,N),(0,2,W),(1,0,N),(1,1,E),(1,2,N),\\
+ &(2,0,E),(2,2,E),(3,1,W),(4,0,W),(4,1,S),(5,0,N),\\
+ &(5,1,E),(6,0,E),(6,2,W),(7,1,W),(7,2,N),(8,1,N),\\
+ &(8,2,E),(9,1,E),(10,0,W),(10,2,W),(11,0,N),(11,1,W),\\
+ &(11,2,S),(12,0,E),(12,1,N),(12,2,E),(13,1,E),(14,0,W),\\
+ &(14,2,W),(15,0,S),(15,2,N),(16,0,E),(16,2,E),(17,1,W)\}.
+\end{align*}
+For the $(4,1)$ upper witness, nearest-tower distances on its eight representative cells are
+\[
+\begin{array}{c|rrrr}
+ (x,y)&N&E&S&W\\\hline
+ (0,0)&1&0&1&2\\
+ (0,1)&3&3&2&3\\
+ (0,2)&2&1&2&3\\
+ (0,3)&2&3&3&3\\
+ (1,0)&2&3&2&1\\
+ (1,1)&2&3&3&3\\
+ (1,2)&1&2&1&0\\
+ (1,3)&3&3&2&3
+\end{array}
+\]
+Each table is a finite check on the actual port graph, with translations extending coverage to the infinite graph.
+
+\clearpage
+\begin{thebibliography}{99}
+\normalsize
+\setlength{\itemsep}{3pt}
+\setlength{\parskip}{0pt}
+\bibitem{CH2026} J. Cervantes and P. E. Harris, $(t,r)$ broadcast domination numbers and densities of the truncated square tiling graph, \emph{Research in the Mathematical Sciences} 13, 36 (2026).
+\href{https://doi.org/10.1007/s40687-026-00623-0}{\underline{DOI}}.
+\bibitem{Shlomi} T. Shlomi, Bounds on $(t,r)$ broadcast domination of $n$-dimensional grids, \emph{Discrete Mathematics \& Theoretical Computer Science} 24:1, no. 14 (published 2023).
+\href{https://doi.org/10.46298/dmtcs.5732}{\underline{DOI}}.
+\bibitem{Carevic} M. M. Carevi\'c, Domination Numbers on an Octagonal Chain and an Octagonal Grid, \emph{Ukrainian Mathematical Journal} (2025), English translation.
+\href{https://doi.org/10.1007/s11253-025-02432-0}{\underline{DOI}}.
+\bibitem{Naeem} M. Naeem, M. K. Siddiqui, J. L. G. Guirao and W. Gao, New and Modified Eccentric Indices of Octagonal Grid $O^m_n$, \emph{Applied Mathematics and Nonlinear Sciences} 3 (2018), 209--228.
+\href{https://doi.org/10.21042/AMNS.2018.1.00016}{\underline{DOI}}.
+\bibitem{GoodmanStraussSloane} C. Goodman-Strauss and N. J. A. Sloane, A coloring-book approach to finding coordination sequences, \emph{Acta Crystallographica A} 75 (2019), 121--134.
+\href{https://doi.org/10.1107/S2053273318014481}{\underline{DOI}}.
+\bibitem{Hare1994} E. O. Hare, Fibonacci Numbers and Fractional Domination of $P_m\times P_n$, \emph{The Fibonacci Quarterly} 32 (1994), 69--73.
+\href{https://www.fq.math.ca/Scanned/32-1/hare.pdf}{Journal copy}.
+\bibitem{Hare1990} E. O. Hare, $k$-Weight Domination and Fractional Domination of $P_m\times P_n$, \emph{Congressus Numerantium} 78 (1990), 71--80. Zbl 0862.05063; MR1140471.
+\bibitem{Kuan} Y.-T. Kuan, \emph{A study of integer domination number}, thesis (2017). \href{https://hdl.handle.net/11296/3kdwsb}{Institutional record}.
+\bibitem{LeeLiu} J.-Y. Lee and C.-A. Liu, The integer $\{2\}$-domination number of grids (2025).
+\href{https://arxiv.org/abs/2502.00134v1}{arXiv:2502.00134v1}.
+\bibitem{Bonomo} F. Bonomo et al., Domination parameters with number 2: Interrelations and algorithmic consequences, \emph{Discrete Applied Mathematics} 235 (2018), 23--50.
+\href{https://doi.org/10.1016/j.dam.2017.08.017}{\underline{DOI}}.
+\end{thebibliography}
+\end{document}

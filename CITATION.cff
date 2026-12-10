@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the article."
+title: "Exact Broadcast Densities and Integer-Demand Domination Bounds on Grid Graphs"
+type: software
+authors:
+  - family-names: Bakhodirkhodzhaev
+    given-names: Timur
+    orcid: "https://orcid.org/0009-0009-0068-8582"
+version: "v1"
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: "Exact Broadcast Densities and Integer-Demand Domination Bounds on Grid Graphs"
+  authors:
+    - family-names: Bakhodirkhodzhaev
+      given-names: Timur
+      orcid: "https://orcid.org/0009-0009-0068-8582"
+  version: "v1"
+  doi: "10.5281/zenodo.25020020"
+  url: "https://doi.org/10.5281/zenodo.25020020"

@@ -1,0 +1,20 @@
+{
+  "AdmittedSolutionBroadcastGeneral.lean": "9e338fa8e2a2b9a4e8d8149446df01853ebc5bb07faa7ea711456824626367fb",
+  "AdmittedSolutionDensityFourOne.lean": "cb45010515d48ce5f4bbd49ce55045f9ce693569a2b63084872f9a1e82f0e570",
+  "AdmittedSolutionDensityThreeOne.lean": "c8df60718e8c25d1a293d6bc461dd10342aab0f3de9331141b71c19c8c04328e",
+  "AdmittedSolutionDensityThreeTwo.lean": "07a3ee92635aed5e2de7de3ec99c1da651e0d091cf6a225431b0f4a56620285a",
+  "AdmittedSolutionIntegerDemandGeneral.lean": "49c63ec1bcfb371d203f36341e061647a489982119e48afd3bc3206345fd0e3d",
+  "AdmittedSolutionIntegerDemandTwo.lean": "3073c406f7e5cb38e802b2e6a25c6880b619536578a8a7dca34041880b70c048",
+  "ChallengeBroadcastGeneral.lean": "9e338fa8e2a2b9a4e8d8149446df01853ebc5bb07faa7ea711456824626367fb",
+  "ChallengeBroadcastGeneralWrong.lean": "a113a7875e85bff248d2152aa98d8afec1991f3e861278352e616eb81d065a73",
+  "ChallengeDemandQ.lean": "49c63ec1bcfb371d203f36341e061647a489982119e48afd3bc3206345fd0e3d",
+  "ChallengeDemandQWrong.lean": "bb6b769758eea6752fe264dc57ca8d724076caa1a1c2e7446ed6ef5309b6eb46",
+  "ChallengeDensityFourOneDef.lean": "cb45010515d48ce5f4bbd49ce55045f9ce693569a2b63084872f9a1e82f0e570",
+  "ChallengeDensityFourOneDefWrong.lean": "cae0c271f3f5a80dca626ab70e37950b8f4025c55f7bbfcbacdfde3afc809849",
+  "ChallengeDensityThreeOne.lean": "c8df60718e8c25d1a293d6bc461dd10342aab0f3de9331141b71c19c8c04328e",
+  "ChallengeDensityThreeOneWrong.lean": "7d72279dbc40a8616b802bfab6f3d6cd7f758b6f93b54fc0dd5a55d0d5605f73",
+  "ChallengeDensityThreeTwo.lean": "07a3ee92635aed5e2de7de3ec99c1da651e0d091cf6a225431b0f4a56620285a",
+  "ChallengeDensityThreeTwoWrong.lean": "d36d7a43fffc818b769d5b0e2e8547b35a519579c526854440418c20fac395d4",
+  "ChallengeRect2.lean": "3073c406f7e5cb38e802b2e6a25c6880b619536578a8a7dca34041880b70c048",
+  "ChallengeRect2Wrong.lean": "f18608cf82572a6158db3cab72a32792a7a62d9c9fb86b07ecbaa1522e3e7124"
+}

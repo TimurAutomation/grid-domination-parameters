@@ -1,0 +1,336 @@
+{
+  "schema": "grid-domination-verification-replay/v1",
+  "lean_version": "4.36.0",
+  "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "packets": {
+    "broadcast-general": {
+      "theorems": [
+        "TruncatedSquare.Proof.IndependentGeneral.rectangleRadiusSingleton",
+        "TruncatedSquare.Proof.IndependentGeneral.rectangleShellAndBallCounts",
+        "TruncatedSquare.Proof.IndependentGeneral.clippedReceptionCapacity",
+        "TruncatedSquare.Proof.IndependentGeneral.periodicFourTwo",
+        "TruncatedSquare.Proof.IndependentGeneral.periodicFourThree",
+        "TruncatedSquare.Proof.IndependentGeneral.periodicFourFour",
+        "TruncatedSquare.Proof.IndependentGeneral.DensityTwoTwo",
+        "TruncatedSquare.Proof.IndependentGeneral.rectangleTwoOneUpper",
+        "TruncatedSquare.Proof.IndependentGeneral.rectangleThreeOneUpper",
+        "TruncatedSquare.Proof.IndependentGeneral.rectangleThreeTwoUpper",
+        "TruncatedSquare.Proof.IndependentGeneral.rectangleFourOneUpper",
+        "TruncatedSquare.Proof.IndependentGeneral.infiniteDensityBounds",
+        "TruncatedSquare.Proof.IndependentGeneral.finiteRectangleFeasibility",
+        "TruncatedSquare.Proof.IndependentGeneral.infiniteCapacityFeasibility"
+      ],
+      "solution_module": "SolutionBroadcastGeneral",
+      "challenge_module": "ChallengeBroadcastGeneral",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "kernels": [
+        "Lean default",
+        "NanoDa"
+      ],
+      "members": {
+        "AdmittedSolutionBroadcastGeneral.lean": "9e338fa8e2a2b9a4e8d8149446df01853ebc5bb07faa7ea711456824626367fb",
+        "ChallengeBroadcastGeneralWrong.lean": "a113a7875e85bff248d2152aa98d8afec1991f3e861278352e616eb81d065a73",
+        "admitted.json": "7469057df5b21f7bf3c26d0c1ec6583d581632b3c6a1f2f780c013e67d6d4c5c",
+        "admitted.ndjson": "75f666c48b5ff17789d474d54147072f6b3ad98c4923312468f1c21dad7fb639",
+        "positive.json": "2830166740b850f3e535d346b15ef6fea5df51b329ce57f5f00225d92e146e81",
+        "wrong.json": "5e0af39b15cbcffa67da4e709073d4eabee10626e76d390d73a1c84e2ed001b2",
+        "wrong.ndjson": "300fe0c7dda21292beac81a1e6729491deec8c9220d792d528e97520bd6307d3"
+      },
+      "positive_exports": {
+        "challenge": {
+          "member": "broadcast-general/challenge.ndjson",
+          "sha256": "c2e578f7ca0c34442eb9ece72d20ed0496072b66a4646c7a32a735db0027c95d"
+        },
+        "solution": {
+          "member": "broadcast-general/solution.ndjson",
+          "sha256": "b9aba2cf71860a48bc9c4d4300e5fdf10b68f86fdda1fab5d4b47fc40de2f61f"
+        }
+      },
+      "verified_checks": {
+        "positive": {
+          "result": "both kernels accepted",
+          "receipt_sha256": "3c8e672c08e49d9ebdfe790b519033025e180925b5fe946d3bd521c6b3536e3b",
+          "log_sha256": "5b304adfe00c8107856812ee5184f11fcb2582fe7931ce1f2038375a4cce8171"
+        },
+        "wrong": {
+          "result": "altered statement rejected",
+          "receipt_sha256": "ad9ad3f2b55df9759da6669066c5ddc22b326d2d392e461151c8fb626cdd2bed",
+          "log_sha256": "1105e984555369ff47983e122e11c99559fa9f8be7db4ffa2db6fd1d192a838d"
+        },
+        "admitted": {
+          "result": "admitted solution rejected",
+          "receipt_sha256": "c92bcd4652ea55be0f88ed21d108b034184b395d6869594b373fb199c8c61e0a",
+          "log_sha256": "ffc1065f609b1fa8a2f6f54473846bae73479aaaf459a90493e2e9bd06a54e2b"
+        }
+      }
+    },
+    "density-four-one": {
+      "theorems": [
+        "TruncatedSquare.Proof.DensityFourOneSpec.main"
+      ],
+      "solution_module": "DensityFourOneSpec",
+      "challenge_module": "ChallengeDensityFourOneDef",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "kernels": [
+        "Lean default",
+        "NanoDa"
+      ],
+      "members": {
+        "AdmittedSolutionDensityFourOne.lean": "cb45010515d48ce5f4bbd49ce55045f9ce693569a2b63084872f9a1e82f0e570",
+        "ChallengeDensityFourOneDefWrong.lean": "cae0c271f3f5a80dca626ab70e37950b8f4025c55f7bbfcbacdfde3afc809849",
+        "admitted.json": "116e02d0b5152ce2acdd59755cada4364deb46c2b6bed53a9b33a41ef718637b",
+        "admitted.ndjson": "541852165ccee9c205560903b9431fe99ae6407d263a6241b879222917bdc713",
+        "positive.json": "d11abf9f21263a45f8ef636487c4de68e75a5352164ac02a09d762e196de4668",
+        "wrong.json": "b27477d5c0c89f6c1e59cf0d94fccb73dad072976eb35265622c0b49fc544fd3",
+        "wrong.ndjson": "cd61cf318ba7fc8eea40256c0af0be118d3df96d99b33eda71bd2d8c829f8e5a"
+      },
+      "positive_exports": {
+        "challenge": {
+          "member": "density-four-one/challenge.ndjson",
+          "sha256": "083cb0ef604354f312bc624d802550ec41eb0099e8621f6159de6126fc2f0371"
+        },
+        "solution": {
+          "member": "density-four-one/solution.ndjson",
+          "sha256": "4298566e21c2e10548daad635c928fad0a9c4a89ce6a036c05800d9906a3e6ab"
+        }
+      },
+      "verified_checks": {
+        "positive": {
+          "result": "both kernels accepted",
+          "receipt_sha256": "21e6285c38a4d33a1a22fec9fe3a39fcb4f894c984d6ddeecf1a332c8c0719a4",
+          "log_sha256": "5b304adfe00c8107856812ee5184f11fcb2582fe7931ce1f2038375a4cce8171"
+        },
+        "wrong": {
+          "result": "altered statement rejected",
+          "receipt_sha256": "b11730b4b91449f685cf81bfcff588af362c18f67758aea31b37d538571b6c74",
+          "log_sha256": "2a2d90b84768ceddfd961f5d7a0171b6985b60cd09617abd2a171e66a5ee2126"
+        },
+        "admitted": {
+          "result": "admitted solution rejected",
+          "receipt_sha256": "31a3d10aa3f58da204fa97a6624946c18729877b9af3d746485e7a15700801d5",
+          "log_sha256": "ffc1065f609b1fa8a2f6f54473846bae73479aaaf459a90493e2e9bd06a54e2b"
+        }
+      }
+    },
+    "density-three-one": {
+      "theorems": [
+        "TruncatedSquare.DensityThreeOneSpec.main"
+      ],
+      "solution_module": "SolutionDensityThreeOne",
+      "challenge_module": "ChallengeDensityThreeOne",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "kernels": [
+        "Lean default",
+        "NanoDa"
+      ],
+      "members": {
+        "AdmittedSolutionDensityThreeOne.lean": "c8df60718e8c25d1a293d6bc461dd10342aab0f3de9331141b71c19c8c04328e",
+        "ChallengeDensityThreeOneWrong.lean": "7d72279dbc40a8616b802bfab6f3d6cd7f758b6f93b54fc0dd5a55d0d5605f73",
+        "admitted.json": "1e2965f9a6156f5cc8a14d9a7dee4b2264afb2fb32bad5687dfd5de24deadd40",
+        "admitted.ndjson": "466dfa163bcf6a806d0a7436ceacd2f462f1f156435bc8192d78698f2e01ec17",
+        "positive.json": "b00fceb2a61a3fdb6782ac87bd626f02cd08cca0dd20a40c1d10ce36fa5d2928",
+        "wrong.json": "6aac46c3d73f48fc1d163bb1cd62284ae8076e4fc0ed6fa634f9a0e74c7a5a6d",
+        "wrong.ndjson": "b7042d1daf2db71a316ee6c224e3ac85b051d33827d7709f50937e6834c55b2b"
+      },
+      "positive_exports": {
+        "challenge": {
+          "member": "density-three-one/challenge.ndjson",
+          "sha256": "25141694361a441f29fe5515082ee337ba17c5b0d19d205600957f208a4aa9db"
+        },
+        "solution": {
+          "member": "density-three-one/solution.ndjson",
+          "sha256": "38ab649f5714e85cdb9482485376a4ec7e06c0740e42e250466686b6957ffb2c"
+        }
+      },
+      "verified_checks": {
+        "positive": {
+          "result": "both kernels accepted",
+          "receipt_sha256": "ee196082f9b5a739aab6152c692ffb9b07bc6c18140d602d1a5d315a77b51cd3",
+          "log_sha256": "5b304adfe00c8107856812ee5184f11fcb2582fe7931ce1f2038375a4cce8171"
+        },
+        "wrong": {
+          "result": "altered statement rejected",
+          "receipt_sha256": "18b6673666973f8ef877e102619679d600eec31b289c54b441915d556a4114e3",
+          "log_sha256": "9de22d4454329151bf8dfaf59346548f4be616c6cfb0aa0b88ffb15cdf193afa"
+        },
+        "admitted": {
+          "result": "admitted solution rejected",
+          "receipt_sha256": "8173997567378c702516b087c516132d431eec63be41b6687bf2eb27d60d8d05",
+          "log_sha256": "ffc1065f609b1fa8a2f6f54473846bae73479aaaf459a90493e2e9bd06a54e2b"
+        }
+      }
+    },
+    "density-three-two": {
+      "theorems": [
+        "TruncatedSquare.DensityThreeTwoSpec.main"
+      ],
+      "solution_module": "SolutionDensityThreeTwo",
+      "challenge_module": "ChallengeDensityThreeTwo",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "kernels": [
+        "Lean default",
+        "NanoDa"
+      ],
+      "members": {
+        "AdmittedSolutionDensityThreeTwo.lean": "07a3ee92635aed5e2de7de3ec99c1da651e0d091cf6a225431b0f4a56620285a",
+        "ChallengeDensityThreeTwoWrong.lean": "d36d7a43fffc818b769d5b0e2e8547b35a519579c526854440418c20fac395d4",
+        "admitted.json": "d859dad6f2a9e00bffd16222af3f90cb5bf37a9db5c2ab3adeb33fc2b735eb5c",
+        "admitted.ndjson": "173a591a60b8a229ed51869d46aacfdeeb2d702b0b0582c842b79a3f81ddbe27",
+        "positive.json": "2a6ebd9c72b112b98b7769dae8526e9a70e2a8a0d275989cad52848e25548b8b",
+        "wrong.json": "a3450260c847cb76860f55478542a3cee573f42029632efd23768b47ffecc3b6",
+        "wrong.ndjson": "4b754d23561e13b77859a052760809b5efa2192e70dc3850f4fdcd6574f3031b"
+      },
+      "positive_exports": {
+        "challenge": {
+          "member": "density-three-two/challenge.ndjson",
+          "sha256": "9d304d017a4c7aade9fdc1075ef3197820983a0fd5d541d0216956860e936e29"
+        },
+        "solution": {
+          "member": "density-three-two/solution.ndjson",
+          "sha256": "548c78f87364b2aa81d23ef503b9999a112b55a1acdbd38e491cfb7ff35f7d89"
+        }
+      },
+      "verified_checks": {
+        "positive": {
+          "result": "both kernels accepted",
+          "receipt_sha256": "22e8a148fa298b5364141471e0ce097b2b4c19d0a42a852607997981bb450b9f",
+          "log_sha256": "5b304adfe00c8107856812ee5184f11fcb2582fe7931ce1f2038375a4cce8171"
+        },
+        "wrong": {
+          "result": "altered statement rejected",
+          "receipt_sha256": "4b94a0c9fde727f3d702ee3ba9c64700c54f936c845bb1ebd313c185ccf5306b",
+          "log_sha256": "c0618a91a6829a9c3df8224647e74a87e9d8a9005f59f6613d77de49af8de259"
+        },
+        "admitted": {
+          "result": "admitted solution rejected",
+          "receipt_sha256": "6dca026ff009d198106d080ea255e9106b89e28fce991e9e839826b05bc5d45d",
+          "log_sha256": "ffc1065f609b1fa8a2f6f54473846bae73479aaaf459a90493e2e9bd06a54e2b"
+        }
+      }
+    },
+    "integer-demand-general": {
+      "theorems": [
+        "IntegerDemand.Proof.DemandSpec.main"
+      ],
+      "solution_module": "SolutionDemandQ",
+      "challenge_module": "ChallengeDemandQ",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "kernels": [
+        "Lean default",
+        "NanoDa"
+      ],
+      "members": {
+        "AdmittedSolutionIntegerDemandGeneral.lean": "49c63ec1bcfb371d203f36341e061647a489982119e48afd3bc3206345fd0e3d",
+        "ChallengeDemandQWrong.lean": "bb6b769758eea6752fe264dc57ca8d724076caa1a1c2e7446ed6ef5309b6eb46",
+        "admitted.json": "1885006df5cf89fd2a8e509b6ea660099148900117c20c8d926467dc29bfa1b2",
+        "admitted.ndjson": "5565c0cd416466a72c251d748ac5abb99d3a65fb3c06835a67be309c1d0a18cb",
+        "positive.json": "5f2d01e1899963a44c772b5ff30921757409973d28929e58519e63837794c5c3",
+        "wrong.json": "c47b6c97b5fffc6ba8df262ccf238ccb56aa2526816892b1bd21e55b8e2d0544",
+        "wrong.ndjson": "f375af87f835825f0a4a8704cea32b35364f70eeb82ae0af5279e5cef96a487f"
+      },
+      "positive_exports": {
+        "challenge": {
+          "member": "integer-demand-general/challenge.ndjson",
+          "sha256": "367ec5efc2005eca84fc4c5af09468f6ba8ee8aac84f2600772969a5f36cb52b"
+        },
+        "solution": {
+          "member": "integer-demand-general/solution.ndjson",
+          "sha256": "a99c095eea61b5a55ac49232839ce1e4a9d14ea38a1bb12c07ef1dcc04bdfd7c"
+        }
+      },
+      "verified_checks": {
+        "positive": {
+          "result": "both kernels accepted",
+          "receipt_sha256": "17e5018eba92f58a3c86c655b8ffcafae0733b587be2e2a8eeaba0ce4fdfdad1",
+          "log_sha256": "5b304adfe00c8107856812ee5184f11fcb2582fe7931ce1f2038375a4cce8171"
+        },
+        "wrong": {
+          "result": "altered statement rejected",
+          "receipt_sha256": "dda7ec996beaf0bb1499afbc81939dae22adce56446621966493b9d21fb6e589",
+          "log_sha256": "dfaea53878ed6499abed0709d24815aab0d1fc206c711b3c2ee8158a69efb27b"
+        },
+        "admitted": {
+          "result": "admitted solution rejected",
+          "receipt_sha256": "b339f44a4cb5fc257b2c784a6abe258d00664c6258b0b6d56b5dd74783e697b8",
+          "log_sha256": "ffc1065f609b1fa8a2f6f54473846bae73479aaaf459a90493e2e9bd06a54e2b"
+        }
+      }
+    },
+    "integer-demand-two": {
+      "theorems": [
+        "IntegerDemand.Spec.RECT2"
+      ],
+      "solution_module": "RectSpec",
+      "challenge_module": "ChallengeRect2",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "kernels": [
+        "Lean default",
+        "NanoDa"
+      ],
+      "members": {
+        "AdmittedSolutionIntegerDemandTwo.lean": "3073c406f7e5cb38e802b2e6a25c6880b619536578a8a7dca34041880b70c048",
+        "ChallengeRect2Wrong.lean": "f18608cf82572a6158db3cab72a32792a7a62d9c9fb86b07ecbaa1522e3e7124",
+        "admitted.json": "621df311f11c6f48247e18f106d5d8cfabcdb6e827f9712f4a0edffb856e3ac2",
+        "admitted.ndjson": "ea0cbc982e25d85e18c533d9e51b534c4467062340f833bd28320e3d2c710763",
+        "positive.json": "e395cf50ae7832e0fe8240638369f6adcf96545179c0aa9913ed63b84ecada22",
+        "wrong.json": "c6250e21ae6f211ce52db04b81a446a33b843df38d41dd19b383c3b66f60eada",
+        "wrong.ndjson": "bff25204d3a4edf1c1f3a89623b01eccf255c6b9f248ad513aa37d65b8d5f354"
+      },
+      "positive_exports": {
+        "challenge": {
+          "member": "integer-demand-two/challenge.ndjson",
+          "sha256": "b6ca4ce633ac688197ea67d396bb155804c2c71b5bc58a2f036f41ab12014a5e"
+        },
+        "solution": {
+          "member": "integer-demand-two/solution.ndjson",
+          "sha256": "6ca47791fa874378633530ba4e4c86da7df0be84660ae494f379c7a14cf577c5"
+        }
+      },
+      "verified_checks": {
+        "positive": {
+          "result": "both kernels accepted",
+          "receipt_sha256": "125e283c1699c88dbd83256281c6eb3c8d79563df272a4688cb9995c620cd7b8",
+          "log_sha256": "5b304adfe00c8107856812ee5184f11fcb2582fe7931ce1f2038375a4cce8171"
+        },
+        "wrong": {
+          "result": "altered statement rejected",
+          "receipt_sha256": "fcd8733b25080ff133b5616e195c71cec5191d5708a9fc7cdc22213b37ba3b9d",
+          "log_sha256": "dfe4fa8e3c3615dab2578c1ca0a0b85ef048d52225790c99f4910fb448d71f8a"
+        },
+        "admitted": {
+          "result": "admitted solution rejected",
+          "receipt_sha256": "e2669e7deac5ae5f759944ca42a75c2073bc98455651c9063fd3f6a158488cff",
+          "log_sha256": "ffc1065f609b1fa8a2f6f54473846bae73479aaaf459a90493e2e9bd06a54e2b"
+        }
+      }
+    }
+  },
+  "export_archive_sha256": "4936e66ec0922ac244b0311f0e9d996da04c69951c46b795c779fcb3f231e261",
+  "replay_archive_sha256": "813a5532ded1f9af0a46545ef3938c3a1209205188f0a9a191d88f7cbcaab260",
+  "boundary": "Reproduced exact renamed source and exported statements with shared definitions. Both kernels accepted every positive pair; altered statements and admitted solutions rejected. Independent consumer replay is a separate action."
+}

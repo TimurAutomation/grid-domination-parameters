@@ -1,0 +1,353 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\AtBeginDocument{\DeclareFontShape{T1}{lmr}{m}{n}{<-10> ec-lmr10 <10-12> ec-lmr10 <12-> ec-lmr12}{}}
+\usepackage[margin=23mm,top=20mm,bottom=20mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage[hidelinks,hyperfootnotes=false]{hyperref}
+\DeclareMathSizes{12}{12}{9}{7}
+\DeclareMathSizes{10}{10}{8}{8}
+\DeclareMathSizes{11}{11}{8}{8}
+\DeclareMathSizes{10.95}{10.95}{8}{8}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}\linespread{1.02}
+\setlength{\emergencystretch}{3em}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\raggedbottom
+\theoremstyle{definition}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\pos}[1]{(#1)_+}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\ball}{B}
+
+\title{Technical Supplement to Exact Broadcast Densities and Integer-Demand Domination Bounds on Grid Graphs}
+\author{Timur Bakhodirkhodzhaev}
+\date{10 December 2026}
+\hypersetup{pdftitle={Technical Supplement to Exact Broadcast Densities and Integer-Demand Domination Bounds on Grid Graphs},pdfauthor={Timur Bakhodirkhodzhaev},pdfsubject={Companion article DOI: 10.5281/zenodo.25020020}}
+\begin{document}
+\begin{center}\vspace*{-3mm}
+{\fontsize{21}{25}\selectfont\bfseries Technical Supplement\par}
+\vspace{2mm}
+{\large\bfseries to Exact Broadcast Densities and Integer-Demand Domination Bounds on Grid Graphs\par}
+\vspace{2mm}{\normalsize Timur Bakhodirkhodzhaev\par}
+\vspace{1mm}{\normalsize\href{https://orcid.org/0009-0009-0068-8582}{\underline{ORCID: 0009-0009-0068-8582}}\par}
+\vspace{1mm}{\small 10 December 2026\quad Companion article: \href{https://doi.org/10.5281/zenodo.25020020}{\underline{DOI}}\par}
+\end{center}
+\par\smallskip\begingroup\leftskip=4mm\rightskip=4mm plus 1.5em\relax\fontsize{11}{13.5}\selectfont\noindent{\fontsize{12}{14}\selectfont\bfseries Abstract}\par\smallskip\noindent
+This supplement specifies the finite certificates and selected local-to-global steps used in the companion article. It gives the complete sparse integer corner-transfer table for unrestricted broadcast density \(1/8\), the four Boolean formulas and their short contradiction traces for density \(1/16\), and detailed boundary estimates. It also explains the directed-credit count and rational packing and demand-scaling steps. All certificate data are exact integers or Boolean literals. The two graph models are distinct; this supplement adds no new optimum or priority claim.
+\par\smallskip\par\endgroup\smallskip
+\begingroup\renewcommand{\thefootnote}{}\footnotetext{\normalfont\textbf{Keywords:} broadcast domination; finite certificates; truncated square tiling; Hall's theorem; rational packing; integer domination. \par\textbf{MSC2020:} 05C69 (primary); 05C12, 05C63, 05C72 (secondary).}\endgroup
+\section{Scope and physical graph}
+Theorem numbers refer to the companion article \cite{main}. Sections 2--3 here specify the finite premises of Theorem 10, Section 4 details Theorem 11, and Sections 5--6 give the certificate reconstruction for Theorem 12. Section 7 explains the open-rectangle estimates of Theorems 14--15. The other results and source comparisons remain in the companion article. The exact data files \texttt{corner-charge-exact.json} and \texttt{component-hall.json}, and their checking programs, accompany this document.
+Write \(i=0,1,2,3\) for N,E,S,W, with displacement vectors \(d_i=(0,1),(1,0),(0,-1),(-1,0)\), respectively. A vertex \((x,y,i)\) is represented by the retained integer point \(3(x,y)+d_i\). Join distinct retained points at Chebyshev distance one. This produces the internal four-cycle and the bridge from port \(i\) to port \(i+2\bmod4\) in cell \((x,y)+d_i\), and no other edges.
+For a root \(v\), generate balls by \(B_0(v)=\{v\}\) and
+\[
+ B_{s+1}(v)=B_s(v)\cup\bigcup_{u\in B_s(v)}N(u).
+\]
+Every step moves a cell coordinate by at most one. Radius two therefore requires only a finite local box; the actual radius-two ball consists of four same-cell ports, three ports in the facing cell, and one bridge partner in each adjacent direction. Its size is nine.
+The radius-three ball of an N root has the following exact cell offsets and reached ports, obtained from the neighbor recurrence.
+\begin{center}\begin{tabular}{rl}\toprule Cell displacement & Reached ports\\\midrule
+$(-1,0)$ & N, E, S\\
+$(-1,1)$ & E\\
+$(0,-1)$ & N\\
+$(0,0)$ & N, E, S, W\\
+$(0,1)$ & N, E, S, W\\
+$(1,0)$ & N, S, W\\
+$(1,1)$ & W\\
+
+\bottomrule\end{tabular}\end{center}
+There are five N positions, forming the cross \(K=\{(0,0),(\pm1,0),(0,\pm1)\}\), and four of each other port type. Rotation gives the corresponding incidence at every root. These exact local counts are the geometric inputs to the two certificates.
+\section{The corner-transfer certificate}
+Represent selected ports by a four-bit mask \(m\), and write \(k(m)\) for its population count. For strength three and demand one, each central receiver must have a selected vertex within its radius-two ball. In a star \((m,n_0,n_1,n_2,n_3)\), the latter four masks refer to cardinal neighboring cells. When \(m\ne0\) the center is feasible. When \(m=0\), port \(i\) is covered precisely when the neighbor \(i\) selects its facing port or either cycle neighbor of that port, or either neighbor \(i-1,i+1\) selects its facing port.
+Let \(R_i(m)\) move bit \(j\) to \(j-i\bmod4\) and \(S(m)\) move bit \(j\) to \(1-j\bmod4\). For \((x,y,z)=(R_i(m),R_i(n),R_i(e))\) define
+\[
+ \kappa_i(m,n,e)=\min_{\rm lex}\{(x,y,z),(S(x),S(z),S(y))\}.
+\]
+The reflection interchanges the two corner directions. Put \(F_i(m,n,e)=c(\kappa_i(m,n,e))\), where \(c\) is the table below. There are 2080 canonical keys, 303 nonzero values, each in \([-7,5]\). Every unlisted key has value zero.
+The two finite inequalities are
+\begin{align}
+ 16k(m)+\sum_{i=0}^3 F_i(m,n_i,n_{i+1})&\ge8,\label{eq:star}\\
+ F_0(A,B,D)+F_1(B,C,A)+F_2(C,D,B)+F_3(D,A,C)&\le0.\label{eq:square}
+\end{align}
+The first ranges over every center-feasible star with indices modulo four. The second ranges over every square in bottom-left, top-left, top-right, bottom-right order. The three following tables give the entire nonzero part of the certificate in canonical enumeration order, not an illustrative subset.
+\clearpage
+\begin{table}[p]\centering\normalsize\renewcommand{\arraystretch}{1.12}
+\caption{Nonzero corner-transfer coefficients, part 1 of 3.}
+\begin{tabular}{rr@{\qquad}rr@{\qquad}rr}\toprule
+Key & Value & Key & Value & Key & Value\\\midrule
+$(0,0,0)$ & $-2$ & $(0,0,8)$ & $4$ & $(0,0,9)$ & $3$\\
+$(0,0,10)$ & $4$ & $(0,0,11)$ & $3$ & $(0,0,12)$ & $5$\\
+$(0,0,13)$ & $4$ & $(0,0,14)$ & $5$ & $(0,0,15)$ & $4$\\
+$(0,1,1)$ & $2$ & $(0,1,2)$ & $2$ & $(0,1,3)$ & $2$\\
+$(0,1,4)$ & $2$ & $(0,1,5)$ & $2$ & $(0,1,6)$ & $2$\\
+$(0,1,7)$ & $2$ & $(0,1,8)$ & $2$ & $(0,1,9)$ & $1$\\
+$(0,1,10)$ & $2$ & $(0,1,11)$ & $1$ & $(0,1,12)$ & $3$\\
+$(0,1,13)$ & $2$ & $(0,1,14)$ & $3$ & $(0,1,15)$ & $2$\\
+$(0,2,1)$ & $2$ & $(0,2,3)$ & $2$ & $(0,2,4)$ & $2$\\
+$(0,2,5)$ & $2$ & $(0,2,6)$ & $2$ & $(0,2,7)$ & $2$\\
+$(0,2,8)$ & $2$ & $(0,2,9)$ & $1$ & $(0,2,10)$ & $2$\\
+$(0,2,11)$ & $1$ & $(0,2,12)$ & $3$ & $(0,2,13)$ & $2$\\
+$(0,2,14)$ & $3$ & $(0,2,15)$ & $2$ & $(0,3,3)$ & $2$\\
+$(0,3,4)$ & $2$ & $(0,3,5)$ & $2$ & $(0,3,6)$ & $2$\\
+$(0,3,7)$ & $2$ & $(0,3,8)$ & $2$ & $(0,3,9)$ & $1$\\
+$(0,3,10)$ & $2$ & $(0,3,11)$ & $1$ & $(0,3,12)$ & $3$\\
+$(0,3,13)$ & $2$ & $(0,3,14)$ & $3$ & $(0,3,15)$ & $2$\\
+$(0,4,4)$ & $2$ & $(0,4,5)$ & $2$ & $(0,4,6)$ & $2$\\
+$(0,4,7)$ & $2$ & $(0,4,8)$ & $2$ & $(0,4,9)$ & $1$\\
+$(0,4,10)$ & $2$ & $(0,4,11)$ & $1$ & $(0,4,12)$ & $3$\\
+$(0,4,13)$ & $2$ & $(0,4,14)$ & $3$ & $(0,4,15)$ & $2$\\
+$(0,5,4)$ & $2$ & $(0,5,5)$ & $2$ & $(0,5,6)$ & $2$\\
+$(0,5,7)$ & $2$ & $(0,5,9)$ & $1$ & $(0,5,10)$ & $2$\\
+$(0,5,11)$ & $1$ & $(0,5,12)$ & $3$ & $(0,5,13)$ & $2$\\
+$(0,5,14)$ & $3$ & $(0,5,15)$ & $2$ & $(0,6,4)$ & $1$\\
+$(0,6,5)$ & $1$ & $(0,6,6)$ & $1$ & $(0,6,7)$ & $1$\\
+$(0,6,12)$ & $2$ & $(0,6,13)$ & $1$ & $(0,6,14)$ & $2$\\
+$(0,6,15)$ & $1$ & $(0,7,4)$ & $1$ & $(0,7,5)$ & $1$\\
+$(0,7,6)$ & $1$ & $(0,7,7)$ & $1$ & $(0,7,12)$ & $2$\\
+$(0,7,13)$ & $1$ & $(0,7,14)$ & $2$ & $(0,7,15)$ & $1$\\
+$(0,8,4)$ & $2$ & $(0,8,5)$ & $2$ & $(0,8,6)$ & $2$\\
+$(0,8,7)$ & $2$ & $(0,8,12)$ & $3$ & $(0,8,13)$ & $2$\\
+$(0,8,14)$ & $3$ & $(0,8,15)$ & $2$ & $(0,9,5)$ & $2$\\
+$(0,9,6)$ & $2$ & $(0,9,7)$ & $2$ & $(0,9,12)$ & $3$\\
+\bottomrule\end{tabular}\end{table}
+\begin{table}[p]\centering\normalsize\renewcommand{\arraystretch}{1.12}
+\caption{Nonzero corner-transfer coefficients, part 2 of 3.}
+\begin{tabular}{rr@{\qquad}rr@{\qquad}rr}\toprule
+Key & Value & Key & Value & Key & Value\\\midrule
+$(0,9,13)$ & $2$ & $(0,9,14)$ & $3$ & $(0,9,15)$ & $2$\\
+$(0,10,5)$ & $2$ & $(0,10,7)$ & $2$ & $(0,10,12)$ & $3$\\
+$(0,10,13)$ & $2$ & $(0,10,14)$ & $3$ & $(0,10,15)$ & $2$\\
+$(0,11,7)$ & $2$ & $(0,11,12)$ & $3$ & $(0,11,13)$ & $2$\\
+$(0,11,14)$ & $3$ & $(0,11,15)$ & $2$ & $(0,12,12)$ & $4$\\
+$(0,12,13)$ & $3$ & $(0,12,14)$ & $4$ & $(0,12,15)$ & $3$\\
+$(0,13,13)$ & $3$ & $(0,13,14)$ & $4$ & $(0,13,15)$ & $3$\\
+$(0,14,13)$ & $2$ & $(0,14,15)$ & $2$ & $(0,15,15)$ & $2$\\
+$(1,0,0)$ & $-2$ & $(1,0,1)$ & $-4$ & $(1,0,2)$ & $-2$\\
+$(1,0,3)$ & $-2$ & $(1,0,4)$ & $-2$ & $(1,0,5)$ & $-2$\\
+$(1,0,6)$ & $-1$ & $(1,0,7)$ & $-2$ & $(1,0,8)$ & $-2$\\
+$(1,0,9)$ & $-1$ & $(1,0,11)$ & $-2$ & $(1,0,15)$ & $-1$\\
+$(1,1,0)$ & $-2$ & $(1,2,0)$ & $-2$ & $(1,3,0)$ & $-2$\\
+$(1,6,0)$ & $-1$ & $(1,7,0)$ & $-2$ & $(1,9,0)$ & $-1$\\
+$(1,10,0)$ & $-2$ & $(1,11,0)$ & $-2$ & $(1,15,0)$ & $-1$\\
+$(3,0,0)$ & $-4$ & $(3,0,1)$ & $-6$ & $(3,0,2)$ & $-2$\\
+$(3,0,3)$ & $-1$ & $(3,0,4)$ & $-2$ & $(3,0,5)$ & $-1$\\
+$(3,0,6)$ & $-2$ & $(3,0,7)$ & $-1$ & $(3,0,8)$ & $-2$\\
+$(3,0,9)$ & $-3$ & $(3,0,10)$ & $-2$ & $(3,0,11)$ & $-1$\\
+$(3,0,12)$ & $-2$ & $(4,0,0)$ & $-2$ & $(4,0,1)$ & $-2$\\
+$(4,0,2)$ & $-2$ & $(4,0,3)$ & $-2$ & $(4,0,5)$ & $-2$\\
+$(4,0,6)$ & $-1$ & $(4,0,7)$ & $-2$ & $(4,0,9)$ & $-1$\\
+$(4,0,11)$ & $-2$ & $(4,0,15)$ & $-1$ & $(4,1,0)$ & $-2$\\
+$(4,2,0)$ & $-2$ & $(4,3,0)$ & $-2$ & $(4,6,0)$ & $-1$\\
+$(4,7,0)$ & $-2$ & $(4,9,0)$ & $-1$ & $(4,10,0)$ & $-2$\\
+$(4,11,0)$ & $-2$ & $(4,15,0)$ & $-1$ & $(5,0,0)$ & $-2$\\
+$(5,0,1)$ & $-6$ & $(5,0,2)$ & $-2$ & $(5,0,3)$ & $-6$\\
+$(5,0,4)$ & $-2$ & $(5,0,5)$ & $-4$ & $(5,0,6)$ & $-2$\\
+$(5,0,7)$ & $-2$ & $(5,0,8)$ & $-2$ & $(5,0,9)$ & $-6$\\
+$(5,0,11)$ & $-2$ & $(5,0,15)$ & $-1$ & $(5,1,0)$ & $-2$\\
+$(5,2,0)$ & $-4$ & $(5,3,0)$ & $-4$ & $(5,6,0)$ & $-1$\\
+$(5,7,0)$ & $-2$ & $(5,9,0)$ & $-1$ & $(5,10,0)$ & $-4$\\
+$(5,11,0)$ & $-2$ & $(5,15,0)$ & $-1$ & $(6,0,0)$ & $-3$\\
+$(6,0,1)$ & $-4$ & $(6,0,2)$ & $-2$ & $(6,0,3)$ & $-4$\\
+\bottomrule\end{tabular}\end{table}
+\begin{table}[p]\centering\normalsize\renewcommand{\arraystretch}{1.12}
+\caption{Nonzero corner-transfer coefficients, part 3 of 3.}
+\begin{tabular}{rr@{\qquad}rr@{\qquad}rr}\toprule
+Key & Value & Key & Value & Key & Value\\\midrule
+$(6,0,5)$ & $-4$ & $(6,0,6)$ & $-1$ & $(6,0,7)$ & $-4$\\
+$(6,0,9)$ & $-1$ & $(6,0,11)$ & $-2$ & $(6,0,15)$ & $-1$\\
+$(6,1,0)$ & $-3$ & $(6,2,0)$ & $-7$ & $(6,3,0)$ & $-5$\\
+$(6,4,0)$ & $-3$ & $(6,5,0)$ & $-1$ & $(6,6,0)$ & $-7$\\
+$(6,7,0)$ & $-3$ & $(6,8,0)$ & $-3$ & $(6,9,0)$ & $-3$\\
+$(6,10,0)$ & $-3$ & $(6,11,0)$ & $-3$ & $(6,12,0)$ & $-1$\\
+$(6,13,0)$ & $-1$ & $(6,14,0)$ & $-1$ & $(6,15,0)$ & $-2$\\
+$(7,0,0)$ & $-5$ & $(7,0,1)$ & $-7$ & $(7,0,2)$ & $-3$\\
+$(7,0,3)$ & $-7$ & $(7,0,4)$ & $-3$ & $(7,0,5)$ & $-7$\\
+$(7,0,6)$ & $-3$ & $(7,0,7)$ & $-7$ & $(7,0,8)$ & $-3$\\
+$(7,0,9)$ & $-6$ & $(7,0,10)$ & $-3$ & $(7,0,11)$ & $-7$\\
+$(7,0,12)$ & $-3$ & $(7,0,13)$ & $-3$ & $(7,0,14)$ & $-3$\\
+$(7,1,0)$ & $-2$ & $(7,2,0)$ & $-6$ & $(7,3,0)$ & $-6$\\
+$(7,4,0)$ & $-2$ & $(7,5,0)$ & $-2$ & $(7,6,0)$ & $-6$\\
+$(7,7,0)$ & $-4$ & $(7,8,0)$ & $-2$ & $(7,9,0)$ & $-2$\\
+$(7,10,0)$ & $-6$ & $(7,11,0)$ & $-2$ & $(7,12,0)$ & $-2$\\
+$(7,15,0)$ & $-1$ & $(12,0,0)$ & $-2$ & $(12,0,1)$ & $-3$\\
+$(12,0,2)$ & $-2$ & $(12,0,3)$ & $-2$ & $(12,0,5)$ & $-2$\\
+$(12,0,6)$ & $-1$ & $(12,0,7)$ & $-2$ & $(12,0,9)$ & $-1$\\
+$(12,0,11)$ & $-2$ & $(12,0,15)$ & $-1$ & $(13,0,0)$ & $-3$\\
+$(13,0,1)$ & $-7$ & $(13,0,2)$ & $-3$ & $(13,0,3)$ & $-7$\\
+$(13,0,4)$ & $-3$ & $(13,0,5)$ & $-7$ & $(13,0,6)$ & $-3$\\
+$(13,0,7)$ & $-5$ & $(13,0,8)$ & $-3$ & $(13,0,9)$ & $-7$\\
+$(13,0,10)$ & $-3$ & $(13,0,11)$ & $-7$ & $(13,0,12)$ & $-1$\\
+$(13,0,13)$ & $-1$ & $(13,0,14)$ & $-1$ & $(13,0,15)$ & $-2$\\
+$(13,1,0)$ & $-2$ & $(13,2,0)$ & $-4$ & $(13,3,0)$ & $-4$\\
+$(13,6,0)$ & $-3$ & $(13,7,0)$ & $-4$ & $(13,9,0)$ & $-1$\\
+$(13,10,0)$ & $-4$ & $(13,11,0)$ & $-4$ & $(13,15,0)$ & $-4$\\
+$(15,0,0)$ & $-6$ & $(15,0,1)$ & $-7$ & $(15,0,2)$ & $-3$\\
+$(15,0,3)$ & $-7$ & $(15,0,4)$ & $-3$ & $(15,0,5)$ & $-7$\\
+$(15,0,6)$ & $-3$ & $(15,0,7)$ & $-7$ & $(15,0,8)$ & $-3$\\
+$(15,0,9)$ & $-7$ & $(15,0,10)$ & $-3$ & $(15,0,11)$ & $-7$\\
+$(15,0,12)$ & $-3$ & $(15,0,13)$ & $-7$ & $(15,0,15)$ & $-4$\\
+\bottomrule\end{tabular}\end{table}
+\clearpage
+\section{From the finite inequalities to unrestricted density}
+To verify the table, enumerate every star of five masks and retain exactly those for which each of the four central radius-two balls meets the selected vertices. Evaluate \eqref{eq:star} on those stars. Independently enumerate every ordered square of four masks and evaluate \eqref{eq:square}. The exact checks give:
+\begin{center}\begin{tabular}{lr}\toprule
+Quantity & Value\\\midrule
+All star masks & 1,048,576\\
+Center-feasible stars & 1,041,680\\
+Minimum feasible star value & 8\\
+Stars with equality & 54,984\\
+All square masks & 65,536\\
+Maximum square value & 0\\
+Squares with equality & 56,775\\\bottomrule
+\end{tabular}\end{center}
+These are previously established results of exhaustive finite integer checks using the retained-point model. No optimization tolerance enters the proof. The corresponding universal finite conditions are also certified in the formal proof. For a useful negative control, an empty center with all four neighbors full is feasible; replacing the transfer table by zero would make the star value zero, violating the required bound.
+Let \(A_\ell=[-\ell,\ell]^2\cap\Z^2\), \(N_\ell=(2\ell+1)^2\) and \(T_\ell=\sum_{v\in A_\ell} k(m(v))\). In an arbitrary infinite feasible cover, sum \eqref{eq:star} over \(A_\ell\). Every complete interior plaquette contributes a nonpositive sum by \eqref{eq:square}. There are \((2\ell)^2\) complete plaquettes, leaving exactly \(4N_\ell-4(2\ell)^2=16\ell+4\) corner terms. Each is at most five. Thus
+\[
+ 16T_\ell\ge8N_\ell-5(16\ell+4).
+\]
+After division by \(64N_\ell\) the error tends to zero. The centered face windows and centered cell windows have the same normalized lower limit by the boundary equivalence in the companion article. The lower bound \(1/8\) does not assume periodicity or existence of a density limit. The known distance-two pattern from \cite{Carevic}, described and verified in the companion article, attains it.
+\section{Directed credits for demand two}
+In an empty central cell, the clipped strength-three signal at port \(i\) is \(2f_i+a_i+f_{i-1}+f_{i+1}\), with \(f_i\) the facing-port indicator and \(a_i\) the number of its two selected cycle neighbors. The radius-two list in Section 1 proves this directly. Clipping a single signal at two preserves demand-two feasibility.
+Give each directed bridge into an empty cell \(f_i+\ind_{\{f_i=0,\ a_i=2\}}\) credits. If there are at least two facing indicators, two credits arrive immediately. If exactly one at \(i\), the opposite port \(i+2\) has no facing or adjacent-facing contribution, so \(a_{i+2}=2\) provides another credit. If none are one, each \(a_i=2\). Thus every empty cell receives at least two credits.
+A sending cell with \(k\) selected ports has \(k\) possible facing credits. A special credit requires an unselected port both of whose cyclic neighbors are selected. For two selected ports this occurs twice when opposite and never when adjacent; for three selected ports it occurs at the unique unselected port. The other cases are immediate:
+\begin{center}
+\begin{tabular}{r|rrrrr}
+\(k\)&0&1&2&3&4\\\hline
+Maximum special credits&0&0&2&1&0\\
+Total upper bound \(k+2(k-1)_+\)&0&1&4&7&10
+\end{tabular}
+\end{center}
+The ring \(A_{\ell+1}\setminus A_\ell\) has \(8(\ell+1)\) cells, each emitting at most ten credits. If \(E_\ell\) is the empty-cell count, summation yields
+\[
+ 2E_\ell\le3T_\ell-2(N_\ell-E_\ell)+80(\ell+1).
+\]
+Consequently \(2N_\ell\le3T_\ell+80(\ell+1)\), and division by \(12N_\ell\) gives the unrestricted density lower bound \(1/6\). The period-six witness of Cervantes and Harris \cite[Theorem 4.6]{CH} attains it.
+\section{The directional excess and Hall reduction}
+Work on a rectangular even torus of periods at least 20 for strength four and demand one. Let \(P\) be its number of cells, \(T\) the number of towers, \(X\) the N-tower cells, and \(U=X+K\). At each N receiver \(v\), let \(a(v)\) and \(b(v)\) count N and non-N towers in its radius-three ball, and \(g(v)=a(v)+b(v)-\max(1,a(v))\). Coverage gives \(g(v)\ge0\). The directional incidence gives \(\sum a=5|X|\), \(\sum b=4(T-|X|)\); also \(\sum\max(1,a)=P+5|X|-|U|\). Hence
+\begin{equation}4T-P=4|X|-|U|+\sum_vg(v).\label{eq:excess}\end{equation}
+Connect N towers whose crosses meet. Unit axial and diagonal displacements give overlap two, axial length two gives overlap one. Distinct components have disjoint cross unions. A component of \(p\) vertices with a strong (overlap-two) edge has a spanning tree including that edge: begin with five points, add at most three for that edge and at most four for every other edge, giving union size at most \(4p\).
+In a component with only axial length-two edges, all centers have the same two coordinate parities. Among the five inverse cross centers at any point, at most two have the required parity. Every overlap is a single edge midpoint. For \(e\) edges the union size is exactly \(5p-e\). A cycle gives \(e\ge p\), so only axial trees (including singletons) have deficit one. An injection of one \(g\)-token per tree suffices in \eqref{eq:excess}.
+\subsection{Representatives and the stencil}
+Lift an axial tree along its unique paths. Choose its lowest-\(y\), then rightmost center. At that representative \(z\), the N port is selected and the N ports at the ten displacements
+\[
+ (\pm1,0),(0,\pm1),(\pm1,\pm1),(0,-2),(2,0)
+\]
+are not. The first eight would give a strong edge, and the last two contradict the extremum choice. Different components' representatives have torus Manhattan distance greater than two. Assign a token from one of the receivers at \(z+S_0\), where
+\[
+ S_0=\{(-1,-2),(-1,0),(0,-1),(1,-2),(1,0)\}.
+\]
+Each receiver has capacity \(g\). If Hall fails, choose an inclusion-minimal nonempty deficient subset \(J\). For a positive receiver adjacent to \(d\) members of \(J\), \(g<d\): otherwise removing all \(d\) of those representatives removes at least \(g\) capacity and leaves a smaller deficient set (if none remain the original set was not deficient).
+The inverse stencil offsets are \((1,2),(1,0),(0,1),(-1,2),(-1,0)\). The only pairs at Manhattan distance greater than two are \(\{(-1,2),(1,0)\}\) and \(\{(-1,0),(1,2)\}\). No triple meets the distance constraint. Every positive receiver thus has \(d=2,g=1\). Regard it as an edge between the two representatives, with displacement \((\pm2,\pm2)\). A given pair has only one shared receiver. The graph on \(J\) is connected by minimality, and has fewer edges than vertices by deficiency, so it is a tree.
+Lift it along its unique paths. At its highest-\(y\) representative, only the two downward stencil points \((-1,-2),(1,-2)\) can have positive capacity; either side point would force an upward neighbor, while the middle cannot share. A positive point is N-covered by its downward representative, hence \(a>0,b=g=1\). At all other stencil positions \(g=0\), equivalent under coverage to \(b\le1\) and \(ab=0\). There are exactly four subsets of positive downward points. Each gives the finite contradiction below.
+\section{Explicit Boolean contradiction certificates}
+Let \(V=\{-5,\ldots,5\}^2\times\{0,1,2,3\}\). Define \(C=\bigcup_{v\in V} B_3(v)\), sorted in ascending lexicographic order of \((x,y,i)\). Number its elements \(1,\ldots,668\) and associate the Boolean variable \(x_w\) with the tower at vertex \(w\). This indexing can be reconstructed from Section 1; it is independent of any solver. All 484 initial coverage clauses are
+\[
+ \bigvee_{w\in B_3(v)}x_w\qquad(v\in V).
+\]
+Each has 17 literals. All variables in \(C\) are included, even those outside the receiver window. No exterior tower is set to zero.
+A guard for an N representative \(z\) consists of the unit clause for its selected N port and ten negative unit clauses for its forbidden displacements above. Always include the root guard at \((0,0)\). For an N receiver \(v\), let \(I_N(v),I_O(v)\) be the five N and twelve non-N variables in its ball. To impose \(g(v)=0\), use all clauses
+\[
+ \neg x_i\vee\neg x_j\quad(i,j\in I_O(v),\,i<j),
+ \qquad
+ \neg x_i\vee\neg x_j\quad(i\in I_N(v),\,j\in I_O(v)).
+\]
+There are \(66+60=126\) such clauses. With coverage these express exactly the zero condition. For a positive downward point \((x,-2)\), \(x\in\{-1,1\}\), include the guard at \((2x,-2)\), and impose exactly one non-N tower at the receiver by a positive disjunction of its twelve non-N variables and their 66 negative pairs. Its N coverage follows from the indicated representative.
+Use a two-bit mask \(m\) to select the left and right positive downward slots. The remaining stencil positions use the zero-capacity clauses. The formula sizes are thus
+\[
+ 484+11+(5-k(m))126+k(m)(11+67)=1125-48k(m).
+\]
+The exact literal lists are reproduced by this specification and supplied in the companion data file.
+\subsection{The complete RUP additions}
+A clause \(L\) is accepted by reverse unit propagation (RUP) if the current formula with all literals of \(L\) made false yields contradiction under unit propagation. Keeping clauses that a trace instructs to delete is sound: a contradiction obtained with a subset remains a contradiction with the larger clause database. Each of the following sequences ends in the empty clause, denoted \(\bot\). These are all the additions of the four stored traces, in order.
+\paragraph{Mask 0.} 1125 initial clauses.
+\[
+\begin{array}{rl}
+1. & x_{328}\lor x_{326}\lor x_{327}\lor x_{380}\\
+2. & \neg x_{328}\\
+3. & \neg x_{326}\\
+4. & \neg x_{327}\\
+5. & \bot\\
+\end{array}
+\]
+\paragraph{Mask 1.} 1077 initial clauses.
+\[
+\begin{array}{rl}
+1. & x_{328}\lor x_{327}\lor x_{326}\lor x_{380}\\
+2. & \neg x_{328}\\
+3. & \neg x_{326}\\
+4. & \bot\\
+\end{array}
+\]
+\paragraph{Mask 2.} 1077 initial clauses.
+\[
+\begin{array}{rl}
+1. & x_{328}\lor x_{326}\lor x_{327}\lor x_{380}\\
+2. & \neg x_{328}\\
+3. & \neg x_{326}\\
+4. & \bot\\
+\end{array}
+\]
+\paragraph{Mask 3.} 1029 initial clauses.
+\[
+\begin{array}{rl}
+1. & x_{328}\lor x_{327}\lor x_{326}\lor x_{380}\\
+2. & \neg x_{328}\\
+3. & \neg x_{326}\\
+4. & \bot\\
+\end{array}
+\]
+
+The common variables in these traces have the following physical meaning:
+\begin{center}\begin{tabular}{rrl}\toprule Variable & Cell & Port\\\midrule
+326 & $(0,-2)$ & E\\
+327 & $(0,-2)$ & S\\
+328 & $(0,-2)$ & W\\
+380 & $(1,-2)$ & W\\
+
+\bottomrule\end{tabular}\end{center}
+For each addition, assign its literals false; scan the initial formula and all previously added clauses. A clause with all literals false gives contradiction. A clause with just one unassigned literal and all others false forces that literal true. Repeat until contradiction or no new assignment. The supplied exact checker verifies the first outcome for every addition, including the final empty clause. Its accepted counts are respectively 5, 4, 4, 4. Satisfiable controls when the \(g\)-conditions are removed demonstrate that the guards and coverage alone are not incorrectly asserted to be contradictory.
+\subsection{Completing the unrestricted argument}
+The four finite contradictions exclude the highest representative of any minimal deficient set. Hall's theorem assigns a token to every axial-tree component, so \(\sum g\ge|U|-4|X|\). Equation \eqref{eq:excess} yields \(4T\ge P\), and the torus density is at least \(1/16\).
+For an arbitrary infinite cover, preserve the towers in a rectangular window with even cell dimensions \(M,N\ge20\) and fill a width-three inner boundary collar with all ports. An interior radius-three witness stays within the window; a collar receiver is itself a tower. Periodic repetition gives a torus cover. The number of added towers is at most
+\[
+ 4[MN-(M-6)(N-6)]=4(6M+6N-36).
+\]
+Hence the original window contains at least \(MN/4-4(6M+6N-36)\) towers. Dividing by \(4MN\) gives the lower limit \(1/16\) as both dimensions diverge. Odd centered windows can be enlarged by at most one row and one column at perimeter cost. This proves an unrestricted lower bound rather than merely a periodic one. The known distance-three pattern from \cite{Carevic} supplies equality, as described in the companion article.
+\section{Integer-demand domination on open rectangles}
+Here \(G=P_m\times P_n\) with \(m,n\ge3\), not the truncated square tiling. Let \(\mathcal A\) be its closed-neighborhood matrix. The Fibonacci profile \(a_i^{(k)}=F_iF_{k+1-i}/(3F_k+F_{k-1})\) has zero ghost values \(a_0^{(k)}=a_{k+1}^{(k)}=0\) and obeys \(3a_i+a_{i-1}+a_{i+1}=1\) for \(1\le i\le k\). Summing counts interior terms five times and the endpoint terms four times, giving \(5C_k-a_1-a_k=k\) with \(C_k=\sum_i a_i\). Symmetry gives \(C_k=k/5+2a_1/5\).
+For \(a=a^{(m)},b=a^{(n)}\), let \(u_{ij}=a_i+b_j-1/5\) and
+\[
+ c_{ij}=\ind_{\{i=1,m\}}(1/5-b_j)_+
+        +\ind_{\{j=1,n\}}(1/5-a_i)_+,\qquad y=u-c.
+\]
+Extend the profiles by these zero ghost values. The full five-term closed cross sum of \(u\), including ghosts, equals one by the recurrences. Omitting a ghost row subtracts \(b_j-1/5\); omitting a ghost column subtracts \(a_i-1/5\). Both omissions are counted at corners. Thus \(\mathcal Au-1\le c\), and \(\mathcal Ac\ge c\) follows from the unit diagonal and nonnegative entries. Consequently \(\mathcal Ay\le1\).
+The article establishes \(a_i,b_j>1/8\) and endpoint weights at least \(3/11\). In the interior, \(y>1/4-1/5\); on a single boundary the correction is either zero or the positive deficit of the other profile, giving lower bounds \(3/11+1/8-1/5>0\) and \(3/11+1/4-2/5>0\). At a corner both endpoint weights exceed \(1/5\) so there is no correction. Hence \(y\ge0\).
+Summing the corrections counts each deficit twice; with \(S_k=\sum_i(1/5-a_i^{(k)})_+\) the dual mass is
+\[
+ \mathcal L=nC_m+mC_n-mn/5-2S_m-2S_n .
+\]
+For feasible nonnegative integer \(f\), symmetry gives \(q\mathcal L\le y^\top\mathcal Af=f^\top\mathcal Ay\le\sum f\). Rounding up uses integrality of the objective. The comparison to the published fractional bound of Hare \cite{Hare} in the article has the smaller dimension first; a strict real improvement is not always strict after rounding. The stated threshold for demand two is retained.
+\clearpage
+\subsection{Eventual stabilization in demand}
+For a fixed rectangle, let \(\rho\) be the real optimum at unit demand. Each coordinate may be truncated at one, because the matrix is a \(0/1\) closed-neighborhood matrix. The resulting rational compact polytope is nonempty and has a rational optimum \(z\). Choose any positive integer \(d\) making \(dz\) integral and let \(w=d\rho=\sum dz\in\Z\).
+Let \(\Gamma_q\) denote the integer optimum at demand \(q\ge0\). Feasibility follows from constant demand weights, and a minimum exists by well-ordering of the nonnegative integer objective. Scaling the real lower bound gives \(\Gamma_q\ge q\rho\). Adding \(dz\) to a minimizer yields \(\Gamma_{q+d}\le\Gamma_q+w\). At \(q=td\), the integral vector \(tdz\) attains the real bound, giving \(\Gamma_{td}=tw\). For each \(0\le r<d\),
+\[
+ h_t=d\Gamma_{r+td}-(r+td)w
+\]
+is a nonnegative nonincreasing integer sequence. It can decrease strictly only finitely often. Taking the maximum stabilization threshold over the finitely many residues proves the eventual law \(\Gamma_{q+d}=\Gamma_q+w\). This is an existential threshold for every fixed rectangle and every such denominator, not an explicit uniform transient over rectangle sizes.
+\section{Availability and scope}
+The companion archive contains the full finite tables, checker programs, formal statements and solutions, and independent proof exports. The displayed certificate data are sufficient to reconstruct the finite inequalities and Boolean contradiction inputs without any optimization solver. The unrestricted conclusions rely on the analytic local-to-global arguments, not on testing finite examples. This supplement introduces no additional solved task or novelty claim.
+This work was carried out with substantial assistance from GPT-6.2.
+\begin{thebibliography}{9}
+\normalsize\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{main} T. Bakhodirkhodzhaev, \emph{Exact Broadcast Densities and Integer-Demand Domination Bounds on Grid Graphs}, manuscript v1. \href{https://doi.org/10.5281/zenodo.25020020}{\underline{DOI}}.
+\bibitem{CH} J. Cervantes and P. E. Harris, \((t,r)\) broadcast domination numbers and densities of the truncated square tiling graph, \emph{Research in the Mathematical Sciences} 13, 36 (2026). \href{https://doi.org/10.1007/s40687-026-00623-0}{\underline{DOI}}.
+\bibitem{Carevic} M. M. Carevi\'c, Domination Numbers on an Octagonal Chain and an Octagonal Grid, \emph{Ukrainian Mathematical Journal} (2025), English translation. \href{https://doi.org/10.1007/s11253-025-02432-0}{\underline{DOI}}.
+\bibitem{Hare} E. O. Hare, Fibonacci Numbers and Fractional Domination of \(P_m\times P_n\), \emph{The Fibonacci Quarterly} 32 (1994), 69--73. \href{https://www.fq.math.ca/Scanned/32-1/hare.pdf}{Journal copy}.
+\end{thebibliography}
+\end{document}
