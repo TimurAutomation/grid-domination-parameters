@@ -323,7 +323,7 @@ Allow a representative $z$ to receive one token at any point in
 \[
  z+S_0,\qquad S_0=\{(-1,-2),(-1,0),(0,-1),(1,-2),(1,0)\},
 \]
-with $g(v)$ separate tokens available at $v$. If the capacitated Hall condition fails, choose an inclusion-minimal nonempty deficient subset $J$ of representatives. For any positive-capacity neighbor $v$, let $d$ be the number of adjacent representatives of $J$. Then $g(v)<d$; otherwise removing all $d$ of these representatives deletes at least $g(v)$ capacity, leaving a smaller deficient set (if no representative remains, the original set was not deficient).
+with $g(v)$ separate tokens available at $v$. If the capacitated Hall condition \cite{Hall1935} fails, choose an inclusion-minimal nonempty deficient subset $J$ of representatives. For any positive-capacity neighbor $v$, let $d$ be the number of adjacent representatives of $J$. Then $g(v)<d$; otherwise removing all $d$ of these representatives deletes at least $g(v)$ capacity, leaving a smaller deficient set (if no representative remains, the original set was not deficient).
 
 The inverse stencil is $\{(1,2),(1,0),(0,1),(-1,2),(-1,0)\}$. Since distinct representatives are at Manhattan distance greater than two, only the pairs $\{(-1,2),(1,0)\}$ and $\{(-1,0),(1,2)\}$ are possible at a shared receiver, and no triple is possible. Thus, every positive neighbor has $d=2,g(v)=1$. Regard each positive receiver as an edge, whose representatives differ by $(\pm2,\pm2)$. There are no duplicate edges. The resulting graph on $J$ is connected, since a deficient component would otherwise be a smaller deficient set. It has fewer edges than vertices, hence is a tree.
 
@@ -446,6 +446,8 @@ For $m\ge15$ the strict difference exceeds $162/275>1/2$, so twice the differenc
 \end{proof}
 
 \subsection{Fixed-rectangle scaling in the demand}\label{integer-demand-period}
+The eventual quasi-polynomial behavior of parametric integer programming is known from Shen's general results \cite[Theorem 1.3]{Shen2018}. Here we give a direct proof of eventual affine scaling for integer domination, identifying an admissible period from any rational fractional optimum.
+
 \begin{theorem}[Eventual demand scaling]\label{thm:period}
 Fix a rectangle $G=P_m\times P_n$ with $m,n\ge3$. Let
 \[
@@ -526,5 +528,7 @@ Each table is a finite check on the actual port graph, with translations extendi
 \href{https://arxiv.org/abs/2502.00134v1}{arXiv:2502.00134v1}.
 \bibitem{Bonomo} F. Bonomo et al., Domination parameters with number 2: Interrelations and algorithmic consequences, \emph{Discrete Applied Mathematics} 235 (2018), 23--50.
 \href{https://doi.org/10.1016/j.dam.2017.08.017}{\underline{DOI}}.
+\bibitem{Hall1935} P. Hall, On Representatives of Subsets, \emph{Journal of the London Mathematical Society} s1-10 (1935), 26--30. \href{https://doi.org/10.1112/jlms/s1-10.37.26}{\underline{DOI}}.
+\bibitem{Shen2018} B. Shen, Parametrizing an Integer Linear Program by an Integer, \emph{SIAM Journal on Discrete Mathematics} 32(1) (2018), 173--190. \href{https://doi.org/10.1137/16M1102458}{\underline{DOI}}.
 \end{thebibliography}
 \end{document}

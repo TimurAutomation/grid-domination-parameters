@@ -1,6 +1,6 @@
 # Exact Broadcast Densities and Integer-Demand Domination Bounds on Grid Graphs
 
-Timur Bakhodirkhodzhaev — [ORCID](https://orcid.org/0009-0009-0068-8582). Manuscript version v1.1. 10 December 2026. [DOI](https://doi.org/10.5281/zenodo.25020020).
+Timur Bakhodirkhodzhaev — [ORCID](https://orcid.org/0009-0009-0068-8582). Manuscript version v2. 10 December 2026. [DOI](https://doi.org/10.5281/zenodo.25020020).
 
 [Read the paper](Article.en.pdf) · [LaTeX source](Article.en.tex).
 
@@ -18,7 +18,7 @@ For integer-weight domination on Cartesian products of paths, a boundary-correct
 
 **MSC2020:** 05C69 (primary); 05C12, 05C63, 05C72 (secondary).
 
-## Statements and scope
+## Main results
 
 The first thirteen statements use the binary broadcast model on the truncated square tiling. The final two use nonnegative integer vertex weights on Cartesian products of paths. These are distinct covering models. Let N = 4mn + 2m + 2n and b = 2(m+n+2) in the first model. All claims below retain their exact graph and parameter hypotheses.
 
@@ -108,13 +108,13 @@ For the Cartesian product of paths with m,n≥3 and integer demand q≥0, the op
 
 ### 15. Eventual demand scaling
 
-For each fixed Cartesian rectangle with m,n≥3, the fractional optimum is rational and attained. If an optimal fractional vector z has integral scaling dz and w=dρ, then the integer optimum at demand td equals tw for all nonnegative integer t; the optimum eventually increases by w after adding demand d. The threshold is existential and graph-dependent, not a uniform finite cutoff.
+For each fixed Cartesian rectangle with m,n≥3, the fractional optimum is rational and attained. If an optimal fractional vector z has integral scaling dz and w=dρ, then the integer optimum at demand td equals tw for all nonnegative integer t; the optimum eventually increases by w after adding demand d. The threshold is existential and graph-dependent, not a uniform finite cutoff. General eventual quasi-polynomial behavior in parametric integer programming is known from [Shen (2018)](https://doi.org/10.1137/16M1102458); the direct argument here identifies an admissible period from any rational fractional optimum.
 
-[Read the theorem](Article.en.pdf#page=13).
+[Read the theorem](Article.en.pdf#page=14).
 
-## Initial release
+## Version 2
 
-Initial release: exact unrestricted broadcast densities, finite rectangular bounds, and integer-demand domination results on grid graphs.
+Added references to Hall and Shen and clarified the relationship to general parametric integer programming. Mathematical statements, proofs and formal verification inputs are unchanged.
 
 ## Reproducibility
 

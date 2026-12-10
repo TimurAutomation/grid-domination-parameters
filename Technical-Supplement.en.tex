@@ -241,7 +241,7 @@ are not. The first eight would give a strong edge, and the last two contradict t
 \[
  S_0=\{(-1,-2),(-1,0),(0,-1),(1,-2),(1,0)\}.
 \]
-Each receiver has capacity \(g\). If Hall fails, choose an inclusion-minimal nonempty deficient subset \(J\). For a positive receiver adjacent to \(d\) members of \(J\), \(g<d\): otherwise removing all \(d\) of those representatives removes at least \(g\) capacity and leaves a smaller deficient set (if none remain the original set was not deficient).
+Each receiver has capacity \(g\). If Hall's condition \cite{Hall1935} fails, choose an inclusion-minimal nonempty deficient subset \(J\). For a positive receiver adjacent to \(d\) members of \(J\), \(g<d\): otherwise removing all \(d\) of those representatives removes at least \(g\) capacity and leaves a smaller deficient set (if none remain the original set was not deficient).
 The inverse stencil offsets are \((1,2),(1,0),(0,1),(-1,2),(-1,0)\). The only pairs at Manhattan distance greater than two are \(\{(-1,2),(1,0)\}\) and \(\{(-1,0),(1,2)\}\). No triple meets the distance constraint. Every positive receiver thus has \(d=2,g=1\). Regard it as an edge between the two representatives, with displacement \((\pm2,\pm2)\). A given pair has only one shared receiver. The graph on \(J\) is connected by minimality, and has fewer edges than vertices by deficiency, so it is a tree.
 Lift it along its unique paths. At its highest-\(y\) representative, only the two downward stencil points \((-1,-2),(1,-2)\) can have positive capacity; either side point would force an upward neighbor, while the middle cannot share. A positive point is N-covered by its downward representative, hence \(a>0,b=g=1\). At all other stencil positions \(g=0\), equivalent under coverage to \(b\le1\) and \(ab=0\). There are exactly four subsets of positive downward points. Each gives the finite contradiction below.
 \section{Explicit Boolean contradiction certificates}
@@ -345,9 +345,10 @@ The companion archive contains the full finite tables, checker programs, formal 
 This work was carried out with substantial assistance from GPT-6.2.
 \begin{thebibliography}{9}
 \normalsize\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
-\bibitem{main} T. Bakhodirkhodzhaev, \emph{Exact Broadcast Densities and Integer-Demand Domination Bounds on Grid Graphs}, manuscript v1.1. \href{https://doi.org/10.5281/zenodo.25020020}{\underline{DOI}}.
+\bibitem{main} T. Bakhodirkhodzhaev, \emph{Exact Broadcast Densities and Integer-Demand Domination Bounds on Grid Graphs}, manuscript v2. \href{https://doi.org/10.5281/zenodo.25020020}{\underline{DOI}}.
 \bibitem{CH} J. Cervantes and P. E. Harris, \((t,r)\) broadcast domination numbers and densities of the truncated square tiling graph, \emph{Research in the Mathematical Sciences} 13, 36 (2026). \href{https://doi.org/10.1007/s40687-026-00623-0}{\underline{DOI}}.
 \bibitem{Carevic} M. M. Carevi\'c, Domination Numbers on an Octagonal Chain and an Octagonal Grid, \emph{Ukrainian Mathematical Journal} (2025), English translation. \href{https://doi.org/10.1007/s11253-025-02432-0}{\underline{DOI}}.
 \bibitem{Hare} E. O. Hare, Fibonacci Numbers and Fractional Domination of \(P_m\times P_n\), \emph{The Fibonacci Quarterly} 32 (1994), 69--73. \href{https://doi.org/10.1080/00150517.1994.12429258}{\underline{DOI}}; \href{https://www.fq.math.ca/Scanned/32-1/hare.pdf}{Journal copy}.
+\bibitem{Hall1935} P. Hall, On Representatives of Subsets, \emph{Journal of the London Mathematical Society} s1-10 (1935), 26--30. \href{https://doi.org/10.1112/jlms/s1-10.37.26}{\underline{DOI}}.
 \end{thebibliography}
 \end{document}
