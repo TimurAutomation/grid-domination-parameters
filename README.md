@@ -1,6 +1,6 @@
 # Exact Broadcast Densities and Integer-Demand Domination Bounds on Grid Graphs
 
-Timur Bakhodirkhodzhaev — [ORCID](https://orcid.org/0009-0009-0068-8582). Manuscript version v1. 10 December 2026. [DOI](https://doi.org/10.5281/zenodo.25020020).
+Timur Bakhodirkhodzhaev — [ORCID](https://orcid.org/0009-0009-0068-8582). Manuscript version v1.1. 10 December 2026. [DOI](https://doi.org/10.5281/zenodo.25020020).
 
 [Read the paper](Article.en.pdf) · [LaTeX source](Article.en.tex).
 

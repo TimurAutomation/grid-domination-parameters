@@ -6,7 +6,7 @@ authors:
   - family-names: Bakhodirkhodzhaev
     given-names: Timur
     orcid: "https://orcid.org/0009-0009-0068-8582"
-version: "v1"
+version: "v1.1"
 license: Apache-2.0
 preferred-citation:
   type: article
@@ -15,6 +15,6 @@ preferred-citation:
     - family-names: Bakhodirkhodzhaev
       given-names: Timur
       orcid: "https://orcid.org/0009-0009-0068-8582"
-  version: "v1"
+  version: "v1.1"
   doi: "10.5281/zenodo.25020020"
   url: "https://doi.org/10.5281/zenodo.25020020"
