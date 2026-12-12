@@ -1,0 +1,201 @@
+{
+  "status": "PASS",
+  "records": [
+    {
+      "width": 13,
+      "state": "EXACT",
+      "alpha": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "5/6",
+        "5/6",
+        "1/2",
+        "1/6",
+        "1/6"
+      ],
+      "scale": 6,
+      "potential_sha256": "4f02a0905d0bd802756ccea0af6ad070969e30b606f7cf3dc93620b462f21ae4",
+      "kappa": [
+        "11/3",
+        "11/3",
+        "11/3",
+        "11/3",
+        "11/3"
+      ],
+      "waste_constant": [
+        "22/3",
+        "22/3",
+        "22/3",
+        "22/3",
+        "22/3"
+      ],
+      "upper_gap": [
+        3,
+        2,
+        3,
+        3,
+        3
+      ],
+      "states_per_layer": 450410
+    },
+    {
+      "width": 14,
+      "state": "EXACT",
+      "alpha": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "2/3",
+        "7/9",
+        "2/9",
+        "1/3"
+      ],
+      "scale": 9,
+      "potential_sha256": "aeb18f5ec0a0ee1ea245a7ff649ffd1a48cb813e5196f7b93e90f007c1704023",
+      "kappa": [
+        "46/9",
+        "49/9",
+        "50/9",
+        "49/9",
+        "5"
+      ],
+      "waste_constant": [
+        "92/9",
+        "98/9",
+        "100/9",
+        "98/9",
+        "10"
+      ],
+      "upper_gap": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "states_per_layer": 450410
+    },
+    {
+      "width": 15,
+      "state": "EXACT",
+      "alpha": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "scale": 2,
+      "potential_sha256": "7cb4d52d00e2b1f44b23a4cf0f20a02294a8ddb1d07e83e2106703699c9ce7ce",
+      "kappa": [
+        "5",
+        "6",
+        "13/2",
+        "6",
+        "11/2"
+      ],
+      "waste_constant": [
+        "10",
+        "12",
+        "13",
+        "12",
+        "11"
+      ],
+      "upper_gap": [
+        4,
+        3,
+        2,
+        3,
+        3
+      ],
+      "states_per_layer": 450410
+    },
+    {
+      "width": 16,
+      "state": "EXACT",
+      "alpha": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1/2",
+        "1/2"
+      ],
+      "scale": 2,
+      "potential_sha256": "49a3c93fca6158ac83706594453d663909c901317f4a6b9def9a79938ff6541e",
+      "kappa": [
+        "7",
+        "8",
+        "9",
+        "9",
+        "7"
+      ],
+      "waste_constant": [
+        "14",
+        "16",
+        "18",
+        "18",
+        "14"
+      ],
+      "upper_gap": [
+        3,
+        3,
+        2,
+        2,
+        3
+      ],
+      "states_per_layer": 450410
+    },
+    {
+      "width": 17,
+      "state": "EXACT",
+      "alpha": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1/2"
+      ],
+      "scale": 2,
+      "potential_sha256": "48da93686f572a65319c222bc53104e456e3dacb29ffd59fa16fcf6fcd82c5ca",
+      "kappa": [
+        "7",
+        "8",
+        "9",
+        "9",
+        "8"
+      ],
+      "waste_constant": [
+        "14",
+        "16",
+        "18",
+        "18",
+        "16"
+      ],
+      "upper_gap": [
+        3,
+        3,
+        3,
+        2,
+        3
+      ],
+      "states_per_layer": 450410
+    }
+  ],
+  "boundary": "Anchored five-layer inequalities, all original lengths n>=11; independent relaxed sides only, no unproved finite exact formula."
+}

@@ -1,0 +1,1603 @@
+{
+  "status": "PASS",
+  "patterns": 220,
+  "phase_orbits": 44,
+  "allowed_tags": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    12,
+    16,
+    17,
+    18,
+    20,
+    21,
+    24,
+    32,
+    33,
+    36,
+    48,
+    64,
+    65,
+    66,
+    68,
+    69,
+    72,
+    80,
+    81,
+    84,
+    96,
+    128,
+    129,
+    132,
+    144,
+    192
+  ],
+  "edge_count": 585067,
+  "edge_classes": {
+    "zero_H": 139990,
+    "positive_H": 445077
+  },
+  "edge_sha256": "f558f4e60ef5882595ce0698244ee26bbb8ec7f197687907fb467b2517486c65",
+  "all_cyclic_simple_period5": true,
+  "simple_cycle_common_period": 5,
+  "max_rank": 11,
+  "reports": [
+    {
+      "sequence": [
+        0,
+        3,
+        12,
+        48,
+        192
+      ],
+      "nodes": 179103,
+      "edges": 92207,
+      "components": 179103,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 6,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        0,
+        6,
+        24,
+        96,
+        129
+      ],
+      "nodes": 175556,
+      "edges": 91195,
+      "components": 175556,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 6,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        0,
+        9,
+        36,
+        144,
+        66
+      ],
+      "nodes": 175556,
+      "edges": 91195,
+      "components": 175556,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 6,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        0,
+        12,
+        48,
+        192,
+        3
+      ],
+      "nodes": 179103,
+      "edges": 92207,
+      "components": 179103,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 6,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        1,
+        2,
+        12,
+        48,
+        192
+      ],
+      "nodes": 157421,
+      "edges": 81529,
+      "components": 157421,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 6,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        1,
+        5,
+        24,
+        96,
+        129
+      ],
+      "nodes": 153302,
+      "edges": 80191,
+      "components": 153298,
+      "cyclic_components": 1,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {
+        "5": 1
+      },
+      "max_condensation_rank": 8,
+      "rank_tight": true,
+      "cyclic_nodes": 5
+    },
+    {
+      "sequence": [
+        1,
+        6,
+        24,
+        96,
+        128
+      ],
+      "nodes": 153567,
+      "edges": 80166,
+      "components": 153567,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 11,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        1,
+        8,
+        36,
+        144,
+        66
+      ],
+      "nodes": 153567,
+      "edges": 80166,
+      "components": 153567,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 11,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        1,
+        9,
+        36,
+        144,
+        65
+      ],
+      "nodes": 153302,
+      "edges": 80191,
+      "components": 153298,
+      "cyclic_components": 1,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {
+        "5": 1
+      },
+      "max_condensation_rank": 8,
+      "rank_tight": true,
+      "cyclic_nodes": 5
+    },
+    {
+      "sequence": [
+        1,
+        12,
+        48,
+        192,
+        2
+      ],
+      "nodes": 157421,
+      "edges": 81529,
+      "components": 157421,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 6,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        2,
+        4,
+        24,
+        96,
+        129
+      ],
+      "nodes": 153806,
+      "edges": 80354,
+      "components": 153806,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 6,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        2,
+        5,
+        24,
+        96,
+        128
+      ],
+      "nodes": 140777,
+      "edges": 74046,
+      "components": 140777,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 6,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        2,
+        8,
+        36,
+        144,
+        65
+      ],
+      "nodes": 140777,
+      "edges": 74046,
+      "components": 140777,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 6,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        2,
+        9,
+        36,
+        144,
+        64
+      ],
+      "nodes": 153806,
+      "edges": 80354,
+      "components": 153806,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 6,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        3,
+        4,
+        24,
+        96,
+        128
+      ],
+      "nodes": 153548,
+      "edges": 80003,
+      "components": 153548,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 6,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        3,
+        8,
+        36,
+        144,
+        64
+      ],
+      "nodes": 153548,
+      "edges": 80003,
+      "components": 153548,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 6,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        4,
+        18,
+        72,
+        32,
+        129
+      ],
+      "nodes": 168273,
+      "edges": 87176,
+      "components": 168273,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 6,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        4,
+        18,
+        72,
+        33,
+        128
+      ],
+      "nodes": 154320,
+      "edges": 80404,
+      "components": 154320,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 6,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        4,
+        21,
+        84,
+        80,
+        66
+      ],
+      "nodes": 161042,
+      "edges": 84106,
+      "components": 161042,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 7,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        4,
+        21,
+        84,
+        81,
+        65
+      ],
+      "nodes": 153779,
+      "edges": 80591,
+      "components": 153779,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 11,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        5,
+        17,
+        72,
+        32,
+        129
+      ],
+      "nodes": 162163,
+      "edges": 84262,
+      "components": 162163,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 7,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        5,
+        17,
+        72,
+        33,
+        128
+      ],
+      "nodes": 148129,
+      "edges": 77490,
+      "components": 148129,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 7,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        5,
+        20,
+        84,
+        80,
+        66
+      ],
+      "nodes": 155361,
+      "edges": 81338,
+      "components": 155357,
+      "cyclic_components": 1,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {
+        "5": 1
+      },
+      "max_condensation_rank": 7,
+      "rank_tight": true,
+      "cyclic_nodes": 5
+    },
+    {
+      "sequence": [
+        5,
+        20,
+        84,
+        81,
+        65
+      ],
+      "nodes": 147979,
+      "edges": 77823,
+      "components": 147975,
+      "cyclic_components": 1,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {
+        "5": 1
+      },
+      "max_condensation_rank": 7,
+      "rank_tight": true,
+      "cyclic_nodes": 5
+    },
+    {
+      "sequence": [
+        5,
+        21,
+        84,
+        80,
+        65
+      ],
+      "nodes": 147979,
+      "edges": 77823,
+      "components": 147975,
+      "cyclic_components": 1,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {
+        "5": 1
+      },
+      "max_condensation_rank": 7,
+      "rank_tight": true,
+      "cyclic_nodes": 5
+    },
+    {
+      "sequence": [
+        5,
+        21,
+        84,
+        81,
+        64
+      ],
+      "nodes": 153779,
+      "edges": 80591,
+      "components": 153779,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 11,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        6,
+        16,
+        72,
+        32,
+        129
+      ],
+      "nodes": 180360,
+      "edges": 93085,
+      "components": 180360,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 6,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        6,
+        16,
+        72,
+        33,
+        128
+      ],
+      "nodes": 166438,
+      "edges": 86313,
+      "components": 166438,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 6,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        6,
+        20,
+        84,
+        80,
+        65
+      ],
+      "nodes": 155361,
+      "edges": 81338,
+      "components": 155357,
+      "cyclic_components": 1,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {
+        "5": 1
+      },
+      "max_condensation_rank": 7,
+      "rank_tight": true,
+      "cyclic_nodes": 5
+    },
+    {
+      "sequence": [
+        6,
+        20,
+        84,
+        81,
+        64
+      ],
+      "nodes": 161042,
+      "edges": 84106,
+      "components": 161042,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 7,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        8,
+        33,
+        132,
+        16,
+        66
+      ],
+      "nodes": 166438,
+      "edges": 86313,
+      "components": 166438,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 6,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        8,
+        33,
+        132,
+        17,
+        65
+      ],
+      "nodes": 148129,
+      "edges": 77490,
+      "components": 148129,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 7,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        8,
+        33,
+        132,
+        18,
+        64
+      ],
+      "nodes": 154320,
+      "edges": 80404,
+      "components": 154320,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 6,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        9,
+        32,
+        132,
+        16,
+        66
+      ],
+      "nodes": 180360,
+      "edges": 93085,
+      "components": 180360,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 6,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        9,
+        32,
+        132,
+        17,
+        65
+      ],
+      "nodes": 162163,
+      "edges": 84262,
+      "components": 162163,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 7,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        9,
+        32,
+        132,
+        18,
+        64
+      ],
+      "nodes": 168273,
+      "edges": 87176,
+      "components": 168273,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 6,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        16,
+        69,
+        20,
+        81,
+        69
+      ],
+      "nodes": 173479,
+      "edges": 90173,
+      "components": 173475,
+      "cyclic_components": 1,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {
+        "5": 1
+      },
+      "max_condensation_rank": 6,
+      "rank_tight": true,
+      "cyclic_nodes": 5
+    },
+    {
+      "sequence": [
+        16,
+        69,
+        21,
+        80,
+        69
+      ],
+      "nodes": 173479,
+      "edges": 90173,
+      "components": 173475,
+      "cyclic_components": 1,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {
+        "5": 1
+      },
+      "max_condensation_rank": 6,
+      "rank_tight": true,
+      "cyclic_nodes": 5
+    },
+    {
+      "sequence": [
+        17,
+        68,
+        20,
+        81,
+        69
+      ],
+      "nodes": 154886,
+      "edges": 81028,
+      "components": 154886,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 8,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        17,
+        68,
+        21,
+        80,
+        69
+      ],
+      "nodes": 154775,
+      "edges": 81028,
+      "components": 154775,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 8,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        17,
+        69,
+        20,
+        81,
+        68
+      ],
+      "nodes": 154775,
+      "edges": 81028,
+      "components": 154775,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 8,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        17,
+        69,
+        21,
+        80,
+        68
+      ],
+      "nodes": 154886,
+      "edges": 81028,
+      "components": 154886,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 8,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        18,
+        68,
+        20,
+        81,
+        68
+      ],
+      "nodes": 147502,
+      "edges": 77337,
+      "components": 147502,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 6,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        18,
+        68,
+        21,
+        80,
+        68
+      ],
+      "nodes": 147502,
+      "edges": 77337,
+      "components": 147502,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 6,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    }
+  ],
+  "cyclic_edges": [
+    {
+      "sequence": [
+        0,
+        3,
+        12,
+        48,
+        192
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        0,
+        6,
+        24,
+        96,
+        129
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        0,
+        9,
+        36,
+        144,
+        66
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        0,
+        12,
+        48,
+        192,
+        3
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        1,
+        2,
+        12,
+        48,
+        192
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        1,
+        5,
+        24,
+        96,
+        129
+      ],
+      "edges": [
+        [
+          5513480,
+          406982980
+        ],
+        [
+          406982980,
+          609289297
+        ],
+        [
+          609289297,
+          823416850
+        ],
+        [
+          823416850,
+          1174700368
+        ],
+        [
+          1174700368,
+          5513480
+        ]
+      ]
+    },
+    {
+      "sequence": [
+        1,
+        6,
+        24,
+        96,
+        128
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        1,
+        8,
+        36,
+        144,
+        66
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        1,
+        9,
+        36,
+        144,
+        65
+      ],
+      "edges": [
+        [
+          72425736,
+          406978896
+        ],
+        [
+          406978896,
+          542382098
+        ],
+        [
+          542382098,
+          906265681
+        ],
+        [
+          906265681,
+          1091850564
+        ],
+        [
+          1091850564,
+          72425736
+        ]
+      ]
+    },
+    {
+      "sequence": [
+        1,
+        12,
+        48,
+        192,
+        2
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        2,
+        4,
+        24,
+        96,
+        129
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        2,
+        5,
+        24,
+        96,
+        128
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        2,
+        8,
+        36,
+        144,
+        65
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        2,
+        9,
+        36,
+        144,
+        64
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        3,
+        4,
+        24,
+        96,
+        128
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        3,
+        8,
+        36,
+        144,
+        64
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        4,
+        18,
+        72,
+        32,
+        129
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        4,
+        18,
+        72,
+        33,
+        128
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        4,
+        21,
+        84,
+        80,
+        66
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        4,
+        21,
+        84,
+        81,
+        65
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        5,
+        17,
+        72,
+        32,
+        129
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        5,
+        17,
+        72,
+        33,
+        128
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        5,
+        20,
+        84,
+        80,
+        66
+      ],
+      "edges": [
+        [
+          75763988,
+          340071493
+        ],
+        [
+          340071493,
+          621888641
+        ],
+        [
+          621888641,
+          824202261
+        ],
+        [
+          824202261,
+          1157976592
+        ],
+        [
+          1157976592,
+          75763988
+        ]
+      ]
+    },
+    {
+      "sequence": [
+        5,
+        20,
+        84,
+        81,
+        65
+      ],
+      "edges": [
+        [
+          71635268,
+          340857925
+        ],
+        [
+          340857925,
+          621888593
+        ],
+        [
+          621888593,
+          823416081
+        ],
+        [
+          823416081,
+          1162105108
+        ],
+        [
+          1162105108,
+          71635268
+        ]
+      ]
+    },
+    {
+      "sequence": [
+        5,
+        21,
+        84,
+        80,
+        65
+      ],
+      "edges": [
+        [
+          72421652,
+          340071697
+        ],
+        [
+          340071697,
+          625230929
+        ],
+        [
+          625230929,
+          823415877
+        ],
+        [
+          823415877,
+          1158762820
+        ],
+        [
+          1158762820,
+          72421652
+        ]
+      ]
+    },
+    {
+      "sequence": [
+        5,
+        21,
+        84,
+        81,
+        64
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        6,
+        16,
+        72,
+        32,
+        129
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        6,
+        16,
+        72,
+        33,
+        128
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        6,
+        20,
+        84,
+        80,
+        65
+      ],
+      "edges": [
+        [
+          71635472,
+          344200213
+        ],
+        [
+          344200213,
+          621102209
+        ],
+        [
+          621102209,
+          824202309
+        ],
+        [
+          824202309,
+          1158762772
+        ],
+        [
+          1158762772,
+          71635472
+        ]
+      ]
+    },
+    {
+      "sequence": [
+        6,
+        20,
+        84,
+        81,
+        64
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        8,
+        33,
+        132,
+        16,
+        66
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        8,
+        33,
+        132,
+        17,
+        65
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        8,
+        33,
+        132,
+        18,
+        64
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        9,
+        32,
+        132,
+        16,
+        66
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        9,
+        32,
+        132,
+        17,
+        65
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        9,
+        32,
+        132,
+        18,
+        64
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        16,
+        69,
+        20,
+        81,
+        69
+      ],
+      "edges": [
+        [
+          5514249,
+          419578240
+        ],
+        [
+          419578240,
+          543167509
+        ],
+        [
+          543167509,
+          889541905
+        ],
+        [
+          889541905,
+          1162101072
+        ],
+        [
+          1162101072,
+          5514249
+        ]
+      ]
+    },
+    {
+      "sequence": [
+        16,
+        69,
+        21,
+        80,
+        69
+      ],
+      "edges": [
+        [
+          6300681,
+          419578192
+        ],
+        [
+          419578192,
+          542381329
+        ],
+        [
+          542381329,
+          893670421
+        ],
+        [
+          893670421,
+          1157972352
+        ],
+        [
+          1157972352,
+          6300681
+        ]
+      ]
+    },
+    {
+      "sequence": [
+        17,
+        68,
+        20,
+        81,
+        69
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        17,
+        68,
+        21,
+        80,
+        69
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        17,
+        69,
+        20,
+        81,
+        68
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        17,
+        69,
+        21,
+        80,
+        68
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        18,
+        68,
+        20,
+        81,
+        68
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        18,
+        68,
+        21,
+        80,
+        68
+      ],
+      "edges": []
+    }
+  ],
+  "boundary": "Complete two-direction tight graph for actual periodic bulk patterns. No theorem for positive-cost transitions or unclassified bulk; universal bridge analytic. If non-simple cycles occur, no simple-cycle pumping claim.",
+  "compatibility": {
+    "1,4": 2,
+    "2,4": 2,
+    "4,1": 2,
+    "4,2": 2,
+    "4,4": 8
+  },
+  "corner_dual": {
+    "denominator": 85,
+    "numerators": [
+      [
+        189,
+        118,
+        111,
+        105,
+        110,
+        170,
+        85
+      ],
+      [
+        118,
+        7,
+        91,
+        99,
+        40,
+        51,
+        85
+      ],
+      [
+        111,
+        91,
+        57,
+        90,
+        125,
+        79,
+        85
+      ],
+      [
+        105,
+        96,
+        96,
+        54,
+        91,
+        85,
+        85
+      ],
+      [
+        113,
+        37,
+        122,
+        94,
+        70,
+        85,
+        85
+      ],
+      [
+        170,
+        57,
+        76,
+        85,
+        85,
+        85,
+        85
+      ],
+      [
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85
+      ]
+    ],
+    "constraints": 63,
+    "lower_num": 924,
+    "lower_den": 85
+  },
+  "rigidity_polynomial": {
+    "G": [
+      0,
+      2,
+      -1,
+      -5,
+      0,
+      3,
+      1
+    ],
+    "A13": [
+      -2,
+      17,
+      -5,
+      -41,
+      -10,
+      21,
+      21,
+      12,
+      3
+    ],
+    "B17": [
+      1,
+      0,
+      -3,
+      -6,
+      -3
+    ],
+    "L": [
+      1,
+      3,
+      6,
+      10,
+      14,
+      17,
+      18,
+      17,
+      14,
+      10,
+      6,
+      3,
+      1
+    ],
+    "division_60_square": true
+  },
+  "boundaries": {
+    "h": 7,
+    "local_radius": 300,
+    "good_run": 1250,
+    "min_side": 615,
+    "period_threshold": 81328,
+    "corner_lower": 11
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "inputs": [
+    {
+      "path": "cnfs/w12-e4--3.cnf",
+      "sha256": "5a87add8ef2f52c901615f8f16aa00adaf0af7e9325db7ce2135286556f0e4c5"
+    },
+    {
+      "path": "cnfs/w12-e3--2.cnf",
+      "sha256": "bb74b5d5678581507cebf73f4d68c2deab81291c1e736e9f39021747509e355b"
+    },
+    {
+      "path": "cnfs/w12-e2--1.cnf",
+      "sha256": "99336e7c0637138e49f060da1afc75cca5599d7ae84f61c47295813c018b753e"
+    },
+    {
+      "path": "cnfs/w12-e1-0.cnf",
+      "sha256": "8606fedc198c8197c8e367b7b56e41926112780f2efb32bd46582af849f694c9"
+    },
+    {
+      "path": "cnfs/w13-e4--1.cnf",
+      "sha256": "991a8551982a35c56b9bae89c18cf0b9adfb91832d9e4dc5cd46f4e5f6f7055c"
+    },
+    {
+      "path": "cnfs/w13-e3-0.cnf",
+      "sha256": "9e58f73dbeeb09ec082fda54cecf17a4b270e84f0f1239267c7098922ef9c80f"
+    },
+    {
+      "path": "cnfs/w13-e2-1.cnf",
+      "sha256": "991226c71ccea3be56cd5cc53963b9873e08d86f7b2d6501f0cc293d7704409a"
+    },
+    {
+      "path": "cnfs/w14-e4-1.cnf",
+      "sha256": "55be2371d583cbc3f4b6fee273c22ccf34361735117101366f12a5442b638f78"
+    },
+    {
+      "path": "cnfs/w14-e3-2.cnf",
+      "sha256": "907543f28d9d2a383dc1ee493afae5357be520bee1f452381587e535d2402d20"
+    },
+    {
+      "path": "cnfs/w15-e4-3.cnf",
+      "sha256": "fc9038c8102e0011b13fa1998a8342caa82ccc0070932128316e9e6e02462bc7"
+    }
+  ]
+}

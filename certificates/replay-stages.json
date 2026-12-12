@@ -1,0 +1,147 @@
+{
+  "upper": {
+    "family": "rectangle-computation",
+    "entry": "programs/2026-12-07-rectangle-backextension-replay.py",
+    "bank": "evidence/rectangle-backextension-replay-20261207/inputs"
+  },
+  "deficit11": {
+    "family": "rectangle-computation",
+    "entry": "programs/2026-12-08-rectangle-deficit-frontier.py",
+    "bank": "evidence/rectangle-deficit-frontier-20261208/inputs"
+  },
+  "deficit12": {
+    "family": "rectangle-computation",
+    "entry": "programs/2026-12-08-rectangle-deficit-width12.py",
+    "bank": "evidence/rectangle-deficit-width12-20261208/inputs"
+  },
+  "coupled13to17": {
+    "family": "rectangle-computation",
+    "entry": "programs/2026-12-08-rectangle-coupled-strict-native.py",
+    "bank": "evidence/rectangle-coupled-strict-native-r2-20261208/inputs"
+  },
+  "perimeter": {
+    "family": "rectangle-computation",
+    "entry": "programs/2026-12-08-rectangle-wide-narrow-final.py",
+    "bank": "evidence/rectangle-wide-narrow-final-r2-20261208/inputs"
+  },
+  "paired": {
+    "family": "rectangle-computation",
+    "entry": "programs/2026-12-08-rectangle-narrow-pair-proof.py",
+    "bank": "evidence/rectangle-narrow-pair-proof-20261208/inputs"
+  },
+  "budget12": {
+    "family": "rectangle-computation",
+    "entry": "programs/2026-12-08-rectangle-b12-coupled-proof.py",
+    "bank": "evidence/rectangle-b12-coupled-proof-20261208/inputs"
+  },
+  "width18": {
+    "family": "rectangle-computation",
+    "entry": "programs/2026-12-08-rectangle-width18-proof.py",
+    "bank": "evidence/rectangle-width18-proof-20261208/inputs"
+  },
+  "square18": {
+    "family": "rectangle-computation",
+    "entry": "programs/2026-12-08-rectangle-square18-proof.py",
+    "bank": "evidence/rectangle-square18-proof-20261208/inputs"
+  },
+  "budget14": {
+    "family": "rectangle-computation",
+    "entry": "programs/2026-12-08-rectangle-b14-proof.py",
+    "bank": "evidence/rectangle-b14-proof-20261208/inputs"
+  },
+  "final-nine": {
+    "family": "rectangle-computation",
+    "entry": "programs/2026-12-08-rectangle-demand-two-final-closure.py",
+    "bank": "evidence/rectangle-demand-two-final-closure-20261208/inputs"
+  },
+  "all-length": {
+    "family": "rectangle-computation",
+    "entry": "programs/2026-12-08-rectangle-demand-open-recurrence.py",
+    "bank": "evidence/rectangle-demand-open-recurrence-20261208/inputs"
+  },
+  "all-demand": {
+    "family": "rectangle-computation",
+    "entry": "programs/2026-12-09-rectangle-full-slack-replay.py",
+    "bank": "evidence/rectangle-full-slack-replay-20261209/inputs"
+  },
+  "hard-pairs": {
+    "family": "rectangle-computation",
+    "entry": "programs/2026-12-09-rectangle-hard-final-replay.py",
+    "bank": "evidence/rectangle-hard-final-replay-20261209/inputs"
+  },
+  "phase-1": {
+    "family": "torus-computation",
+    "entry": "programs/2026-12-10-torus-closed-phase-cycle.py",
+    "bank": "evidence/torus-closed-phase-cycle-20261210/inputs"
+  },
+  "phase-2": {
+    "family": "torus-computation",
+    "entry": "programs/2026-12-10-torus-joint-anchor-cycle.py",
+    "bank": "evidence/torus-joint-anchor-cycle-20261210/inputs"
+  },
+  "phase-3": {
+    "family": "torus-computation",
+    "entry": "programs/2026-12-10-torus-triple-anchor-width14.py",
+    "bank": "evidence/torus-triple-anchor-width14-20261210/inputs"
+  },
+  "phase-4": {
+    "family": "torus-computation",
+    "entry": "programs/2026-12-10-torus-four-anchor-width14.py",
+    "bank": "evidence/torus-four-anchor-width14-20261210/inputs"
+  },
+  "phase-5": {
+    "family": "torus-computation",
+    "entry": "programs/2026-12-10-torus-five-anchor-width14.py",
+    "bank": "evidence/torus-five-anchor-width14-20261210/inputs"
+  },
+  "phase-6": {
+    "family": "torus-computation",
+    "entry": "programs/2026-12-10-torus-six-anchor-width14.py",
+    "bank": "evidence/torus-six-anchor-width14-20261210/inputs"
+  },
+  "second-affine": {
+    "family": "torus-computation",
+    "entry": "programs/2026-12-10-torus-final-affine-bridge-check.py",
+    "bank": null
+  },
+  "first-affine": {
+    "family": "torus-computation",
+    "entry": "programs/2026-12-10-torus-small-first-affine.py",
+    "bank": "evidence/torus-small-first-affine-20261210/inputs"
+  },
+  "cut52": {
+    "family": "torus-computation",
+    "entry": "programs/2026-12-10-torus-cut52-check.py",
+    "bank": null
+  },
+  "run-payment": {
+    "family": "torus-computation",
+    "entry": "programs/2026-12-10-torus-all-defect-run-payment-check.py",
+    "bank": null
+  },
+  "q3-perimeter": {
+    "family": "rectangle-computation",
+    "entry": "programs/2026-12-09-rectangle-q3-perimeter.py",
+    "bank": "evidence/rectangle-q3-perimeter-20261209/inputs"
+  },
+  "q3-grammar": {
+    "family": "rectangle-computation",
+    "entry": "programs/2026-12-09-rectangle-q3-global-grammar.py",
+    "bank": "evidence/rectangle-q3-global-grammar-20261209/inputs"
+  },
+  "fixed-six-eight": {
+    "family": "rectangle-computation",
+    "entry": "programs/2026-12-07-rectangle-demand-6x8-exact.py",
+    "bank": "evidence/rectangle-demand-6x8-exact-r2-20261207/inputs"
+  },
+  "fixed-threshold": {
+    "family": "rectangle-computation",
+    "entry": "programs/2026-12-09-rectangle-inverse-threshold-law.py",
+    "bank": null
+  },
+  "q3-compatible": {
+    "family": "integer-demand",
+    "entry": "q3-final-paired.py",
+    "bank": null
+  }
+}

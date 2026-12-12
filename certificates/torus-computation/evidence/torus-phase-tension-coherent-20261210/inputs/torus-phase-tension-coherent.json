@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "scope": "exact coherent physical four-column phase transition cost; exterior row bits retained across every edge",
+  "table": "TABLE 16777216 impossible 64000",
+  "rows": [
+    {
+      "coherent": "true",
+      "sources": 57856,
+      "settled": 59873,
+      "cost": 42
+    }
+  ]
+}

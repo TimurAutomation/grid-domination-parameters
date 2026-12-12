@@ -1,0 +1,20 @@
+{
+  "inputs": [
+    {
+      "path": "cnfs/k7.cnf",
+      "sha256": "c81181a17831a58881a1e83b6b012b32af6d5d9f0cdd72033db2ca030255222d"
+    },
+    {
+      "path": "cnfs/k11.cnf",
+      "sha256": "6d1144e6a56fc83021397740e1932a49fc0b5ab8215bd8f73d875d9f1bef973a"
+    },
+    {
+      "path": "cnfs/k15.cnf",
+      "sha256": "757dc96bfcdf41ff6ebaa83f93355e90ca0ff5fdf858f3a189c47c9d56364300"
+    },
+    {
+      "path": "cnfs/k19.cnf",
+      "sha256": "671b29fe0af7ac86df5baee416cc5f538e6e20c7d5ee5f7477ad9dd2c13a8c17"
+    }
+  ]
+}

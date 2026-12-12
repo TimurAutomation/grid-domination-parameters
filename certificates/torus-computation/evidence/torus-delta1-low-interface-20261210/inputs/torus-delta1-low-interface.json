@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "scope": "complete direct and up-to-four-excess interface banks; literal known endpoint rows",
+  "rows": [
+    {
+      "m": 14,
+      "c": 14,
+      "words": 1,
+      "mandatory_rejected": 0,
+      "min_slack": 4956,
+      "limit_if_other_interface_at_least_m": 1760,
+      "survivors": []
+    },
+    {
+      "m": 14,
+      "c": 16,
+      "words": 26,
+      "mandatory_rejected": 2,
+      "min_slack": 3128,
+      "limit_if_other_interface_at_least_m": 1680,
+      "survivors": []
+    },
+    {
+      "m": 14,
+      "c": 18,
+      "words": 1196,
+      "mandatory_rejected": 570,
+      "min_slack": 1636,
+      "limit_if_other_interface_at_least_m": 1600,
+      "survivors": []
+    },
+    {
+      "m": 18,
+      "c": 18,
+      "words": 1,
+      "mandatory_rejected": 0,
+      "min_slack": 6372,
+      "limit_if_other_interface_at_least_m": 1440,
+      "survivors": []
+    },
+    {
+      "m": 18,
+      "c": 20,
+      "words": 34,
+      "mandatory_rejected": 2,
+      "min_slack": 4656,
+      "limit_if_other_interface_at_least_m": 1360,
+      "survivors": []
+    },
+    {
+      "m": 18,
+      "c": 22,
+      "words": 2618,
+      "mandatory_rejected": 1014,
+      "min_slack": 2728,
+      "limit_if_other_interface_at_least_m": 1280,
+      "survivors": []
+    }
+  ]
+}

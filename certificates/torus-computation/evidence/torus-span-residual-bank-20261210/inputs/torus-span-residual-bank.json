@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "scope": "actual finite necessary derived planar cases, no claims from surviving words",
+  "cases": [
+    {
+      "tag": "18_no_remote",
+      "stats": {
+        "B_words": 206,
+        "H_words": 206
+      },
+      "classes": 0,
+      "replay": [
+        {
+          "m": 18,
+          "n": 48,
+          "min_l": 30,
+          "counts": {},
+          "survivors": []
+        }
+      ]
+    },
+    {
+      "tag": "14_remote_high_waste",
+      "stats": {
+        "B_words": 1364032,
+        "H_words": 1064368
+      },
+      "classes": 0,
+      "replay": [
+        {
+          "m": 14,
+          "n": 40,
+          "min_l": 19,
+          "counts": {},
+          "survivors": []
+        }
+      ]
+    },
+    {
+      "tag": "remote_low_waste",
+      "stats": {
+        "B_words": 36480,
+        "H_words": 69012
+      },
+      "classes": 11,
+      "replay": [
+        {
+          "m": 14,
+          "n": 40,
+          "min_l": 9,
+          "counts": {
+            "caller_cases": 11,
+            "nodes": 20,
+            "excluded": 11
+          },
+          "survivors": []
+        },
+        {
+          "m": 18,
+          "n": 48,
+          "min_l": 13,
+          "counts": {
+            "caller_cases": 12,
+            "nodes": 32,
+            "excluded": 12
+          },
+          "survivors": []
+        }
+      ]
+    }
+  ]
+}

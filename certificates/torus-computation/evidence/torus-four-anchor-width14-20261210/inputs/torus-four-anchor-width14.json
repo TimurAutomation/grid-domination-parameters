@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "scope": "exact relaxed jointly closed four-anchor cycle; shared physical bits, derived cap822",
+  "lines": [
+    "INDIVIDUAL ends=1580 middle=5420",
+    "EXTEND anchors=2 states=14582",
+    "EXTEND anchors=3 states=52710",
+    "EXTEND anchors=4 states=82906",
+    "JOINT states=82906",
+    "QUOTIENT edges=183818 filtered=364 components=266 roots=65 empty=65",
+    "RESULT cap=822 lower=774 exact=true roots_checked=65 roots_total=65 states_visited=7882"
+  ],
+  "result": {
+    "cap": "822",
+    "lower": "774",
+    "exact": "true",
+    "roots_checked": "65",
+    "roots_total": "65",
+    "states_visited": "7882"
+  }
+}

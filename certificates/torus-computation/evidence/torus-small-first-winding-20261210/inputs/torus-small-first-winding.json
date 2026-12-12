@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "scope": "complete cheaper type-change interface screen with only specified actual pure collars",
+  "rows": [
+    {
+      "c": 16,
+      "left": 1,
+      "right": 1,
+      "words": 26,
+      "mandatory_rejected": 2,
+      "min_slack": 3128,
+      "limit": 160,
+      "surviving": []
+    },
+    {
+      "c": 18,
+      "left": 1,
+      "right": 1,
+      "words": 1196,
+      "mandatory_rejected": 570,
+      "min_slack": 1636,
+      "limit": 80,
+      "surviving": []
+    }
+  ]
+}

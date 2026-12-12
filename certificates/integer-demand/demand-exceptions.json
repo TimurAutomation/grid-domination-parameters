@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "m": 5,
+      "n": 9,
+      "q": 4,
+      "cap": 43,
+      "nvars": 7823,
+      "clauses": 29556,
+      "dual_den": 6,
+      "slack_budget": 2,
+      "state": "ENCODED_UNSAT_VERIFIED",
+      "outcome": {
+        "path": "mixed/4ebcb47048561ab52100154329782401e1666f19816c1987709f26b611596b4d/outcome.json",
+        "sha256": "5fda2f0709e1747a77514853c65bce60e593433727d815f1568580a536d5576a"
+      },
+      "sha256": "4ebcb47048561ab52100154329782401e1666f19816c1987709f26b611596b4d"
+    },
+    {
+      "m": 7,
+      "n": 7,
+      "q": 3,
+      "cap": 35,
+      "nvars": 6747,
+      "clauses": 25385,
+      "dual_den": 14,
+      "slack_budget": 7,
+      "state": "ENCODED_UNSAT_VERIFIED",
+      "outcome": {
+        "path": "mixed/725f4cb72006959e5345dfc4d82b34d2109f28770a8496aebcc4994d0291460c/outcome.json",
+        "sha256": "51eb0db665dee53cbcfae3be903b757db2183481226b04ad47b31888dea23c89"
+      },
+      "sha256": "725f4cb72006959e5345dfc4d82b34d2109f28770a8496aebcc4994d0291460c"
+    }
+  ],
+  "boundary": "Only verified UNSAT closes finite exception; SAT is literal feasible witness."
+}

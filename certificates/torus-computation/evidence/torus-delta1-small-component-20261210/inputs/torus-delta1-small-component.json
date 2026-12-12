@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "scope": "planar C<=36,w<=4 with overlap cap4-w; actual cut52 donor with chart fit",
+  "census": {
+    "words": 33907,
+    "raw": 132349
+  },
+  "classes": 1756,
+  "small": [
+    {
+      "m": 14,
+      "n": 40,
+      "counts": {
+        "converted_classes": 312,
+        "local_nodes": 2436,
+        "rejected": 2888
+      },
+      "survivors": []
+    },
+    {
+      "m": 18,
+      "n": 48,
+      "counts": {
+        "converted_classes": 312,
+        "local_nodes": 2436,
+        "rejected": 2888
+      },
+      "survivors": []
+    },
+    {
+      "m": 40,
+      "n": 80,
+      "counts": {
+        "converted_classes": 312,
+        "local_nodes": 2436,
+        "rejected": 2888
+      },
+      "survivors": []
+    }
+  ],
+  "cut52": [
+    {
+      "m": 14,
+      "n": 40,
+      "counts": {
+        "nodes": 3236,
+        "excluded": 364,
+        "chart_excluded": 40
+      },
+      "survivors": []
+    },
+    {
+      "m": 18,
+      "n": 48,
+      "counts": {
+        "nodes": 3141,
+        "excluded": 404
+      },
+      "survivors": []
+    }
+  ]
+}

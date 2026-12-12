@@ -1,0 +1,114 @@
+{
+  "status": "PASS",
+  "scope": "B4/B6 necessary two-branch perimeter lower; exact original U iff both branches excluded",
+  "cap": 2,
+  "corner_keys": 4950,
+  "hist": {
+    "3": 4014,
+    "2": 796,
+    "1": 118,
+    "0": 22
+  },
+  "endpoints": 1164,
+  "rows": [
+    {
+      "m": 0,
+      "n": 0,
+      "budget": 6,
+      "low_branch_lower": 10,
+      "high_branch_lower": 9,
+      "excluded": true
+    },
+    {
+      "m": 0,
+      "n": 3,
+      "budget": 4,
+      "low_branch_lower": 10,
+      "high_branch_lower": 10,
+      "excluded": true
+    },
+    {
+      "m": 1,
+      "n": 1,
+      "budget": 4,
+      "low_branch_lower": 12,
+      "high_branch_lower": 10,
+      "excluded": true
+    },
+    {
+      "m": 1,
+      "n": 2,
+      "budget": 6,
+      "low_branch_lower": 8,
+      "high_branch_lower": 8,
+      "excluded": true
+    },
+    {
+      "m": 2,
+      "n": 1,
+      "budget": 6,
+      "low_branch_lower": 8,
+      "high_branch_lower": 8,
+      "excluded": true
+    },
+    {
+      "m": 2,
+      "n": 2,
+      "budget": 4,
+      "low_branch_lower": 8,
+      "high_branch_lower": 10,
+      "excluded": true
+    },
+    {
+      "m": 3,
+      "n": 0,
+      "budget": 4,
+      "low_branch_lower": 10,
+      "high_branch_lower": 10,
+      "excluded": true
+    },
+    {
+      "m": 3,
+      "n": 3,
+      "budget": 6,
+      "low_branch_lower": 10,
+      "high_branch_lower": 9,
+      "excluded": true
+    }
+  ],
+  "closed": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      3
+    ]
+  ],
+  "matrix_sha256": "98de53d1d44849e35c682d8eeb0ff421f1e48b237854e5879267a0ef74602a49"
+}

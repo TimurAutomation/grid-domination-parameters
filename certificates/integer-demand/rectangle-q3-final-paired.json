@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "full_histogram": {
+    "26": 8,
+    "27": 86,
+    "28": 416,
+    "29": 2324,
+    "30": 11750,
+    "31": 46400,
+    "32": 165881,
+    "33": 530762
+  },
+  "words": 757627,
+  "interfaces": 682196,
+  "bank_raw_sha256": "7af4dd2cc23e7af1ef0c50e67c37ee281bb95e110c696bb94a5b6761f58bf46d",
+  "backward_counts": [
+    88389,
+    82731,
+    85835,
+    81236,
+    73437,
+    51064
+  ],
+  "paired_paths": {
+    "14": [
+      1036,
+      2,
+      0
+    ],
+    "16": [
+      186,
+      1,
+      0
+    ],
+    "19": [
+      2080,
+      0
+    ]
+  },
+  "finite": {
+    "14": {
+      "states": 2067,
+      "matches": 0
+    },
+    "16": {
+      "states": 4,
+      "matches": 0
+    }
+  },
+  "scope": "q3 exact five compatible residue classes all min>=14; all other original domains remain open"
+}

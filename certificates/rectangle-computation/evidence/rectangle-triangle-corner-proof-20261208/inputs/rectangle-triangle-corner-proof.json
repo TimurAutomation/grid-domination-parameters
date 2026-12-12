@@ -1,0 +1,229 @@
+{
+  "status": "PASS",
+  "scope": "actual corners length3>=31 length4>=32; original rectangles min>=18",
+  "triangle": {
+    "status": "PASS",
+    "scope": "actual corner with C+two arm paid costs <=31 and zero core excess",
+    "initial_states": 180,
+    "rows": [
+      {
+        "arm_length": 1,
+        "states": 50,
+        "costs": {
+          "1": 46,
+          "0": 4
+        },
+        "candidate_pairs": 64,
+        "checks": 50
+      },
+      {
+        "arm_length": 2,
+        "states": 16,
+        "costs": {
+          "1": 14,
+          "0": 2
+        },
+        "candidate_pairs": 28,
+        "checks": 64
+      },
+      {
+        "arm_length": 3,
+        "states": 2,
+        "costs": {
+          "1": 2
+        },
+        "candidate_pairs": 2,
+        "checks": 64
+      },
+      {
+        "arm_length": 4,
+        "states": 0,
+        "costs": {},
+        "candidate_pairs": 0,
+        "checks": 66
+      }
+    ],
+    "exhausted": true,
+    "arm_length": 4,
+    "direct_edge_controls": 66,
+    "bank_sha256": "09b2e4841a48d5a2a64ccb8f01481bd8bbe39e279eb99e78c0d7048b2ef3915f",
+    "boundary": "Empty state set proves each actual corner plus those local charges >=32; nonempty is only necessary."
+  },
+  "independent_bank_equal": true,
+  "literal_bank_checks": 90,
+  "independent_diagonals": [
+    {
+      "states": 50,
+      "costs": {
+        "1": 46,
+        "0": 4
+      }
+    },
+    {
+      "states": 16,
+      "costs": {
+        "1": 14,
+        "0": 2
+      }
+    },
+    {
+      "states": 2,
+      "costs": {
+        "1": 2
+      }
+    },
+    {
+      "states": 0,
+      "costs": {}
+    }
+  ],
+  "independent_edge_controls": 415,
+  "independent_receiver_checks": 1140,
+  "old_kernel": 13557,
+  "new_kernel": 3913,
+  "newly_exact": 4725,
+  "newly_reducible": 4919,
+  "counts": [
+    [
+      382,
+      167,
+      55,
+      261,
+      93
+    ],
+    [
+      131,
+      236,
+      355,
+      35,
+      66
+    ],
+    [
+      21,
+      284,
+      197,
+      103,
+      50
+    ],
+    [
+      270,
+      68,
+      178,
+      408,
+      112
+    ],
+    [
+      113,
+      113,
+      108,
+      107,
+      0
+    ]
+  ],
+  "gain_table": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      4,
+      4,
+      4,
+      6,
+      6
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      4,
+      4,
+      4,
+      6,
+      8
+    ]
+  ],
+  "uniform_exact_threshold": 122,
+  "wide_strict_deletion": 130,
+  "wide_optimal_recurrence": 260,
+  "independent_arithmetic_count": true,
+  "boundary": "Retained dimensions not evaluated; exact local charge32 incorporates first four arm transitions and three core diagonals."
+}

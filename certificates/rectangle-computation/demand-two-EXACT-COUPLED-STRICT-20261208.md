@@ -1,0 +1,55 @@
+# Mathematical proof source
+
+Intermediate lemmas; consult the final statement in the article for the full selected domain.
+
+## 1. Single proof objective and applicability
+Write gamma=gamma_2(P_m square P_n), X=2mn+2m+2n, I=[m=n=4 mod5], U=floor(X/5)-I. The earlier theorem supplies a literal constructive cover of mass U for all min>=11. demand-two-ALL-WIDTH-WEIGHTED-OVERLAP-20261208.md gives exact leading coefficient for every m>=11 and finite lower gap at most3 for m13..17. To determine the exact finite correction it is sufficient to compute all physical solutions with mass<=U-1, and retain their minimum or U if none exist. Do not solve every unrestricted state of each large rectangle.
+
+
+Reverse question: why did independent boundary minima leave a gap? Because their full histories may disagree in shared cells and residuals. Why not compute the product of two independent state graphs? It is unnecessarily large and may obscure the physical equivalence. Use one actual common full-width state instead; the two boundary potentials are only safe pruning certificates. Why not enumerate all physical states? The strict counterexample cutoff, backward completion bounds at EVERY cell, and exact dominance by physical state avoid the overwhelming majority of expensive prefixes. No dimension or period ladder.
+
+## 2. Actual physical prefix state, charge and exact transition
+Clip f to {0,1,2}. At each full column boundary keep for each actual row a digit (b_i,r_i), where b_i is current weight, r_i=max(0,2-b_i-a_i-b_(i-1)-b_(i+1)), a_i previous-column weight, vertical outside weights zero. All earlier receiver inequalities are satisfied. During a top-to-bottom new-column sweep the state is a new-column prefix and an old-column suffix. In new prefix the last processed row has not yet received its lower neighbor's contribution; old suffix residuals include both original vertical neighbors, even the one removed. At row i let old digit (b,r), previous new digit (p,u), p=u=0 if absent. Choose every integer c in [r,2], satisfying the old receiver. Replace previous new residual by max(0,u-c) if present, set new digit to (c,max(0,2-c-b-p)). Every actual column choice has exactly this representation, and every such full sequence is feasible for every old receiver.
+
+Increment physical waste by
+ delta=(c-r)_+ + (c+b+p-2)_+ + [i>0](c-u)_+ + [i=0 or i=m-1]c.
+This counts incremental nonnegative receiver excesses and exterior missing-edge weights. Identity for adding a nonnegative contribution c to a partial sum s with residual r=max(0,2-s):
+ (s+c-2)_+-(s-2)_+=(c-r)_+.
+Start artificial left column (b,r)=0 (no ghost receiver required), cost0; its artificial excess is exactly actual first-column missing-edge mass. At a complete t-column prefix with only last-column deficits, accumulated physical charge P equals
+ 5*prefix_mass - 2mt - mass(last) + sum(last residual).
+This follows by summing the actual truncated-neighborhood contributions, plus left and top/bottom missing-edge weights. Finish with all full residuals zero; add mass(last), recovering W=5|f|-2mn exactly. Thus physical cost, feasibility and all future increments depend only on full (b,r) state and accumulated cost. The proof uses the real shared rows, not independent overlapping strip covers.
+
+## 3. Exact auxiliary projections and backward completion inequalities
+Use depth-nine weights from demand-two-ALL-WIDTH-WEIGHTED-OVERLAP-20261208.md, oriented from exterior to interior. For each physical row, the top and reflected bottom coefficients sum exactly1. The top strip omits only the lower ghost of row8; the bottom omits only the upper ghost of row k=m-9 (zero-based). Preserve two auxiliary inner residuals rt,rb alongside full state:
+ - when row8 is newly produced, rt=max(0,2-c-b-p); it does not decrease when the physical ghost row9 is later produced;
+ - when row k is newly produced, rb=max(0,2-c-b), omitting its already processed upper ghost, and decreases by c_next (clipped at0) when row k+1 is produced;
+ - all other projected residuals equal the full residuals. In m17, both inner rows are the same physical receiver; retain BOTH auxiliary residuals, not an independent assignment to that cell.
+At a split, top projected code uses first nine physical digits with last residual replaced by rt. Bottom uses last nine physical digits in physical scan order with first residual replaced by rb. Process top from outer to inner and bottom from inner to outer in the SAME full scan. Both are projections of a single actual full partial grid; overlap weights never vary independently.
+
+For either strip the relaxed local receiver at inner row can be completed using minimal ghost in {0,1,2}; no other receiver is relaxed. Its incremental weighted excess charge is computed by the same positive-part identity with that strip's residual and partial sum. Omitting a ghost only decreases the partial sum and increases the residual, so the incremental charge of a shared receiver cannot exceed its physical charge before weighting. Coefficients partition unity, and outer top and bottom missing-edge weights are counted once. Therefore at EACH physical cell transition the sum of corresponding scaled relaxed charges is at most the scaled physical charge; a true transition projects to two valid relaxed transitions. At end the real missing right-edge mass is the sum of both weighted end masses. This is the necessary lower direction, and never an assertion that a pair of separately feasible paths has a physical realization.
+
+Let d>0 be the common integer coefficient denominator and C_r=5(U(m,n)-1)-2(m+1)n for r=n mod5. It is constant on residue r. For each side's relaxed full boundary state S and layer r, construct integer backward potential G_r(S). For every relaxed column edge S->S' of scaled charge c, require
+ G_r(S) <= 2c-2d+G_(r+1 mod5)(S').
+At every terminal strip state (first eight exterior-to-interior residuals zero, last may use ghost) require
+ G_r(S) <= 2d*weighted_mass(last) - d*C_r.
+Each inequality is checked for the COMPLETE 450410-state strip domain and every legal split transition; no finite horizon or mean-cycle assumption on actual input. Construct G by reverse relaxation initialized from terminal bounds, minimizing against all reverse edges until fixed; the prior mean-one proof guarantees no negative cycles for the shifted edge cost. Any finite values satisfying the inequalities suffice, irrespective of how produced. In physical reverse vertical orientation, use exactly the reflected G (reverse digit order and coefficient order, ghost first rather than last, exterior last); independently check both orientations.
+
+For an arbitrary remaining l-column relaxed path ending at residue r', telescope:
+ G_r(S) <= 2*(scaled future charge - d*l + scaled terminal weighted mass) - d*C_r'.
+For a physical cell split within the next full column, use G_(r+1)-2d and compute the exact min-plus reverse local costs for the remaining rows of that strip; this gives a split completion bound G^split. If a strip has not started yet use split0, if already finished use split9. This includes the -2d shift for the ongoing full column in both strips, regardless of split location. For any actual continuation the sum of these bounds is at most twice its scaled remaining physical charge minus the required two-boundary linear shift and strict-target terminal correction.
+
+## 4. Safe pruning, exact physical dominance, simultaneous reflection and all-length closure
+At a full prefix t maintain integer K=d*(P-2t). During the next physical column add d*delta for each cell, subtract 2d only when the full column finishes. At every intermediate split prune ONLY if
+ 2K+G^split_top+G^split_bottom >0.
+By section3, every completion with total mass<=U-1 at any original length n must satisfy the reverse inequality at all its prefixes, so such pruning cannot remove all optimal strict solutions. At a complete boundary use the two G_r instead. This is a safe proof cutoff on value, not a cutoff on length, period or connected-component size. The artificial early terminal options n<11 in construction of G only weaken the bound; no U existence claim for those lengths is used. At n>=11 the constructive U donor is valid.
+
+The two auxiliary residuals are NOT required to determine future physical feasibility or physical increments. For the same full digit code at the same split keep only the least K, with deterministic tie by auxiliary pair. A more expensive prefix's physical future can be attached to a less expensive prefix with identical full state (all future transitions depend solely on that state). Its total cost is no larger. The retained auxiliary pair belongs to that literal prefix; if it has a strict completion, valid reverse bounds cannot discard it. Thus exact physical dominance is safe even if the discarded auxiliary residuals differ. This is not a relaxation claiming that the discarded projection is itself a continuation of the retained one.
+
+At full column boundary apply ONLY simultaneous reversal of the whole physical row order and swap rt/rb. It preserves actual feasibility and physical cost, reflects both strip allocations together, and preserves their sum bound. Canonicalize by smaller encoded key and expand both full orientations before the next top-to-bottom sweep. Palindromic physical code with different auxiliary pair remains covered by the same physical dominance argument. No independent quotient on the two strips. This is precisely the compatible form of the joint-symmetry argument.
+
+Maintain a map canonical physical digit code -> least K and a deterministic representative auxiliary pair. Exact one-cell DP from zero, all legal c, safe pruning and exact min merge. Every retained entry has an actual prefix, and for every original strict optimum there is a retained prefix of no larger cost at each stage. If any strict solution exists at length n, the minimum terminal K+d*mass(last) among zero-full-residual states satisfying <=d*C_(n mod5) gives its exact minimum mass:
+ (2d(m+1)n+K+d*mass(last))/(5d).
+If no such terminal, actual optimum is U by proven construction. No output repeat is used as a proof of recurrence.
+
+The entire transition/pruning/dominance rule depends only on layer n mod5 and fixed width, not on n itself. If two complete canonical maps (EVERY code, cost, auxiliary representative) match at lengths j and j+p of same layer, all their future maps match by deterministic transition. Therefore gamma(m,n+p)=gamma(m,n)+2(m+1)p/5 for ALL n>=j. The source compares literal sorted map entries, not hashes; a frozen exact anchor is also retained. Prefix values and one full period establish all exceptions to U, if tail offset is zero. Prior forward anchored potentials also bound K below on all prefixes t>=11; backward constraints bound K above. Thus the abstract finite normalized automaton has eventual repetition, but no particular period or threshold is asserted without exact map comparison. Diagnostic resource cap or nonrepeat by finite observation never counted as mathematical exclusion.
+

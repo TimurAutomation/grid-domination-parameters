@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "scope": "exact relaxed jointly closed five-anchor cycle; shared physical bits, derived cap1028",
+  "lines": [
+    "INDIVIDUAL ends=1332 middle=3628",
+    "EXTEND anchors=2 states=9906",
+    "EXTEND anchors=3 states=45936",
+    "EXTEND anchors=4 states=130146",
+    "EXTEND anchors=5 states=208444",
+    "JOINT states=208444",
+    "QUOTIENT edges=420260 filtered=168 components=54 roots=13 empty=13",
+    "RESULT cap=1028 lower=988 exact=true roots_checked=13 roots_total=13 states_visited=324"
+  ],
+  "result": {
+    "cap": "1028",
+    "lower": "988",
+    "exact": "true",
+    "roots_checked": "13",
+    "roots_total": "13",
+    "states_visited": "324"
+  }
+}

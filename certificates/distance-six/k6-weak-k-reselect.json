@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "rows": [
+    {
+      "isolated": false,
+      "demand": 3,
+      "objects": {
+        "small": 19,
+        "site": 68,
+        "weakK": 84
+      },
+      "nodes": 394,
+      "feasible": false,
+      "witness": null
+    },
+    {
+      "isolated": true,
+      "demand": 6,
+      "objects": {
+        "small": 11,
+        "site": 74,
+        "weakK": 68,
+        "B5": 4
+      },
+      "nodes": 14684,
+      "feasible": false,
+      "witness": null
+    }
+  ]
+}

@@ -1,0 +1,973 @@
+{
+  "20": [
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        1,
+        14
+      ],
+      "initial": 0,
+      "seen": 0,
+      "layers": [],
+      "checks": 0,
+      "cap": 1
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        13,
+        14
+      ],
+      "initial": 0,
+      "seen": 0,
+      "layers": [],
+      "checks": 0,
+      "cap": 1
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        3,
+        14
+      ],
+      "initial": 0,
+      "seen": 0,
+      "layers": [],
+      "checks": 0,
+      "cap": 1
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        1,
+        1
+      ],
+      "initial": 0,
+      "seen": 0,
+      "layers": [],
+      "checks": 0,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        1,
+        16
+      ],
+      "initial": 0,
+      "seen": 0,
+      "layers": [],
+      "checks": 0,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        1,
+        4
+      ],
+      "initial": 0,
+      "seen": 0,
+      "layers": [],
+      "checks": 0,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        1,
+        7
+      ],
+      "initial": 0,
+      "seen": 0,
+      "layers": [],
+      "checks": 0,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        1,
+        60
+      ],
+      "initial": 0,
+      "seen": 0,
+      "layers": [],
+      "checks": 0,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        16,
+        1
+      ],
+      "initial": 0,
+      "seen": 0,
+      "layers": [],
+      "checks": 0,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": true,
+      "accepted": [
+        [
+          148357422,
+          148353012,
+          0,
+          1
+        ]
+      ],
+      "graph": [
+        16,
+        16
+      ],
+      "initial": 53,
+      "seen": 53,
+      "layers": [
+        53
+      ],
+      "checks": 135,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        16,
+        4
+      ],
+      "initial": 8,
+      "seen": 8,
+      "layers": [
+        8
+      ],
+      "checks": 27,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": true,
+      "accepted": [
+        [
+          148357422,
+          43580621,
+          0,
+          1
+        ]
+      ],
+      "graph": [
+        16,
+        7
+      ],
+      "initial": 23,
+      "seen": 23,
+      "layers": [
+        23
+      ],
+      "checks": 54,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": true,
+      "accepted": [
+        [
+          148357422,
+          15971697,
+          0,
+          1
+        ]
+      ],
+      "graph": [
+        16,
+        60
+      ],
+      "initial": 206,
+      "seen": 206,
+      "layers": [
+        206
+      ],
+      "checks": 549,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        4,
+        1
+      ],
+      "initial": 0,
+      "seen": 0,
+      "layers": [],
+      "checks": 0,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        4,
+        16
+      ],
+      "initial": 0,
+      "seen": 0,
+      "layers": [],
+      "checks": 0,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        4,
+        4
+      ],
+      "initial": 0,
+      "seen": 0,
+      "layers": [],
+      "checks": 0,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        4,
+        7
+      ],
+      "initial": 0,
+      "seen": 0,
+      "layers": [],
+      "checks": 0,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        4,
+        60
+      ],
+      "initial": 0,
+      "seen": 0,
+      "layers": [],
+      "checks": 0,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        7,
+        1
+      ],
+      "initial": 0,
+      "seen": 0,
+      "layers": [],
+      "checks": 0,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": true,
+      "accepted": [
+        [
+          43644828,
+          148353012,
+          0,
+          1
+        ]
+      ],
+      "graph": [
+        7,
+        16
+      ],
+      "initial": 170,
+      "seen": 170,
+      "layers": [
+        170
+      ],
+      "checks": 270,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        7,
+        4
+      ],
+      "initial": 28,
+      "seen": 28,
+      "layers": [
+        28
+      ],
+      "checks": 54,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": true,
+      "accepted": [
+        [
+          43585791,
+          43639669,
+          0,
+          1
+        ]
+      ],
+      "graph": [
+        7,
+        7
+      ],
+      "initial": 72,
+      "seen": 72,
+      "layers": [
+        72
+      ],
+      "checks": 108,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": true,
+      "accepted": [
+        [
+          43585791,
+          15952014,
+          0,
+          1
+        ]
+      ],
+      "graph": [
+        7,
+        60
+      ],
+      "initial": 660,
+      "seen": 660,
+      "layers": [
+        660
+      ],
+      "checks": 1098,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        60,
+        1
+      ],
+      "initial": 0,
+      "seen": 0,
+      "layers": [],
+      "checks": 0,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": true,
+      "accepted": [
+        [
+          15950617,
+          148353012,
+          0,
+          1
+        ]
+      ],
+      "graph": [
+        60,
+        16
+      ],
+      "initial": 207,
+      "seen": 207,
+      "layers": [
+        207
+      ],
+      "checks": 810,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        60,
+        4
+      ],
+      "initial": 33,
+      "seen": 33,
+      "layers": [
+        33
+      ],
+      "checks": 162,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": true,
+      "accepted": [
+        [
+          15950618,
+          43580621,
+          0,
+          1
+        ]
+      ],
+      "graph": [
+        60,
+        7
+      ],
+      "initial": 91,
+      "seen": 91,
+      "layers": [
+        91
+      ],
+      "checks": 324,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": true,
+      "accepted": [
+        [
+          15970296,
+          15952014,
+          0,
+          1
+        ]
+      ],
+      "graph": [
+        60,
+        60
+      ],
+      "initial": 813,
+      "seen": 813,
+      "layers": [
+        813
+      ],
+      "checks": 3294,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        2,
+        2
+      ],
+      "initial": 0,
+      "seen": 0,
+      "layers": [],
+      "checks": 0,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        42,
+        2
+      ],
+      "initial": 135,
+      "seen": 135,
+      "layers": [
+        135
+      ],
+      "checks": 180,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        2,
+        42
+      ],
+      "initial": 0,
+      "seen": 0,
+      "layers": [],
+      "checks": 0,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": true,
+      "accepted": [
+        [
+          15991380,
+          15989976,
+          0,
+          1
+        ]
+      ],
+      "graph": [
+        42,
+        42
+      ],
+      "initial": 41,
+      "seen": 41,
+      "layers": [
+        41
+      ],
+      "checks": 180,
+      "cap": 0
+    }
+  ],
+  "21": [
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        1,
+        6
+      ],
+      "initial": 0,
+      "seen": 0,
+      "layers": [],
+      "checks": 0,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        59,
+        59
+      ],
+      "initial": 3078,
+      "seen": 3391,
+      "layers": [
+        3078,
+        282,
+        31
+      ],
+      "checks": 29632,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        59,
+        1
+      ],
+      "initial": 0,
+      "seen": 0,
+      "layers": [],
+      "checks": 0,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        59,
+        3
+      ],
+      "initial": 105,
+      "seen": 109,
+      "layers": [
+        105,
+        4
+      ],
+      "checks": 982,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        1,
+        59
+      ],
+      "initial": 0,
+      "seen": 0,
+      "layers": [],
+      "checks": 0,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        1,
+        1
+      ],
+      "initial": 0,
+      "seen": 0,
+      "layers": [],
+      "checks": 0,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        1,
+        3
+      ],
+      "initial": 0,
+      "seen": 0,
+      "layers": [],
+      "checks": 0,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        3,
+        59
+      ],
+      "initial": 1232,
+      "seen": 1232,
+      "layers": [
+        1232
+      ],
+      "checks": 4860,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        3,
+        1
+      ],
+      "initial": 0,
+      "seen": 0,
+      "layers": [],
+      "checks": 0,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        3,
+        3
+      ],
+      "initial": 42,
+      "seen": 42,
+      "layers": [
+        42
+      ],
+      "checks": 162,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        2,
+        2
+      ],
+      "initial": 0,
+      "seen": 0,
+      "layers": [],
+      "checks": 0,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        42,
+        2
+      ],
+      "initial": 584,
+      "seen": 584,
+      "layers": [
+        584
+      ],
+      "checks": 2268,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        2,
+        42
+      ],
+      "initial": 0,
+      "seen": 0,
+      "layers": [],
+      "checks": 0,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        42,
+        42
+      ],
+      "initial": 155,
+      "seen": 265,
+      "layers": [
+        155,
+        102,
+        8
+      ],
+      "checks": 2417,
+      "cap": 0
+    }
+  ],
+  "22": [
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        683,
+        13
+      ],
+      "initial": 189,
+      "seen": 266,
+      "layers": [
+        189,
+        75,
+        2
+      ],
+      "checks": 1607,
+      "cap": 2
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        13,
+        683
+      ],
+      "initial": 189,
+      "seen": 266,
+      "layers": [
+        189,
+        75,
+        2
+      ],
+      "checks": 1607,
+      "cap": 2
+    },
+    {
+      "zero": true,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        2,
+        2
+      ],
+      "initial": 139,
+      "seen": 139,
+      "layers": [
+        139
+      ],
+      "checks": 729,
+      "cap": 0
+    },
+    {
+      "zero": true,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        2,
+        42
+      ],
+      "initial": 3337,
+      "seen": 3337,
+      "layers": [
+        3337
+      ],
+      "checks": 29889,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        13,
+        683
+      ],
+      "initial": 13373,
+      "seen": 15119,
+      "layers": [
+        13373,
+        1690,
+        56
+      ],
+      "checks": 524781,
+      "cap": 2
+    },
+    {
+      "zero": true,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        42,
+        2
+      ],
+      "initial": 36,
+      "seen": 36,
+      "layers": [
+        36
+      ],
+      "checks": 729,
+      "cap": 0
+    },
+    {
+      "zero": true,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        42,
+        42
+      ],
+      "initial": 872,
+      "seen": 1275,
+      "layers": [
+        872,
+        388,
+        14,
+        1
+      ],
+      "checks": 30660,
+      "cap": 0
+    },
+    {
+      "zero": true,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        2,
+        2
+      ],
+      "initial": 139,
+      "seen": 139,
+      "layers": [
+        139
+      ],
+      "checks": 729,
+      "cap": 0
+    },
+    {
+      "zero": true,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        42,
+        2
+      ],
+      "initial": 3337,
+      "seen": 3337,
+      "layers": [
+        3337
+      ],
+      "checks": 29889,
+      "cap": 0
+    },
+    {
+      "zero": false,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        683,
+        13
+      ],
+      "initial": 13373,
+      "seen": 15119,
+      "layers": [
+        13373,
+        1690,
+        56
+      ],
+      "checks": 524781,
+      "cap": 2
+    },
+    {
+      "zero": true,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        2,
+        42
+      ],
+      "initial": 36,
+      "seen": 36,
+      "layers": [
+        36
+      ],
+      "checks": 729,
+      "cap": 0
+    },
+    {
+      "zero": true,
+      "positive": false,
+      "accepted": [],
+      "graph": [
+        42,
+        42
+      ],
+      "initial": 872,
+      "seen": 1275,
+      "layers": [
+        872,
+        388,
+        14,
+        1
+      ],
+      "checks": 30660,
+      "cap": 0
+    }
+  ]
+}

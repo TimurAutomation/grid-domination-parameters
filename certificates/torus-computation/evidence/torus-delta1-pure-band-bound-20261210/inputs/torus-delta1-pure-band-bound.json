@@ -1,0 +1,313 @@
+{
+  "status": "PASS",
+  "scope": "exact arithmetic composition of proved geometric cases; no extrapolation",
+  "bounds": [
+    {
+      "a": 7,
+      "m": 14,
+      "maximum_Delta1_length": 62,
+      "cases": [
+        {
+          "case": "one_planar",
+          "max_length": 56,
+          "argmax": [
+            56,
+            52,
+            23,
+            56,
+            71
+          ]
+        },
+        {
+          "case": "one_spanning",
+          "max_length": 54,
+          "argmax": [
+            54,
+            36,
+            4,
+            54,
+            69
+          ]
+        },
+        {
+          "case": "one_spanning_one_planar",
+          "max_length": 55,
+          "argmax": [
+            55,
+            54,
+            10,
+            59,
+            55
+          ]
+        },
+        {
+          "case": "two_spanning",
+          "max_length": 36,
+          "argmax": [
+            36,
+            72,
+            8,
+            40,
+            36
+          ]
+        },
+        {
+          "case": "two_type_changes_same_0",
+          "max_length": 61,
+          "argmax": [
+            61,
+            52,
+            12,
+            61,
+            74
+          ]
+        },
+        {
+          "case": "two_type_changes_same_1",
+          "max_length": 62,
+          "argmax": [
+            62,
+            62,
+            14,
+            62,
+            73
+          ]
+        }
+      ]
+    },
+    {
+      "a": 9,
+      "m": 18,
+      "maximum_Delta1_length": 63,
+      "cases": [
+        {
+          "case": "one_planar",
+          "max_length": 60,
+          "argmax": [
+            60,
+            52,
+            23,
+            60,
+            77
+          ]
+        },
+        {
+          "case": "one_spanning",
+          "max_length": 45,
+          "argmax": [
+            45,
+            52,
+            8,
+            45,
+            62
+          ]
+        },
+        {
+          "case": "one_spanning_one_planar",
+          "max_length": 47,
+          "argmax": [
+            47,
+            72,
+            15,
+            51,
+            47
+          ]
+        },
+        {
+          "case": "two_type_changes_same_0",
+          "max_length": 63,
+          "argmax": [
+            63,
+            52,
+            8,
+            63,
+            78
+          ]
+        },
+        {
+          "case": "two_type_changes_same_1",
+          "max_length": 63,
+          "argmax": [
+            63,
+            72,
+            15,
+            69,
+            63
+          ]
+        }
+      ]
+    }
+  ],
+  "exact": [
+    {
+      "m": 14,
+      "n": 64,
+      "j": 2,
+      "source_bounds": [
+        112,
+        128
+      ],
+      "before": [
+        113,
+        114
+      ],
+      "after": [
+        114,
+        114
+      ]
+    },
+    {
+      "m": 14,
+      "n": 68,
+      "j": 3,
+      "source_bounds": [
+        119,
+        136
+      ],
+      "before": [
+        120,
+        121
+      ],
+      "after": [
+        121,
+        121
+      ]
+    },
+    {
+      "m": 14,
+      "n": 72,
+      "j": 4,
+      "source_bounds": [
+        126,
+        144
+      ],
+      "before": [
+        127,
+        128
+      ],
+      "after": [
+        128,
+        128
+      ]
+    },
+    {
+      "m": 18,
+      "n": 64,
+      "j": -2,
+      "source_bounds": [
+        144,
+        160
+      ],
+      "before": [
+        145,
+        146
+      ],
+      "after": [
+        146,
+        146
+      ]
+    },
+    {
+      "m": 18,
+      "n": 68,
+      "j": -1,
+      "source_bounds": [
+        153,
+        170
+      ],
+      "before": [
+        154,
+        155
+      ],
+      "after": [
+        155,
+        155
+      ]
+    },
+    {
+      "m": 18,
+      "n": 72,
+      "j": 0,
+      "source_bounds": [
+        162,
+        180
+      ],
+      "before": [
+        163,
+        164
+      ],
+      "after": [
+        164,
+        164
+      ]
+    },
+    {
+      "m": 18,
+      "n": 76,
+      "j": 1,
+      "source_bounds": [
+        171,
+        190
+      ],
+      "before": [
+        172,
+        173
+      ],
+      "after": [
+        173,
+        173
+      ]
+    },
+    {
+      "m": 18,
+      "n": 80,
+      "j": 2,
+      "source_bounds": [
+        180,
+        200
+      ],
+      "before": [
+        181,
+        182
+      ],
+      "after": [
+        182,
+        182
+      ]
+    },
+    {
+      "m": 18,
+      "n": 84,
+      "j": 3,
+      "source_bounds": [
+        189,
+        210
+      ],
+      "before": [
+        190,
+        191
+      ],
+      "after": [
+        191,
+        191
+      ]
+    },
+    {
+      "m": 18,
+      "n": 88,
+      "j": 4,
+      "source_bounds": [
+        198,
+        220
+      ],
+      "before": [
+        199,
+        200
+      ],
+      "after": [
+        200,
+        200
+      ]
+    }
+  ]
+}

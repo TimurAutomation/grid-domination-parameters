@@ -1,7 +1,7 @@
 {
   "unified": {
-    "title": "Exact Broadcast Densities and Integer-Demand Domination Bounds on Grid Graphs",
-    "version": "v2",
+    "title": "Exact Densities and Domination Numbers on Grid Graphs",
+    "version": "v3",
     "authors": [
       {
         "name": "Timur Bakhodirkhodzhaev",
@@ -9,15 +9,14 @@
       }
     ],
     "language": "en",
-    "abstract": "We study two local covering problems on grid graphs. For binary (t,r) broadcasts on the truncated square tiling, we establish the unrestricted optimal densities 1/2, 1/8, 1/6, and 1/16 for parameter pairs (2,2), (3,1), (3,2), and (4,1), respectively. The lower bounds use square-cell obstructions, spatially cancelling corner inequalities, directed credits, and a capacitated Hall argument with four finite contradiction certificates. We also obtain an exact rectangular radius formula, clipped reception bounds, finite boundary transfers, and feasibility criteria for arbitrary positive strength and demand. Three previously proposed periodic constructions are verified explicitly.\n\nFor integer-weight domination on Cartesian products of paths, a boundary-corrected rational packing strengthens a published fractional lower bound and yields strict improvement after rounding on sufficiently large rectangles. For each fixed rectangle we prove an eventually affine law in the integer demand along every optimal fractional denominator. The two graph models are distinct; their common theme is the use of local reception constraints and boundary geometry to control covering mass. The results are accompanied by formal proofs and exact finite certificates.",
+    "abstract": "We study four local covering models on grid graphs. On the truncated square tiling we retain the exact unrestricted broadcast densities 1/2, 1/8, 1/6, and 1/16 for parameter pairs (2,2),(3,1),(3,2),(4,1), the rectangular radius formula and boundary estimates, and give a (3,3) construction of density 11/45. For exact-distance domination on the ordinary square grid we give the unrestricted distance-six value 5/101 by additive component compensation and finite exact checks. For disjunctive domination on Cartesian tori we derive a finite affine-residue formula and evaluate infinite families of widths and seam offsets. For integer-demand domination of path rectangles we give an active-face threshold law, an exact demand-two classification for both dimensions at least eleven, exact residue laws for 38 fixed rectangles at all demands at least three, and twelve all-length families. The general simultaneous dimension-and-demand classification and several unrestricted density questions remain open. The earlier broadcast and demand-bound results retain their machine-checked proof materials; the additional arguments use mathematical proofs and exact finite certificates.",
     "keywords": [
       "broadcast domination",
-      "truncated square tiling",
+      "exact-distance domination",
+      "disjunctive domination",
       "integer domination",
-      "density",
       "grid graphs",
-      "rational packing",
-      "formal verification"
+      "density"
     ],
     "msc": [
       "05C69",
@@ -31,18 +30,17 @@
     },
     "localized_metadata": {
       "en": {
-        "title": "Exact Broadcast Densities and Integer-Demand Domination Bounds on Grid Graphs",
-        "abstract": "We study two local covering problems on grid graphs. For binary (t,r) broadcasts on the truncated square tiling, we establish the unrestricted optimal densities 1/2, 1/8, 1/6, and 1/16 for parameter pairs (2,2), (3,1), (3,2), and (4,1), respectively. The lower bounds use square-cell obstructions, spatially cancelling corner inequalities, directed credits, and a capacitated Hall argument with four finite contradiction certificates. We also obtain an exact rectangular radius formula, clipped reception bounds, finite boundary transfers, and feasibility criteria for arbitrary positive strength and demand. Three previously proposed periodic constructions are verified explicitly.\n\nFor integer-weight domination on Cartesian products of paths, a boundary-corrected rational packing strengthens a published fractional lower bound and yields strict improvement after rounding on sufficiently large rectangles. For each fixed rectangle we prove an eventually affine law in the integer demand along every optimal fractional denominator. The two graph models are distinct; their common theme is the use of local reception constraints and boundary geometry to control covering mass. The results are accompanied by formal proofs and exact finite certificates.",
+        "title": "Exact Densities and Domination Numbers on Grid Graphs",
+        "abstract": "We study four local covering models on grid graphs. On the truncated square tiling we retain the exact unrestricted broadcast densities 1/2, 1/8, 1/6, and 1/16 for parameter pairs (2,2),(3,1),(3,2),(4,1), the rectangular radius formula and boundary estimates, and give a (3,3) construction of density 11/45. For exact-distance domination on the ordinary square grid we give the unrestricted distance-six value 5/101 by additive component compensation and finite exact checks. For disjunctive domination on Cartesian tori we derive a finite affine-residue formula and evaluate infinite families of widths and seam offsets. For integer-demand domination of path rectangles we give an active-face threshold law, an exact demand-two classification for both dimensions at least eleven, exact residue laws for 38 fixed rectangles at all demands at least three, and twelve all-length families. The general simultaneous dimension-and-demand classification and several unrestricted density questions remain open. The earlier broadcast and demand-bound results retain their machine-checked proof materials; the additional arguments use mathematical proofs and exact finite certificates.",
+        "abstract_markdown": "We study four local covering models on grid graphs. On the truncated square tiling we retain the exact unrestricted broadcast densities 1/2, 1/8, 1/6, and 1/16 for parameter pairs (2,2),(3,1),(3,2),(4,1), the rectangular radius formula and boundary estimates, and give a (3,3) construction of density 11/45. For exact-distance domination on the ordinary square grid we give the unrestricted distance-six value 5/101 by additive component compensation and finite exact checks. For disjunctive domination on Cartesian tori we derive a finite affine-residue formula and evaluate infinite families of widths and seam offsets. For integer-demand domination of path rectangles we give an active-face threshold law, an exact demand-two classification for both dimensions at least eleven, exact residue laws for 38 fixed rectangles at all demands at least three, and twelve all-length families. The general simultaneous dimension-and-demand classification and several unrestricted density questions remain open. The earlier broadcast and demand-bound results retain their machine-checked proof materials; the additional arguments use mathematical proofs and exact finite certificates.",
         "keywords": [
           "broadcast domination",
-          "truncated square tiling",
+          "exact-distance domination",
+          "disjunctive domination",
           "integer domination",
-          "density",
           "grid graphs",
-          "rational packing",
-          "formal verification"
-        ],
-        "abstract_markdown": "We study two local covering problems on grid graphs. For binary (t,r) broadcasts on the truncated square tiling, we establish the unrestricted optimal densities 1/2, 1/8, 1/6, and 1/16 for parameter pairs (2,2), (3,1), (3,2), and (4,1), respectively. The lower bounds use square-cell obstructions, spatially cancelling corner inequalities, directed credits, and a capacitated Hall argument with four finite contradiction certificates. We also obtain an exact rectangular radius formula, clipped reception bounds, finite boundary transfers, and feasibility criteria for arbitrary positive strength and demand. Three previously proposed periodic constructions are verified explicitly.\n\nFor integer-weight domination on Cartesian products of paths, a boundary-corrected rational packing strengthens a published fractional lower bound and yields strict improvement after rounding on sufficiently large rectangles. For each fixed rectangle we prove an eventually affine law in the integer demand along every optimal fractional denominator. The two graph models are distinct; their common theme is the use of local reception constraints and boundary geometry to control covering mass. The results are accompanied by formal proofs and exact finite certificates."
+          "density"
+        ]
       }
     },
     "msc_primary": "05C69",
@@ -51,17 +49,23 @@
       "05C63",
       "05C72"
     ],
-    "manuscript_date": "2026-12-10",
-    "manuscript_date_type": "initial manuscript",
-    "pages": 16,
-    "version_delta": "Initial release: exact unrestricted broadcast densities, finite rectangular bounds, and integer-demand domination results on grid graphs.",
-    "doi": "10.5281/zenodo.25020020",
+    "manuscript_date": "2026-12-12",
+    "manuscript_date_type": "revision",
+    "pages": 27,
+    "version_delta": "Adds exact-distance six, disjunctive torus structural and evaluated families, exact demand-two and all-demand rectangle laws, and a new (3,3) broadcast construction; retains the prior scientific body and its verified formal materials.",
+    "repository": "https://github.com/TimurAutomation/grid-domination-parameters",
+    "previous_version": {
+      "version": "v2",
+      "url": "https://github.com/TimurAutomation/grid-domination-parameters/releases/tag/v2"
+    },
     "mathematical_supplement": {
-      "title": "Technical Supplement to Exact Broadcast Densities and Integer-Demand Domination Bounds on Grid Graphs",
+      "title": "Technical Supplement to Exact Densities and Domination Numbers on Grid Graphs",
       "language": "en",
-      "pdf": "Technical-Supplement.en.pdf",
-      "tex": "Technical-Supplement.en.tex",
-      "pages": 11
-    }
+      "pdf": "Supplement.en.pdf",
+      "tex": "Supplement.en.tex",
+      "pages": 11,
+      "scope": "Detailed finite premises for the retained broadcast and integer-demand bound proofs"
+    },
+    "doi": "10.5281/zenodo.25020020"
   }
 }

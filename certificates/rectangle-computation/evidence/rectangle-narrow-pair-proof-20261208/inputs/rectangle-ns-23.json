@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "scope": "Complete necessary paired-end relaxation with capped2 path prices, explicit wildcard branches",
+  "m": 23,
+  "roots": 91,
+  "endpoints": 371,
+  "entries": 68,
+  "matrix_sha256": "90a01e2798bc0da350c3c44fd865cd9f5603beb317c86db0a6cc41b272737d2e",
+  "rows": [
+    {
+      "r": 0,
+      "budget": 12,
+      "lower": 12,
+      "branches": {
+        "++": 18,
+        "+-": 15,
+        "-+": 15,
+        "--": 12
+      },
+      "excluded": false,
+      "cheap": 12,
+      "end_bank": 12,
+      "direct_controls": 24,
+      "direct_pair_checks": 144
+    },
+    {
+      "r": 3,
+      "budget": 14,
+      "lower": 12,
+      "branches": {
+        "++": 18,
+        "+-": 15,
+        "-+": 15,
+        "--": 12
+      },
+      "excluded": false,
+      "cheap": 105,
+      "end_bank": 578,
+      "direct_controls": 315,
+      "direct_pair_checks": 60690
+    }
+  ]
+}

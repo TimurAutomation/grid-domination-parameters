@@ -1,0 +1,242 @@
+{
+  "status": "PASS",
+  "certified_coupled_lower": 22,
+  "global_waste_lower": "2(m+n)-28",
+  "results": [
+    {
+      "case": [
+        12,
+        4,
+        -3
+      ],
+      "tag": "w12-e4--3",
+      "nvars": 12979,
+      "clauses": 48917,
+      "state": "ENCODED_UNSAT_VERIFIED",
+      "outcome": {
+        "path": "mixed/5a87add8ef2f52c901615f8f16aa00adaf0af7e9325db7ce2135286556f0e4c5/outcome.json",
+        "sha256": "a24e50cc00cd98e97a4fe2b31eafed842f827a1406ef01c38f05839a267cb070"
+      },
+      "sha256": "5a87add8ef2f52c901615f8f16aa00adaf0af7e9325db7ce2135286556f0e4c5"
+    },
+    {
+      "case": [
+        12,
+        3,
+        -2
+      ],
+      "tag": "w12-e3--2",
+      "nvars": 14071,
+      "clauses": 51367,
+      "state": "ENCODED_UNSAT_VERIFIED",
+      "outcome": {
+        "path": "mixed/bb74b5d5678581507cebf73f4d68c2deab81291c1e736e9f39021747509e355b/outcome.json",
+        "sha256": "4b0c59e9c3b8df412340132861b00749c01caf8caf13c9319198292b10b32418"
+      },
+      "sha256": "bb74b5d5678581507cebf73f4d68c2deab81291c1e736e9f39021747509e355b"
+    },
+    {
+      "case": [
+        12,
+        2,
+        -1
+      ],
+      "tag": "w12-e2--1",
+      "nvars": 17903,
+      "clauses": 60713,
+      "state": "ENCODED_UNSAT_VERIFIED",
+      "outcome": {
+        "path": "mixed/99336e7c0637138e49f060da1afc75cca5599d7ae84f61c47295813c018b753e/outcome.json",
+        "sha256": "d25031b3b0a440305ba20322d7562c44b274354ab0dce8464f6f1948bbe522d5"
+      },
+      "sha256": "99336e7c0637138e49f060da1afc75cca5599d7ae84f61c47295813c018b753e"
+    },
+    {
+      "case": [
+        12,
+        1,
+        0
+      ],
+      "tag": "w12-e1-0",
+      "nvars": 25829,
+      "clauses": 81767,
+      "state": "ENCODED_UNSAT_VERIFIED",
+      "outcome": {
+        "path": "mixed/8606fedc198c8197c8e367b7b56e41926112780f2efb32bd46582af849f694c9/outcome.json",
+        "sha256": "be6d00af13b14410675a2e6a6340d70eb89c63ca681d51faa2464ccc7284f22a"
+      },
+      "sha256": "8606fedc198c8197c8e367b7b56e41926112780f2efb32bd46582af849f694c9"
+    },
+    {
+      "case": [
+        13,
+        4,
+        -1
+      ],
+      "tag": "w13-e4--1",
+      "nvars": 16076,
+      "clauses": 55795,
+      "state": "ENCODED_UNSAT_VERIFIED",
+      "outcome": {
+        "path": "mixed/991a8551982a35c56b9bae89c18cf0b9adfb91832d9e4dc5cd46f4e5f6f7055c/outcome.json",
+        "sha256": "4db84d66a0a1ed97cc4db2af741a034c7588ee33c0dda0a98fd1f564eba23793"
+      },
+      "sha256": "991a8551982a35c56b9bae89c18cf0b9adfb91832d9e4dc5cd46f4e5f6f7055c"
+    },
+    {
+      "case": [
+        13,
+        3,
+        0
+      ],
+      "tag": "w13-e3-0",
+      "nvars": 20585,
+      "clauses": 66617,
+      "state": "UNKNOWN",
+      "outcome": {
+        "path": "mixed/9e58f73dbeeb09ec082fda54cecf17a4b270e84f0f1239267c7098922ef9c80f/outcome.json",
+        "sha256": "f98b6b2f680ba3aa174737df875cb615cf09cafdd1fb72da73c7b8ab33960b29"
+      },
+      "sha256": "9e58f73dbeeb09ec082fda54cecf17a4b270e84f0f1239267c7098922ef9c80f"
+    },
+    {
+      "case": [
+        13,
+        2,
+        1
+      ],
+      "tag": "w13-e2-1",
+      "nvars": 22501,
+      "clauses": 78290,
+      "state": "UNKNOWN",
+      "outcome": {
+        "path": "mixed/991226c71ccea3be56cd5cc53963b9873e08d86f7b2d6501f0cc293d7704409a/outcome.json",
+        "sha256": "8db625332ed68518d2d56d110551758d48a49c6edd7e4fdc28304b843dd492f1"
+      },
+      "sha256": "991226c71ccea3be56cd5cc53963b9873e08d86f7b2d6501f0cc293d7704409a"
+    },
+    {
+      "case": [
+        14,
+        4,
+        1
+      ],
+      "tag": "w14-e4-1",
+      "nvars": 20673,
+      "clauses": 73372,
+      "state": "ENCODED_UNSAT_VERIFIED",
+      "outcome": {
+        "path": "mixed/55be2371d583cbc3f4b6fee273c22ccf34361735117101366f12a5442b638f78/outcome.json",
+        "sha256": "21ba5afb7059a24bcae9ec8fdb3e15e498d4c21e079d029a04a18b9319b66eb9"
+      },
+      "sha256": "55be2371d583cbc3f4b6fee273c22ccf34361735117101366f12a5442b638f78"
+    },
+    {
+      "case": [
+        14,
+        3,
+        2
+      ],
+      "tag": "w14-e3-2",
+      "nvars": 17256,
+      "clauses": 63140,
+      "state": "UNKNOWN",
+      "outcome": {
+        "path": "mixed/907543f28d9d2a383dc1ee493afae5357be520bee1f452381587e535d2402d20/outcome.json",
+        "sha256": "412a919d5fe4549f723c54a349526b372a0087a1dacbadf40d8971fa03433c18"
+      },
+      "sha256": "907543f28d9d2a383dc1ee493afae5357be520bee1f452381587e535d2402d20"
+    },
+    {
+      "case": [
+        15,
+        4,
+        3
+      ],
+      "tag": "w15-e4-3",
+      "nvars": 15427,
+      "clauses": 58223,
+      "state": "UNKNOWN",
+      "outcome": {
+        "path": "mixed/fc9038c8102e0011b13fa1998a8342caa82ccc0070932128316e9e6e02462bc7/outcome.json",
+        "sha256": "4fe2256430afdd1df8e920a52a83eed01fb31d1ffa4cfcd02257155313c23058"
+      },
+      "sha256": "fc9038c8102e0011b13fa1998a8342caa82ccc0070932128316e9e6e02462bc7"
+    }
+  ],
+  "coverage": [
+    {
+      "cap": 22,
+      "missing": [
+        [
+          13,
+          2,
+          2
+        ],
+        [
+          13,
+          3,
+          1
+        ],
+        [
+          14,
+          3,
+          3
+        ],
+        [
+          15,
+          4,
+          4
+        ]
+      ]
+    },
+    {
+      "cap": 23,
+      "missing": [
+        [
+          13,
+          2,
+          1
+        ],
+        [
+          13,
+          2,
+          2
+        ],
+        [
+          13,
+          3,
+          0
+        ],
+        [
+          13,
+          3,
+          1
+        ],
+        [
+          14,
+          3,
+          2
+        ],
+        [
+          14,
+          3,
+          3
+        ],
+        [
+          15,
+          4,
+          3
+        ],
+        [
+          15,
+          4,
+          4
+        ]
+      ]
+    }
+  ],
+  "mixed_seconds": 42.432453702999965,
+  "workers": 3,
+  "boundary": "All cases complete as antichain; only checked UNSAT proves exclusion. A verified SAT corner caps this relaxation, not the global optimum."
+}

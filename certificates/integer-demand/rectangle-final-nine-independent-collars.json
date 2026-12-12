@@ -1,0 +1,89 @@
+{
+  "status": "PASS",
+  "scope": "All nine exact finite-domain necessary masks, complete independent core exclusion, 116 remaining local corner rows",
+  "stats": {
+    "20x20": {
+      "opposite": 6772,
+      "triples": 0,
+      "adjacent": 0,
+      "core_variants": 96,
+      "literal_core_checks": 548532
+    },
+    "20x23": {
+      "raw": 226,
+      "selected": 10,
+      "join_checks": 229,
+      "filtered": 4,
+      "core_variants": 4,
+      "literal_core_checks": 324
+    },
+    "20x25": {
+      "raw": 68048,
+      "selected": 122,
+      "join_checks": 68084,
+      "filtered": 0,
+      "core_variants": 0,
+      "literal_core_checks": 0
+    },
+    "20x30": {
+      "raw": 380,
+      "selected": 2,
+      "join_checks": 380,
+      "filtered": 0,
+      "core_variants": 0,
+      "literal_core_checks": 0
+    },
+    "21x21": {
+      "raw": 20,
+      "selected": 14,
+      "join_checks": 20,
+      "filtered": 8,
+      "core_variants": 8,
+      "literal_core_checks": 157464
+    },
+    "21x22": {
+      "raw": 19564,
+      "selected": 378,
+      "join_checks": 19564,
+      "filtered": 8,
+      "core_variants": 8,
+      "literal_core_checks": 472392
+    },
+    "21x27": {
+      "raw": 288,
+      "selected": 2,
+      "join_checks": 288,
+      "filtered": 0,
+      "core_variants": 0,
+      "literal_core_checks": 0
+    },
+    "21x37": {
+      "raw": 6,
+      "selected": 4,
+      "join_checks": 6,
+      "filtered": 0,
+      "core_variants": 0,
+      "literal_core_checks": 0
+    },
+    "22x26": {
+      "raw": 544,
+      "selected": 10,
+      "join_checks": 544,
+      "filtered": 0,
+      "core_variants": 0,
+      "literal_core_checks": 0
+    }
+  },
+  "independent_edge_calls": 2790,
+  "conditional_rows": {
+    "20x20": 96,
+    "20x23": 4,
+    "20x25": 0,
+    "20x30": 0,
+    "21x21": 8,
+    "21x22": 8,
+    "21x27": 0,
+    "21x37": 0,
+    "22x26": 0
+  }
+}

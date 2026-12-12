@@ -1,0 +1,154 @@
+{
+  "status": "PASS",
+  "scope": "all same-type components cut<=24; exact conditional lower with actual torus residues; surviving patterns not witnesses",
+  "stats": {
+    "B_words": 1040,
+    "cut24_relaxed_B": 972,
+    "all_H_convertible_B": 946,
+    "exceptional_B": 26,
+    "unconvertible_H_words": 272,
+    "literal_receiver_rejected": 254,
+    "local_surviving_words": 18
+  },
+  "classes": [
+    {
+      "B": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "H": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "cut": 20,
+      "conditional_slack": [
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000
+      ],
+      "lower": 1000,
+      "rejected": true
+    },
+    {
+      "B": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "H": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "cut": 24,
+      "conditional_slack": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 0,
+      "rejected": false
+    }
+  ],
+  "survivors": 1
+}

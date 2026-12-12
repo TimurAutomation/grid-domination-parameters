@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "scope": "exact relaxed jointly closed three-anchor cycle; shared physical bits, derived cap617 from 3*2880/14",
+  "lines": [
+    "INDIVIDUAL ends=2552 middle=4712",
+    "JOINT states=40492",
+    "QUOTIENT edges=102580 filtered=400 components=318 roots=93 empty=93",
+    "RESULT cap=617 lower=542 exact=true roots_checked=93 roots_total=93 states_visited=10277"
+  ],
+  "result": {
+    "cap": "617",
+    "lower": "542",
+    "exact": "true",
+    "roots_checked": "93",
+    "roots_total": "93",
+    "states_visited": "10277"
+  }
+}

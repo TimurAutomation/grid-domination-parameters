@@ -1,0 +1,668 @@
+{
+  "status": "PASS",
+  "examples": [
+    {
+      "m": 11,
+      "n": 11,
+      "old_lower": 54,
+      "new_lower": 54,
+      "upper": 57,
+      "gain": 0,
+      "depths": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "waste_bound": "-16/11"
+    },
+    {
+      "m": 11,
+      "n": 50,
+      "old_lower": 234,
+      "new_lower": 234,
+      "upper": 244,
+      "gain": 0,
+      "depths": [
+        6,
+        5,
+        4,
+        4
+      ],
+      "waste_bound": "600/11"
+    },
+    {
+      "m": 11,
+      "n": 100,
+      "old_lower": 465,
+      "new_lower": 467,
+      "upper": 484,
+      "gain": 2,
+      "depths": [
+        6,
+        5,
+        4,
+        4
+      ],
+      "waste_bound": "4375/33"
+    },
+    {
+      "m": 11,
+      "n": 200,
+      "old_lower": 934,
+      "new_lower": 938,
+      "upper": 964,
+      "gain": 4,
+      "depths": [
+        6,
+        5,
+        4,
+        4
+      ],
+      "waste_bound": "3175/11"
+    },
+    {
+      "m": 11,
+      "n": 1000,
+      "old_lower": 4687,
+      "new_lower": 4708,
+      "upper": 4804,
+      "gain": 21,
+      "depths": [
+        6,
+        5,
+        4,
+        4
+      ],
+      "waste_bound": "50725/33"
+    },
+    {
+      "m": 12,
+      "n": 12,
+      "old_lower": 63,
+      "new_lower": 63,
+      "upper": 67,
+      "gain": 0,
+      "depths": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "waste_bound": "12/11"
+    },
+    {
+      "m": 12,
+      "n": 50,
+      "old_lower": 254,
+      "new_lower": 254,
+      "upper": 264,
+      "gain": 0,
+      "depths": [
+        6,
+        6,
+        4,
+        4
+      ],
+      "waste_bound": "654/11"
+    },
+    {
+      "m": 12,
+      "n": 100,
+      "old_lower": 505,
+      "new_lower": 509,
+      "upper": 524,
+      "gain": 4,
+      "depths": [
+        6,
+        6,
+        4,
+        4
+      ],
+      "waste_bound": "4712/33"
+    },
+    {
+      "m": 12,
+      "n": 200,
+      "old_lower": 1015,
+      "new_lower": 1022,
+      "upper": 1044,
+      "gain": 7,
+      "depths": [
+        6,
+        6,
+        4,
+        4
+      ],
+      "waste_bound": "3404/11"
+    },
+    {
+      "m": 12,
+      "n": 1000,
+      "old_lower": 5087,
+      "new_lower": 5129,
+      "upper": 5204,
+      "gain": 42,
+      "depths": [
+        6,
+        6,
+        4,
+        4
+      ],
+      "waste_bound": "54212/33"
+    },
+    {
+      "m": 13,
+      "n": 13,
+      "old_lower": 74,
+      "new_lower": 74,
+      "upper": 78,
+      "gain": 0,
+      "depths": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "waste_bound": "40/11"
+    },
+    {
+      "m": 13,
+      "n": 50,
+      "old_lower": 274,
+      "new_lower": 274,
+      "upper": 285,
+      "gain": 0,
+      "depths": [
+        9,
+        4,
+        9,
+        9
+      ],
+      "waste_bound": "749/11"
+    },
+    {
+      "m": 13,
+      "n": 100,
+      "old_lower": 549,
+      "new_lower": 550,
+      "upper": 565,
+      "gain": 1,
+      "depths": [
+        9,
+        4,
+        9,
+        9
+      ],
+      "waste_bound": "1649/11"
+    },
+    {
+      "m": 13,
+      "n": 200,
+      "old_lower": 1103,
+      "new_lower": 1105,
+      "upper": 1125,
+      "gain": 2,
+      "depths": [
+        7,
+        6,
+        4,
+        4
+      ],
+      "waste_bound": "3555/11"
+    },
+    {
+      "m": 13,
+      "n": 1000,
+      "old_lower": 5529,
+      "new_lower": 5544,
+      "upper": 5605,
+      "gain": 15,
+      "depths": [
+        7,
+        6,
+        4,
+        4
+      ],
+      "waste_bound": "56665/33"
+    },
+    {
+      "m": 14,
+      "n": 14,
+      "old_lower": 85,
+      "new_lower": 85,
+      "upper": 88,
+      "gain": 0,
+      "depths": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "waste_bound": "68/11"
+    },
+    {
+      "m": 14,
+      "n": 50,
+      "old_lower": 294,
+      "new_lower": 295,
+      "upper": 305,
+      "gain": 1,
+      "depths": [
+        9,
+        4,
+        9,
+        9
+      ],
+      "waste_bound": "771/11"
+    },
+    {
+      "m": 14,
+      "n": 100,
+      "old_lower": 590,
+      "new_lower": 592,
+      "upper": 605,
+      "gain": 2,
+      "depths": [
+        9,
+        5,
+        9,
+        9
+      ],
+      "waste_bound": "1718/11"
+    },
+    {
+      "m": 14,
+      "n": 200,
+      "old_lower": 1183,
+      "new_lower": 1188,
+      "upper": 1205,
+      "gain": 5,
+      "depths": [
+        7,
+        7,
+        4,
+        4
+      ],
+      "waste_bound": "3706/11"
+    },
+    {
+      "m": 14,
+      "n": 1000,
+      "old_lower": 5930,
+      "new_lower": 5959,
+      "upper": 6005,
+      "gain": 29,
+      "depths": [
+        7,
+        7,
+        4,
+        4
+      ],
+      "waste_bound": "19706/11"
+    },
+    {
+      "m": 15,
+      "n": 15,
+      "old_lower": 97,
+      "new_lower": 97,
+      "upper": 102,
+      "gain": 0,
+      "depths": [
+        9,
+        4,
+        9,
+        4
+      ],
+      "waste_bound": "9"
+    },
+    {
+      "m": 15,
+      "n": 50,
+      "old_lower": 315,
+      "new_lower": 315,
+      "upper": 326,
+      "gain": 0,
+      "depths": [
+        9,
+        6,
+        9,
+        9
+      ],
+      "waste_bound": "221/3"
+    },
+    {
+      "m": 15,
+      "n": 100,
+      "old_lower": 632,
+      "new_lower": 634,
+      "upper": 646,
+      "gain": 2,
+      "depths": [
+        9,
+        6,
+        9,
+        9
+      ],
+      "waste_bound": "496/3"
+    },
+    {
+      "m": 15,
+      "n": 200,
+      "old_lower": 1268,
+      "new_lower": 1270,
+      "upper": 1286,
+      "gain": 2,
+      "depths": [
+        9,
+        6,
+        9,
+        9
+      ],
+      "waste_bound": "1046/3"
+    },
+    {
+      "m": 15,
+      "n": 1000,
+      "old_lower": 6359,
+      "new_lower": 6364,
+      "upper": 6406,
+      "gain": 5,
+      "depths": [
+        9,
+        6,
+        9,
+        9
+      ],
+      "waste_bound": "5446/3"
+    },
+    {
+      "m": 16,
+      "n": 16,
+      "old_lower": 110,
+      "new_lower": 110,
+      "upper": 115,
+      "gain": 0,
+      "depths": [
+        9,
+        4,
+        9,
+        4
+      ],
+      "waste_bound": "135/11"
+    },
+    {
+      "m": 16,
+      "n": 50,
+      "old_lower": 335,
+      "new_lower": 336,
+      "upper": 346,
+      "gain": 1,
+      "depths": [
+        9,
+        6,
+        9,
+        9
+      ],
+      "waste_bound": "227/3"
+    },
+    {
+      "m": 16,
+      "n": 100,
+      "old_lower": 672,
+      "new_lower": 675,
+      "upper": 686,
+      "gain": 3,
+      "depths": [
+        9,
+        7,
+        9,
+        9
+      ],
+      "waste_bound": "1878/11"
+    },
+    {
+      "m": 16,
+      "n": 200,
+      "old_lower": 1348,
+      "new_lower": 1353,
+      "upper": 1366,
+      "gain": 5,
+      "depths": [
+        9,
+        7,
+        9,
+        9
+      ],
+      "waste_bound": "3978/11"
+    },
+    {
+      "m": 16,
+      "n": 1000,
+      "old_lower": 6759,
+      "new_lower": 6778,
+      "upper": 6806,
+      "gain": 19,
+      "depths": [
+        9,
+        7,
+        9,
+        9
+      ],
+      "waste_bound": "20778/11"
+    },
+    {
+      "m": 17,
+      "n": 17,
+      "old_lower": 123,
+      "new_lower": 123,
+      "upper": 129,
+      "gain": 0,
+      "depths": [
+        9,
+        4,
+        9,
+        4
+      ],
+      "waste_bound": "171/11"
+    },
+    {
+      "m": 17,
+      "n": 50,
+      "old_lower": 355,
+      "new_lower": 356,
+      "upper": 366,
+      "gain": 1,
+      "depths": [
+        9,
+        6,
+        9,
+        9
+      ],
+      "waste_bound": "233/3"
+    },
+    {
+      "m": 17,
+      "n": 100,
+      "old_lower": 712,
+      "new_lower": 715,
+      "upper": 726,
+      "gain": 3,
+      "depths": [
+        9,
+        7,
+        9,
+        9
+      ],
+      "waste_bound": "1900/11"
+    },
+    {
+      "m": 17,
+      "n": 200,
+      "old_lower": 1429,
+      "new_lower": 1433,
+      "upper": 1446,
+      "gain": 4,
+      "depths": [
+        9,
+        7,
+        9,
+        9
+      ],
+      "waste_bound": "4000/11"
+    },
+    {
+      "m": 17,
+      "n": 1000,
+      "old_lower": 7160,
+      "new_lower": 7179,
+      "upper": 7206,
+      "gain": 19,
+      "depths": [
+        9,
+        7,
+        9,
+        9
+      ],
+      "waste_bound": "20800/11"
+    },
+    {
+      "m": 18,
+      "n": 18,
+      "old_lower": 138,
+      "new_lower": 139,
+      "upper": 144,
+      "gain": 1,
+      "depths": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "waste_bound": "44"
+    },
+    {
+      "m": 18,
+      "n": 50,
+      "old_lower": 375,
+      "new_lower": 382,
+      "upper": 387,
+      "gain": 7,
+      "depths": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "waste_bound": "108"
+    },
+    {
+      "m": 18,
+      "n": 100,
+      "old_lower": 753,
+      "new_lower": 762,
+      "upper": 767,
+      "gain": 9,
+      "depths": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "waste_bound": "208"
+    },
+    {
+      "m": 18,
+      "n": 200,
+      "old_lower": 1509,
+      "new_lower": 1522,
+      "upper": 1527,
+      "gain": 13,
+      "depths": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "waste_bound": "408"
+    },
+    {
+      "m": 18,
+      "n": 1000,
+      "old_lower": 7560,
+      "new_lower": 7602,
+      "upper": 7607,
+      "gain": 42,
+      "depths": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "waste_bound": "2008"
+    }
+  ],
+  "slopes": [
+    {
+      "width": 11,
+      "old_boundary_slope": "16/11",
+      "new_boundary_slope": "103/66",
+      "gamma_lower_slope": "311/66",
+      "gamma_upper_slope": "24/5"
+    },
+    {
+      "width": 12,
+      "old_boundary_slope": "16/11",
+      "new_boundary_slope": "5/3",
+      "gamma_lower_slope": "77/15",
+      "gamma_upper_slope": "26/5"
+    },
+    {
+      "width": 13,
+      "old_boundary_slope": "5/3",
+      "new_boundary_slope": "115/66",
+      "gamma_lower_slope": "1831/330",
+      "gamma_upper_slope": "28/5"
+    },
+    {
+      "width": 14,
+      "old_boundary_slope": "5/3",
+      "new_boundary_slope": "20/11",
+      "gamma_lower_slope": "328/55",
+      "gamma_upper_slope": "6"
+    },
+    {
+      "width": 15,
+      "old_boundary_slope": "20/11",
+      "new_boundary_slope": "11/6",
+      "gamma_lower_slope": "191/30",
+      "gamma_upper_slope": "32/5"
+    },
+    {
+      "width": 16,
+      "old_boundary_slope": "20/11",
+      "new_boundary_slope": "21/11",
+      "gamma_lower_slope": "373/55",
+      "gamma_upper_slope": "34/5"
+    },
+    {
+      "width": 17,
+      "old_boundary_slope": "20/11",
+      "new_boundary_slope": "21/11",
+      "gamma_lower_slope": "79/11",
+      "gamma_upper_slope": "36/5"
+    },
+    {
+      "width": 18,
+      "old_boundary_slope": "20/11",
+      "new_boundary_slope": "2",
+      "gamma_lower_slope": "38/5",
+      "gamma_upper_slope": "38/5"
+    }
+  ],
+  "anchor_controls": 144,
+  "exact_zero_length_controls": 25,
+  "symmetric_dominance_controls": 196,
+  "strict_lower_improvements": 29,
+  "boundary": "Analytic disjoint partition and signed endpoint lemma supplied separately; finite evaluations check arithmetic and existing feasible witnesses only."
+}

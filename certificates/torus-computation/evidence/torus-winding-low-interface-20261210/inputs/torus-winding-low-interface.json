@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "scope": "complete low-cost <=26 interface patterns, actual fixed-bit independent local slack screen only",
+  "bank_sizes": {
+    "1": 1372,
+    "2": 3542
+  },
+  "minima": [
+    {
+      "p": 1,
+      "C": 24,
+      "slack": 6756,
+      "pair_charge": 92,
+      "rows": [
+        127
+      ]
+    },
+    {
+      "p": 1,
+      "C": 26,
+      "slack": 4374,
+      "pair_charge": 74,
+      "rows": [
+        31775
+      ]
+    },
+    {
+      "p": 2,
+      "C": 26,
+      "slack": 4174,
+      "pair_charge": 74,
+      "rows": [
+        32767,
+        992
+      ]
+    }
+  ],
+  "survivors": []
+}

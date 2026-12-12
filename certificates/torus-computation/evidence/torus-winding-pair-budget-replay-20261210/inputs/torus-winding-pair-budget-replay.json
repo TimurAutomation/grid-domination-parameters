@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "scope": "complete low-cost interfaces; independent actual pair budget proof",
+  "banks": [
+    {
+      "p": 1,
+      "words": 1372,
+      "mandatory_rejected": 0,
+      "counts": {
+        "24": 42,
+        "26": 1330
+      },
+      "minima": {
+        "24": {
+          "charge": 84,
+          "overlaps": 16,
+          "X": 10,
+          "rows": [
+            14
+          ]
+        },
+        "26": {
+          "charge": 58,
+          "overlaps": 10,
+          "X": 9,
+          "rows": [
+            910
+          ]
+        }
+      }
+    },
+    {
+      "p": 2,
+      "words": 3542,
+      "mandatory_rejected": 882,
+      "counts": {
+        "26": 2660
+      },
+      "minima": {
+        "26": {
+          "charge": 58,
+          "overlaps": 10,
+          "X": 9,
+          "rows": [
+            1022,
+            112
+          ]
+        }
+      }
+    }
+  ]
+}

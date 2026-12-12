@@ -1,0 +1,510 @@
+{
+  "status": "PASS",
+  "scope": "Original A05 RECT2 solved for every min>=11; all nine final exact U. No residual.",
+  "old_kernel": 9,
+  "new_kernel": 0,
+  "newly_exact": 9,
+  "newly_reducible": 0,
+  "exact": [
+    {
+      "m": 20,
+      "n": 20,
+      "gamma": 176,
+      "method": "conditional exact mass"
+    },
+    {
+      "m": 20,
+      "n": 23,
+      "gamma": 201,
+      "method": "conditional exact mass"
+    },
+    {
+      "m": 20,
+      "n": 25,
+      "gamma": 218,
+      "method": "complete physical core exclusion"
+    },
+    {
+      "m": 20,
+      "n": 30,
+      "gamma": 260,
+      "method": "complete physical core exclusion"
+    },
+    {
+      "m": 21,
+      "n": 21,
+      "gamma": 193,
+      "method": "conditional exact mass"
+    },
+    {
+      "m": 21,
+      "n": 22,
+      "gamma": 202,
+      "method": "conditional exact mass"
+    },
+    {
+      "m": 21,
+      "n": 27,
+      "gamma": 246,
+      "method": "complete physical core exclusion"
+    },
+    {
+      "m": 21,
+      "n": 37,
+      "gamma": 334,
+      "method": "complete physical core exclusion"
+    },
+    {
+      "m": 22,
+      "n": 26,
+      "gamma": 248,
+      "method": "complete physical core exclusion"
+    }
+  ],
+  "collar_proof": {
+    "status": "PASS",
+    "scope": "All nine exact finite-domain necessary masks, complete independent core exclusion, 116 remaining local corner rows",
+    "stats": {
+      "20x20": {
+        "opposite": 6772,
+        "triples": 0,
+        "adjacent": 0,
+        "core_variants": 96,
+        "literal_core_checks": 548532
+      },
+      "20x23": {
+        "raw": 226,
+        "selected": 10,
+        "join_checks": 229,
+        "filtered": 4,
+        "core_variants": 4,
+        "literal_core_checks": 324
+      },
+      "20x25": {
+        "raw": 68048,
+        "selected": 122,
+        "join_checks": 68084,
+        "filtered": 0,
+        "core_variants": 0,
+        "literal_core_checks": 0
+      },
+      "20x30": {
+        "raw": 380,
+        "selected": 2,
+        "join_checks": 380,
+        "filtered": 0,
+        "core_variants": 0,
+        "literal_core_checks": 0
+      },
+      "21x21": {
+        "raw": 20,
+        "selected": 14,
+        "join_checks": 20,
+        "filtered": 8,
+        "core_variants": 8,
+        "literal_core_checks": 157464
+      },
+      "21x22": {
+        "raw": 19564,
+        "selected": 378,
+        "join_checks": 19564,
+        "filtered": 8,
+        "core_variants": 8,
+        "literal_core_checks": 472392
+      },
+      "21x27": {
+        "raw": 288,
+        "selected": 2,
+        "join_checks": 288,
+        "filtered": 0,
+        "core_variants": 0,
+        "literal_core_checks": 0
+      },
+      "21x37": {
+        "raw": 6,
+        "selected": 4,
+        "join_checks": 6,
+        "filtered": 0,
+        "core_variants": 0,
+        "literal_core_checks": 0
+      },
+      "22x26": {
+        "raw": 544,
+        "selected": 10,
+        "join_checks": 544,
+        "filtered": 0,
+        "core_variants": 0,
+        "literal_core_checks": 0
+      }
+    },
+    "independent_edge_calls": 2790,
+    "conditional_rows": {
+      "20x20": 96,
+      "20x23": 4,
+      "20x25": 0,
+      "20x30": 0,
+      "21x21": 8,
+      "21x22": 8,
+      "21x27": 0,
+      "21x37": 0,
+      "22x26": 0
+    }
+  },
+  "conditional_proof": {
+    "status": "PASS",
+    "scope": "Independent exact conditional T1/T2 mass minima for all 17 high corners, all remaining finite strict cases excluded",
+    "minima": [
+      {
+        "key": [
+          1,
+          2135253,
+          172895961,
+          [
+            1
+          ],
+          []
+        ],
+        "mass": 38,
+        "offset": -334,
+        "price": 46
+      },
+      {
+        "key": [
+          1,
+          45181974,
+          172895961,
+          [
+            1
+          ],
+          []
+        ],
+        "mass": 37,
+        "offset": -324,
+        "price": 46
+      },
+      {
+        "key": [
+          1,
+          48387627,
+          144082018,
+          [
+            0
+          ],
+          []
+        ],
+        "mass": 38,
+        "offset": -324,
+        "price": 56
+      },
+      {
+        "key": [
+          1,
+          48387627,
+          144086392,
+          [
+            0
+          ],
+          []
+        ],
+        "mass": 38,
+        "offset": -324,
+        "price": 56
+      },
+      {
+        "key": [
+          1,
+          48387627,
+          316266715,
+          [
+            0
+          ],
+          []
+        ],
+        "mass": 37,
+        "offset": -314,
+        "price": 56
+      },
+      {
+        "key": [
+          1,
+          69881211,
+          144082018,
+          [
+            0
+          ],
+          []
+        ],
+        "mass": 35,
+        "offset": -284,
+        "price": 66
+      },
+      {
+        "key": [
+          1,
+          69881211,
+          144086392,
+          [
+            0
+          ],
+          []
+        ],
+        "mass": 35,
+        "offset": -284,
+        "price": 66
+      },
+      {
+        "key": [
+          1,
+          69881211,
+          316266715,
+          [
+            0
+          ],
+          []
+        ],
+        "mass": 34,
+        "offset": -274,
+        "price": 66
+      },
+      {
+        "key": [
+          1,
+          131275416,
+          172895961,
+          [
+            1
+          ],
+          []
+        ],
+        "mass": 37,
+        "offset": -324,
+        "price": 46
+      },
+      {
+        "key": [
+          1,
+          172895961,
+          336933606,
+          [
+            1
+          ],
+          []
+        ],
+        "mass": 36,
+        "offset": -294,
+        "price": 66
+      },
+      {
+        "key": [
+          2,
+          5341413,
+          192440937,
+          [
+            0,
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "mass": 46,
+        "offset": -394,
+        "price": 66
+      },
+      {
+        "key": [
+          2,
+          48387627,
+          172895961,
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "mass": 45,
+        "offset": -404,
+        "price": 46
+      },
+      {
+        "key": [
+          2,
+          48388134,
+          192440937,
+          [
+            0,
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "mass": 44,
+        "offset": -384,
+        "price": 56
+      },
+      {
+        "key": [
+          2,
+          69881211,
+          172895961,
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "mass": 43,
+        "offset": -364,
+        "price": 66
+      },
+      {
+        "key": [
+          2,
+          129147546,
+          145340083,
+          [
+            1,
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "mass": 48,
+        "offset": -414,
+        "price": 66
+      },
+      {
+        "key": [
+          2,
+          134107662,
+          145340083,
+          [
+            1,
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "mass": 45,
+        "offset": -394,
+        "price": 56
+      },
+      {
+        "key": [
+          2,
+          134481576,
+          192440937,
+          [
+            0,
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "mass": 44,
+        "offset": -384,
+        "price": 56
+      }
+    ],
+    "gaps": {
+      "20x20": {
+        "minimum": 30,
+        "histogram": {
+          "60": 12,
+          "50": 12,
+          "40": 36,
+          "30": 36
+        },
+        "rows": 96
+      },
+      "20x23": {
+        "minimum": 40,
+        "histogram": {
+          "60": 1,
+          "50": 2,
+          "40": 1
+        },
+        "rows": 4
+      },
+      "21x21": {
+        "minimum": 20,
+        "histogram": {
+          "40": 4,
+          "60": 2,
+          "20": 2
+        },
+        "rows": 8
+      },
+      "21x22": {
+        "minimum": 20,
+        "histogram": {
+          "20": 6,
+          "30": 2
+        },
+        "rows": 8
+      }
+    }
+  },
+  "forward_backward_all_minima_equal": true,
+  "formula": {
+    "m11": {
+      "base": "floor(24n/5)+4",
+      "subtract_one_n": [
+        14,
+        15,
+        17,
+        19,
+        20,
+        24,
+        25,
+        29
+      ]
+    },
+    "m12": {
+      "base": "floor(26n/5)+4",
+      "subtract_one_n": [
+        21
+      ]
+    },
+    "m13_to17": {
+      "base": "U",
+      "subtract_one_n": {
+        "13": [
+          13,
+          15,
+          18,
+          20
+        ],
+        "14": [
+          15,
+          17,
+          22
+        ],
+        "15": [
+          15,
+          20,
+          21
+        ],
+        "16": [
+          16,
+          17,
+          19
+        ],
+        "17": [
+          17
+        ]
+      }
+    },
+    "m18_plus": "U",
+    "U": "floor((2mn+2m+2n)/5)-[m=n=4 mod5]"
+  },
+  "expert_acceptance": "Separate; not claimed"
+}

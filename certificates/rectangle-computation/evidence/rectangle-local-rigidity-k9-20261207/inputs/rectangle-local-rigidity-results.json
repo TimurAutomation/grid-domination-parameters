@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "certified_radius": 4,
+  "smallest_certified_size": 9,
+  "results": [
+    {
+      "k": 9,
+      "nvars": 234,
+      "clauses": 10702,
+      "state": "ENCODED_UNSAT_VERIFIED",
+      "outcome": {
+        "path": "mixed/89f1d185a63a0af963813e70dfb306edd622a92272ec3e77d96e77a4061dc921/outcome.json",
+        "sha256": "723cac58f5f7776ea5ef173b735b2efc74ceebe9a9c9863a6e594614fa817d98"
+      },
+      "sha256": "89f1d185a63a0af963813e70dfb306edd622a92272ec3e77d96e77a4061dc921"
+    }
+  ],
+  "boundary": "Only verified UNSAT proves rigidity; SAT checked literally; UNKNOWN retained. Does not assert smallest possible radius unless all smaller cases excluded by witnesses."
+}

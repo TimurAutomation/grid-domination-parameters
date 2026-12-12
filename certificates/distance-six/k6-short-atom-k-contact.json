@@ -1,0 +1,2756 @@
+{
+  "status": "PASS",
+  "scope": "whole G2 K inside big G5, sufficient contact condition",
+  "rows": [
+    {
+      "z": [
+        -5,
+        -5
+      ],
+      "distance": 5,
+      "one_site_surplus": "1/2",
+      "charge_cap": 13,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 9,
+      "witness": [
+        [
+          -10,
+          -10
+        ],
+        [
+          -10,
+          -8
+        ],
+        [
+          -9,
+          -9
+        ],
+        [
+          -9,
+          -8
+        ],
+        [
+          -8,
+          -10
+        ],
+        [
+          -8,
+          -9
+        ],
+        [
+          -7,
+          -6
+        ],
+        [
+          -6,
+          -7
+        ]
+      ],
+      "relaxed_cap": 13,
+      "relaxed_surplus": "1/2"
+    },
+    {
+      "z": [
+        -5,
+        -4
+      ],
+      "distance": 5,
+      "one_site_surplus": "1",
+      "charge_cap": 13,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 7,
+      "witness": [
+        [
+          -10,
+          -9
+        ],
+        [
+          -9,
+          -9
+        ],
+        [
+          -9,
+          -8
+        ],
+        [
+          -8,
+          -6
+        ],
+        [
+          -7,
+          -5
+        ],
+        [
+          -6,
+          -7
+        ]
+      ],
+      "relaxed_cap": 13,
+      "relaxed_surplus": "1"
+    },
+    {
+      "z": [
+        -5,
+        -3
+      ],
+      "distance": 5,
+      "one_site_surplus": "3/2",
+      "charge_cap": 13,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 8,
+      "witness": [
+        [
+          -10,
+          -8
+        ],
+        [
+          -10,
+          -6
+        ],
+        [
+          -9,
+          -8
+        ],
+        [
+          -9,
+          -6
+        ],
+        [
+          -8,
+          -5
+        ],
+        [
+          -7,
+          -4
+        ],
+        [
+          -6,
+          -7
+        ]
+      ],
+      "relaxed_cap": 13,
+      "relaxed_surplus": "3/2"
+    },
+    {
+      "z": [
+        -5,
+        -2
+      ],
+      "distance": 5,
+      "one_site_surplus": "2",
+      "charge_cap": 14,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 7,
+      "witness": [
+        [
+          -10,
+          -5
+        ],
+        [
+          -9,
+          -5
+        ],
+        [
+          -8,
+          -6
+        ],
+        [
+          -7,
+          -4
+        ],
+        [
+          -7,
+          -3
+        ],
+        [
+          -6,
+          -7
+        ]
+      ],
+      "relaxed_cap": 13,
+      "relaxed_surplus": "2"
+    },
+    {
+      "z": [
+        -5,
+        -1
+      ],
+      "distance": 5,
+      "one_site_surplus": "5/2",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -5,
+        0
+      ],
+      "distance": 5,
+      "one_site_surplus": "10/3",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -5,
+        1
+      ],
+      "distance": 5,
+      "one_site_surplus": "17/6",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -5,
+        2
+      ],
+      "distance": 5,
+      "one_site_surplus": "7/3",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -5,
+        3
+      ],
+      "distance": 5,
+      "one_site_surplus": "11/6",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "neighbor_holes",
+      "nodes": 266
+    },
+    {
+      "z": [
+        -5,
+        4
+      ],
+      "distance": 5,
+      "one_site_surplus": "4/3",
+      "charge_cap": 14,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 6,
+      "witness": [
+        [
+          -7,
+          -1
+        ],
+        [
+          -7,
+          0
+        ],
+        [
+          -7,
+          2
+        ],
+        [
+          -7,
+          3
+        ],
+        [
+          -6,
+          7
+        ]
+      ],
+      "relaxed_cap": 10,
+      "relaxed_surplus": "4/3"
+    },
+    {
+      "z": [
+        -5,
+        5
+      ],
+      "distance": 5,
+      "one_site_surplus": "5/6",
+      "charge_cap": 13,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 8,
+      "witness": [
+        [
+          -10,
+          4
+        ],
+        [
+          -8,
+          4
+        ],
+        [
+          -7,
+          0
+        ],
+        [
+          -7,
+          2
+        ],
+        [
+          -7,
+          3
+        ],
+        [
+          -7,
+          4
+        ],
+        [
+          -6,
+          7
+        ]
+      ],
+      "relaxed_cap": 10,
+      "relaxed_surplus": "5/6"
+    },
+    {
+      "z": [
+        -4,
+        -5
+      ],
+      "distance": 5,
+      "one_site_surplus": "1",
+      "charge_cap": 13,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 7,
+      "witness": [
+        [
+          -9,
+          -10
+        ],
+        [
+          -9,
+          -9
+        ],
+        [
+          -8,
+          -9
+        ],
+        [
+          -7,
+          -6
+        ],
+        [
+          -6,
+          -8
+        ],
+        [
+          -5,
+          -7
+        ]
+      ],
+      "relaxed_cap": 13,
+      "relaxed_surplus": "1"
+    },
+    {
+      "z": [
+        -4,
+        -4
+      ],
+      "distance": 4,
+      "one_site_surplus": "3/2",
+      "charge_cap": 13,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 6,
+      "witness": [
+        [
+          -9,
+          -9
+        ],
+        [
+          -8,
+          -6
+        ],
+        [
+          -7,
+          -5
+        ],
+        [
+          -6,
+          -8
+        ],
+        [
+          -5,
+          -7
+        ]
+      ],
+      "relaxed_cap": 13,
+      "relaxed_surplus": "3/2"
+    },
+    {
+      "z": [
+        -4,
+        -3
+      ],
+      "distance": 4,
+      "one_site_surplus": "2",
+      "charge_cap": 13,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 6,
+      "witness": [
+        [
+          -9,
+          -6
+        ],
+        [
+          -8,
+          -5
+        ],
+        [
+          -7,
+          -4
+        ],
+        [
+          -6,
+          -8
+        ],
+        [
+          -5,
+          -7
+        ]
+      ],
+      "relaxed_cap": 13,
+      "relaxed_surplus": "2"
+    },
+    {
+      "z": [
+        -4,
+        -2
+      ],
+      "distance": 4,
+      "one_site_surplus": "5/2",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -4,
+        -1
+      ],
+      "distance": 4,
+      "one_site_surplus": "3",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -4,
+        0
+      ],
+      "distance": 4,
+      "one_site_surplus": "25/6",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -4,
+        1
+      ],
+      "distance": 4,
+      "one_site_surplus": "11/3",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -4,
+        2
+      ],
+      "distance": 4,
+      "one_site_surplus": "19/6",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -4,
+        3
+      ],
+      "distance": 4,
+      "one_site_surplus": "8/3",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -4,
+        4
+      ],
+      "distance": 4,
+      "one_site_surplus": "13/6",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "neighbor_holes",
+      "nodes": 18
+    },
+    {
+      "z": [
+        -4,
+        5
+      ],
+      "distance": 5,
+      "one_site_surplus": "5/3",
+      "charge_cap": 13,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 12,
+      "witness": [
+        [
+          -9,
+          1
+        ],
+        [
+          -8,
+          1
+        ],
+        [
+          -8,
+          4
+        ],
+        [
+          -7,
+          1
+        ],
+        [
+          -7,
+          3
+        ],
+        [
+          -7,
+          4
+        ],
+        [
+          -6,
+          7
+        ],
+        [
+          -5,
+          8
+        ]
+      ],
+      "relaxed_cap": 11,
+      "relaxed_surplus": "5/3"
+    },
+    {
+      "z": [
+        -4,
+        6
+      ],
+      "distance": 5,
+      "one_site_surplus": "1",
+      "charge_cap": 12,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 9,
+      "witness": [
+        [
+          -9,
+          3
+        ],
+        [
+          -9,
+          5
+        ],
+        [
+          -8,
+          3
+        ],
+        [
+          -8,
+          4
+        ],
+        [
+          -7,
+          4
+        ],
+        [
+          -7,
+          5
+        ],
+        [
+          -6,
+          7
+        ],
+        [
+          -5,
+          8
+        ]
+      ],
+      "relaxed_cap": 11,
+      "relaxed_surplus": "1"
+    },
+    {
+      "z": [
+        -3,
+        -5
+      ],
+      "distance": 5,
+      "one_site_surplus": "3/2",
+      "charge_cap": 13,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 8,
+      "witness": [
+        [
+          -8,
+          -10
+        ],
+        [
+          -8,
+          -9
+        ],
+        [
+          -7,
+          -6
+        ],
+        [
+          -6,
+          -10
+        ],
+        [
+          -6,
+          -9
+        ],
+        [
+          -5,
+          -8
+        ],
+        [
+          -4,
+          -7
+        ]
+      ],
+      "relaxed_cap": 13,
+      "relaxed_surplus": "3/2"
+    },
+    {
+      "z": [
+        -3,
+        -4
+      ],
+      "distance": 4,
+      "one_site_surplus": "2",
+      "charge_cap": 13,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 6,
+      "witness": [
+        [
+          -8,
+          -6
+        ],
+        [
+          -7,
+          -5
+        ],
+        [
+          -6,
+          -9
+        ],
+        [
+          -5,
+          -8
+        ],
+        [
+          -4,
+          -7
+        ]
+      ],
+      "relaxed_cap": 13,
+      "relaxed_surplus": "2"
+    },
+    {
+      "z": [
+        -3,
+        -3
+      ],
+      "distance": 3,
+      "one_site_surplus": "3",
+      "charge_cap": 13,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -3,
+        -2
+      ],
+      "distance": 3,
+      "one_site_surplus": "7/2",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -3,
+        -1
+      ],
+      "distance": 3,
+      "one_site_surplus": "4",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -3,
+        0
+      ],
+      "distance": 3,
+      "one_site_surplus": "11/2",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -3,
+        1
+      ],
+      "distance": 3,
+      "one_site_surplus": "5",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -3,
+        2
+      ],
+      "distance": 3,
+      "one_site_surplus": "9/2",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -3,
+        3
+      ],
+      "distance": 3,
+      "one_site_surplus": "4",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -3,
+        4
+      ],
+      "distance": 4,
+      "one_site_surplus": "7/2",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -3,
+        5
+      ],
+      "distance": 4,
+      "one_site_surplus": "3",
+      "charge_cap": 13,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -3,
+        6
+      ],
+      "distance": 5,
+      "one_site_surplus": "13/6",
+      "charge_cap": 12,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -3,
+        7
+      ],
+      "distance": 5,
+      "one_site_surplus": "3/2",
+      "charge_cap": 11,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 8,
+      "witness": [
+        [
+          -8,
+          4
+        ],
+        [
+          -8,
+          6
+        ],
+        [
+          -7,
+          4
+        ],
+        [
+          -7,
+          5
+        ],
+        [
+          -6,
+          7
+        ],
+        [
+          -5,
+          8
+        ],
+        [
+          -4,
+          9
+        ]
+      ],
+      "relaxed_cap": 11,
+      "relaxed_surplus": "3/2"
+    },
+    {
+      "z": [
+        -2,
+        -5
+      ],
+      "distance": 5,
+      "one_site_surplus": "2",
+      "charge_cap": 14,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 7,
+      "witness": [
+        [
+          -7,
+          -6
+        ],
+        [
+          -6,
+          -8
+        ],
+        [
+          -5,
+          -10
+        ],
+        [
+          -5,
+          -9
+        ],
+        [
+          -4,
+          -7
+        ],
+        [
+          -3,
+          -7
+        ]
+      ],
+      "relaxed_cap": 13,
+      "relaxed_surplus": "2"
+    },
+    {
+      "z": [
+        -2,
+        -4
+      ],
+      "distance": 4,
+      "one_site_surplus": "5/2",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -2,
+        -3
+      ],
+      "distance": 3,
+      "one_site_surplus": "7/2",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -2,
+        3
+      ],
+      "distance": 3,
+      "one_site_surplus": "55/12",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -2,
+        4
+      ],
+      "distance": 3,
+      "one_site_surplus": "19/4",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -2,
+        5
+      ],
+      "distance": 4,
+      "one_site_surplus": "7/2",
+      "charge_cap": 13,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -2,
+        6
+      ],
+      "distance": 4,
+      "one_site_surplus": "5/2",
+      "charge_cap": 12,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -2,
+        7
+      ],
+      "distance": 5,
+      "one_site_surplus": "11/6",
+      "charge_cap": 12,
+      "paid": true,
+      "method": "neighbor_holes",
+      "nodes": 18
+    },
+    {
+      "z": [
+        -2,
+        8
+      ],
+      "distance": 5,
+      "one_site_surplus": "7/6",
+      "charge_cap": 12,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 6,
+      "witness": [
+        [
+          -7,
+          4
+        ],
+        [
+          -6,
+          7
+        ],
+        [
+          -5,
+          8
+        ],
+        [
+          -4,
+          9
+        ],
+        [
+          -3,
+          11
+        ]
+      ],
+      "relaxed_cap": 11,
+      "relaxed_surplus": "7/6"
+    },
+    {
+      "z": [
+        -2,
+        9
+      ],
+      "distance": 5,
+      "one_site_surplus": "1/2",
+      "charge_cap": 12,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 6,
+      "witness": [
+        [
+          -7,
+          4
+        ],
+        [
+          -6,
+          7
+        ],
+        [
+          -5,
+          8
+        ],
+        [
+          -4,
+          9
+        ],
+        [
+          -3,
+          11
+        ]
+      ],
+      "relaxed_cap": 11,
+      "relaxed_surplus": "1/2"
+    },
+    {
+      "z": [
+        -1,
+        -5
+      ],
+      "distance": 5,
+      "one_site_surplus": "5/2",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -1,
+        -4
+      ],
+      "distance": 4,
+      "one_site_surplus": "3",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -1,
+        -3
+      ],
+      "distance": 3,
+      "one_site_surplus": "4",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -1,
+        4
+      ],
+      "distance": 3,
+      "one_site_surplus": "73/12",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -1,
+        5
+      ],
+      "distance": 3,
+      "one_site_surplus": "5",
+      "charge_cap": 13,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -1,
+        6
+      ],
+      "distance": 4,
+      "one_site_surplus": "10/3",
+      "charge_cap": 13,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -1,
+        7
+      ],
+      "distance": 4,
+      "one_site_surplus": "5/2",
+      "charge_cap": 13,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        -1,
+        8
+      ],
+      "distance": 4,
+      "one_site_surplus": "5/3",
+      "charge_cap": 13,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 6,
+      "witness": [
+        [
+          -6,
+          7
+        ],
+        [
+          -5,
+          8
+        ],
+        [
+          -4,
+          9
+        ],
+        [
+          -3,
+          11
+        ],
+        [
+          -2,
+          11
+        ]
+      ],
+      "relaxed_cap": 11,
+      "relaxed_surplus": "5/3"
+    },
+    {
+      "z": [
+        -1,
+        9
+      ],
+      "distance": 5,
+      "one_site_surplus": "1",
+      "charge_cap": 13,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 6,
+      "witness": [
+        [
+          -6,
+          7
+        ],
+        [
+          -5,
+          8
+        ],
+        [
+          -4,
+          9
+        ],
+        [
+          -3,
+          11
+        ],
+        [
+          -2,
+          11
+        ]
+      ],
+      "relaxed_cap": 11,
+      "relaxed_surplus": "1"
+    },
+    {
+      "z": [
+        0,
+        -5
+      ],
+      "distance": 5,
+      "one_site_surplus": "10/3",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        0,
+        -4
+      ],
+      "distance": 4,
+      "one_site_surplus": "25/6",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        0,
+        -3
+      ],
+      "distance": 3,
+      "one_site_surplus": "11/2",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        0,
+        5
+      ],
+      "distance": 3,
+      "one_site_surplus": "17/3",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        0,
+        6
+      ],
+      "distance": 3,
+      "one_site_surplus": "25/6",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        0,
+        7
+      ],
+      "distance": 3,
+      "one_site_surplus": "10/3",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        0,
+        8
+      ],
+      "distance": 4,
+      "one_site_surplus": "13/6",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "neighbor_holes",
+      "nodes": 19
+    },
+    {
+      "z": [
+        0,
+        9
+      ],
+      "distance": 5,
+      "one_site_surplus": "3/2",
+      "charge_cap": 14,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 6,
+      "witness": [
+        [
+          -5,
+          8
+        ],
+        [
+          -4,
+          9
+        ],
+        [
+          -3,
+          11
+        ],
+        [
+          -2,
+          11
+        ],
+        [
+          -1,
+          11
+        ]
+      ],
+      "relaxed_cap": 11,
+      "relaxed_surplus": "3/2"
+    },
+    {
+      "z": [
+        1,
+        -5
+      ],
+      "distance": 5,
+      "one_site_surplus": "17/6",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        1,
+        -4
+      ],
+      "distance": 4,
+      "one_site_surplus": "11/3",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        1,
+        -3
+      ],
+      "distance": 3,
+      "one_site_surplus": "5",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        1,
+        7
+      ],
+      "distance": 3,
+      "one_site_surplus": "23/6",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        1,
+        8
+      ],
+      "distance": 4,
+      "one_site_surplus": "8/3",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        1,
+        9
+      ],
+      "distance": 5,
+      "one_site_surplus": "2",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "neighbor_holes",
+      "nodes": 219
+    },
+    {
+      "z": [
+        2,
+        -5
+      ],
+      "distance": 5,
+      "one_site_surplus": "7/3",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        2,
+        -4
+      ],
+      "distance": 4,
+      "one_site_surplus": "19/6",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        2,
+        -3
+      ],
+      "distance": 3,
+      "one_site_surplus": "9/2",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        2,
+        7
+      ],
+      "distance": 3,
+      "one_site_surplus": "13/3",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        2,
+        8
+      ],
+      "distance": 4,
+      "one_site_surplus": "19/6",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        2,
+        9
+      ],
+      "distance": 5,
+      "one_site_surplus": "5/2",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        3,
+        -5
+      ],
+      "distance": 5,
+      "one_site_surplus": "11/6",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "neighbor_holes",
+      "nodes": 266
+    },
+    {
+      "z": [
+        3,
+        -4
+      ],
+      "distance": 4,
+      "one_site_surplus": "8/3",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        3,
+        -3
+      ],
+      "distance": 3,
+      "one_site_surplus": "4",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        3,
+        -2
+      ],
+      "distance": 3,
+      "one_site_surplus": "55/12",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        3,
+        7
+      ],
+      "distance": 3,
+      "one_site_surplus": "31/6",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        3,
+        8
+      ],
+      "distance": 4,
+      "one_site_surplus": "4",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        3,
+        9
+      ],
+      "distance": 5,
+      "one_site_surplus": "10/3",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        4,
+        -5
+      ],
+      "distance": 5,
+      "one_site_surplus": "4/3",
+      "charge_cap": 14,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 6,
+      "witness": [
+        [
+          -1,
+          -7
+        ],
+        [
+          0,
+          -7
+        ],
+        [
+          2,
+          -7
+        ],
+        [
+          3,
+          -7
+        ],
+        [
+          7,
+          -6
+        ]
+      ],
+      "relaxed_cap": 10,
+      "relaxed_surplus": "4/3"
+    },
+    {
+      "z": [
+        4,
+        -4
+      ],
+      "distance": 4,
+      "one_site_surplus": "13/6",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "neighbor_holes",
+      "nodes": 18
+    },
+    {
+      "z": [
+        4,
+        -3
+      ],
+      "distance": 4,
+      "one_site_surplus": "7/2",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        4,
+        -2
+      ],
+      "distance": 3,
+      "one_site_surplus": "19/4",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        4,
+        -1
+      ],
+      "distance": 3,
+      "one_site_surplus": "73/12",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        4,
+        7
+      ],
+      "distance": 3,
+      "one_site_surplus": "5",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        4,
+        8
+      ],
+      "distance": 4,
+      "one_site_surplus": "23/6",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        4,
+        9
+      ],
+      "distance": 5,
+      "one_site_surplus": "17/6",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        5,
+        -5
+      ],
+      "distance": 5,
+      "one_site_surplus": "5/6",
+      "charge_cap": 13,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 8,
+      "witness": [
+        [
+          0,
+          -7
+        ],
+        [
+          2,
+          -7
+        ],
+        [
+          3,
+          -7
+        ],
+        [
+          4,
+          -10
+        ],
+        [
+          4,
+          -8
+        ],
+        [
+          4,
+          -7
+        ],
+        [
+          7,
+          -6
+        ]
+      ],
+      "relaxed_cap": 10,
+      "relaxed_surplus": "5/6"
+    },
+    {
+      "z": [
+        5,
+        -4
+      ],
+      "distance": 5,
+      "one_site_surplus": "5/3",
+      "charge_cap": 13,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 15,
+      "witness": [
+        [
+          1,
+          -9
+        ],
+        [
+          1,
+          -8
+        ],
+        [
+          1,
+          -7
+        ],
+        [
+          3,
+          -7
+        ],
+        [
+          4,
+          -8
+        ],
+        [
+          4,
+          -7
+        ],
+        [
+          7,
+          -6
+        ],
+        [
+          8,
+          -5
+        ]
+      ],
+      "relaxed_cap": 11,
+      "relaxed_surplus": "5/3"
+    },
+    {
+      "z": [
+        5,
+        -3
+      ],
+      "distance": 4,
+      "one_site_surplus": "3",
+      "charge_cap": 13,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        5,
+        -2
+      ],
+      "distance": 4,
+      "one_site_surplus": "7/2",
+      "charge_cap": 13,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        5,
+        -1
+      ],
+      "distance": 3,
+      "one_site_surplus": "5",
+      "charge_cap": 13,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        5,
+        0
+      ],
+      "distance": 3,
+      "one_site_surplus": "17/3",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        5,
+        7
+      ],
+      "distance": 3,
+      "one_site_surplus": "23/6",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        5,
+        8
+      ],
+      "distance": 4,
+      "one_site_surplus": "3",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        5,
+        9
+      ],
+      "distance": 5,
+      "one_site_surplus": "7/3",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "neighbor_holes",
+      "nodes": 259
+    },
+    {
+      "z": [
+        6,
+        -4
+      ],
+      "distance": 5,
+      "one_site_surplus": "1",
+      "charge_cap": 12,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 9,
+      "witness": [
+        [
+          3,
+          -9
+        ],
+        [
+          3,
+          -8
+        ],
+        [
+          4,
+          -8
+        ],
+        [
+          4,
+          -7
+        ],
+        [
+          5,
+          -9
+        ],
+        [
+          5,
+          -7
+        ],
+        [
+          7,
+          -6
+        ],
+        [
+          8,
+          -5
+        ]
+      ],
+      "relaxed_cap": 11,
+      "relaxed_surplus": "1"
+    },
+    {
+      "z": [
+        6,
+        -3
+      ],
+      "distance": 5,
+      "one_site_surplus": "13/6",
+      "charge_cap": 12,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        6,
+        -2
+      ],
+      "distance": 4,
+      "one_site_surplus": "5/2",
+      "charge_cap": 12,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        6,
+        -1
+      ],
+      "distance": 4,
+      "one_site_surplus": "10/3",
+      "charge_cap": 13,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        6,
+        0
+      ],
+      "distance": 3,
+      "one_site_surplus": "25/6",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        6,
+        6
+      ],
+      "distance": 3,
+      "one_site_surplus": "7/2",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        6,
+        7
+      ],
+      "distance": 3,
+      "one_site_surplus": "10/3",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        6,
+        8
+      ],
+      "distance": 4,
+      "one_site_surplus": "5/2",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        6,
+        9
+      ],
+      "distance": 5,
+      "one_site_surplus": "11/6",
+      "charge_cap": 14,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 317,
+      "witness": [
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          10,
+          10
+        ]
+      ],
+      "relaxed_cap": 12,
+      "relaxed_surplus": "11/6"
+    },
+    {
+      "z": [
+        7,
+        -3
+      ],
+      "distance": 5,
+      "one_site_surplus": "3/2",
+      "charge_cap": 11,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 8,
+      "witness": [
+        [
+          4,
+          -8
+        ],
+        [
+          4,
+          -7
+        ],
+        [
+          5,
+          -7
+        ],
+        [
+          6,
+          -8
+        ],
+        [
+          7,
+          -6
+        ],
+        [
+          8,
+          -5
+        ],
+        [
+          9,
+          -4
+        ]
+      ],
+      "relaxed_cap": 11,
+      "relaxed_surplus": "3/2"
+    },
+    {
+      "z": [
+        7,
+        -2
+      ],
+      "distance": 5,
+      "one_site_surplus": "11/6",
+      "charge_cap": 12,
+      "paid": true,
+      "method": "neighbor_holes",
+      "nodes": 18
+    },
+    {
+      "z": [
+        7,
+        -1
+      ],
+      "distance": 4,
+      "one_site_surplus": "5/2",
+      "charge_cap": 13,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        7,
+        0
+      ],
+      "distance": 3,
+      "one_site_surplus": "10/3",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        7,
+        1
+      ],
+      "distance": 3,
+      "one_site_surplus": "23/6",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        7,
+        2
+      ],
+      "distance": 3,
+      "one_site_surplus": "13/3",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        7,
+        3
+      ],
+      "distance": 3,
+      "one_site_surplus": "31/6",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        7,
+        4
+      ],
+      "distance": 3,
+      "one_site_surplus": "5",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        7,
+        5
+      ],
+      "distance": 3,
+      "one_site_surplus": "23/6",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        7,
+        6
+      ],
+      "distance": 3,
+      "one_site_surplus": "10/3",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        7,
+        7
+      ],
+      "distance": 4,
+      "one_site_surplus": "5/2",
+      "charge_cap": 13,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        7,
+        8
+      ],
+      "distance": 4,
+      "one_site_surplus": "2",
+      "charge_cap": 13,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 14,
+      "witness": [
+        [
+          3,
+          11
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          3
+        ]
+      ],
+      "relaxed_cap": 13,
+      "relaxed_surplus": "2"
+    },
+    {
+      "z": [
+        7,
+        9
+      ],
+      "distance": 5,
+      "one_site_surplus": "4/3",
+      "charge_cap": 13,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 6,
+      "witness": [
+        [
+          2,
+          11
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          10,
+          10
+        ]
+      ],
+      "relaxed_cap": 12,
+      "relaxed_surplus": "4/3"
+    },
+    {
+      "z": [
+        8,
+        -2
+      ],
+      "distance": 5,
+      "one_site_surplus": "7/6",
+      "charge_cap": 12,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 6,
+      "witness": [
+        [
+          4,
+          -7
+        ],
+        [
+          7,
+          -6
+        ],
+        [
+          8,
+          -5
+        ],
+        [
+          9,
+          -4
+        ],
+        [
+          11,
+          -3
+        ]
+      ],
+      "relaxed_cap": 11,
+      "relaxed_surplus": "7/6"
+    },
+    {
+      "z": [
+        8,
+        -1
+      ],
+      "distance": 4,
+      "one_site_surplus": "5/3",
+      "charge_cap": 13,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 6,
+      "witness": [
+        [
+          7,
+          -6
+        ],
+        [
+          8,
+          -5
+        ],
+        [
+          9,
+          -4
+        ],
+        [
+          11,
+          -3
+        ],
+        [
+          11,
+          -2
+        ]
+      ],
+      "relaxed_cap": 11,
+      "relaxed_surplus": "5/3"
+    },
+    {
+      "z": [
+        8,
+        0
+      ],
+      "distance": 4,
+      "one_site_surplus": "13/6",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "neighbor_holes",
+      "nodes": 19
+    },
+    {
+      "z": [
+        8,
+        1
+      ],
+      "distance": 4,
+      "one_site_surplus": "8/3",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        8,
+        2
+      ],
+      "distance": 4,
+      "one_site_surplus": "19/6",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        8,
+        3
+      ],
+      "distance": 4,
+      "one_site_surplus": "4",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        8,
+        4
+      ],
+      "distance": 4,
+      "one_site_surplus": "23/6",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        8,
+        5
+      ],
+      "distance": 4,
+      "one_site_surplus": "3",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        8,
+        6
+      ],
+      "distance": 4,
+      "one_site_surplus": "5/2",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        8,
+        7
+      ],
+      "distance": 4,
+      "one_site_surplus": "2",
+      "charge_cap": 13,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 9,
+      "witness": [
+        [
+          3,
+          11
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          8
+        ]
+      ],
+      "relaxed_cap": 13,
+      "relaxed_surplus": "2"
+    },
+    {
+      "z": [
+        8,
+        8
+      ],
+      "distance": 5,
+      "one_site_surplus": "3/2",
+      "charge_cap": 13,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 7,
+      "witness": [
+        [
+          3,
+          11
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          3
+        ]
+      ],
+      "relaxed_cap": 13,
+      "relaxed_surplus": "3/2"
+    },
+    {
+      "z": [
+        8,
+        9
+      ],
+      "distance": 5,
+      "one_site_surplus": "5/6",
+      "charge_cap": 13,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 6,
+      "witness": [
+        [
+          3,
+          11
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          10,
+          10
+        ]
+      ],
+      "relaxed_cap": 13,
+      "relaxed_surplus": "5/6"
+    },
+    {
+      "z": [
+        9,
+        -2
+      ],
+      "distance": 5,
+      "one_site_surplus": "1/2",
+      "charge_cap": 12,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 6,
+      "witness": [
+        [
+          4,
+          -7
+        ],
+        [
+          7,
+          -6
+        ],
+        [
+          8,
+          -5
+        ],
+        [
+          9,
+          -4
+        ],
+        [
+          11,
+          -3
+        ]
+      ],
+      "relaxed_cap": 11,
+      "relaxed_surplus": "1/2"
+    },
+    {
+      "z": [
+        9,
+        -1
+      ],
+      "distance": 5,
+      "one_site_surplus": "1",
+      "charge_cap": 13,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 6,
+      "witness": [
+        [
+          7,
+          -6
+        ],
+        [
+          8,
+          -5
+        ],
+        [
+          9,
+          -4
+        ],
+        [
+          11,
+          -3
+        ],
+        [
+          11,
+          -2
+        ]
+      ],
+      "relaxed_cap": 11,
+      "relaxed_surplus": "1"
+    },
+    {
+      "z": [
+        9,
+        0
+      ],
+      "distance": 5,
+      "one_site_surplus": "3/2",
+      "charge_cap": 14,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 6,
+      "witness": [
+        [
+          8,
+          -5
+        ],
+        [
+          9,
+          -4
+        ],
+        [
+          11,
+          -3
+        ],
+        [
+          11,
+          -2
+        ],
+        [
+          11,
+          -1
+        ]
+      ],
+      "relaxed_cap": 11,
+      "relaxed_surplus": "3/2"
+    },
+    {
+      "z": [
+        9,
+        1
+      ],
+      "distance": 5,
+      "one_site_surplus": "2",
+      "charge_cap": 14,
+      "paid": true,
+      "method": "neighbor_holes",
+      "nodes": 219
+    },
+    {
+      "z": [
+        9,
+        2
+      ],
+      "distance": 5,
+      "one_site_surplus": "5/2",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        9,
+        3
+      ],
+      "distance": 5,
+      "one_site_surplus": "10/3",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        9,
+        4
+      ],
+      "distance": 5,
+      "one_site_surplus": "17/6",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "direct"
+    },
+    {
+      "z": [
+        9,
+        5
+      ],
+      "distance": 5,
+      "one_site_surplus": "7/3",
+      "charge_cap": 15,
+      "paid": true,
+      "method": "neighbor_holes",
+      "nodes": 79
+    },
+    {
+      "z": [
+        9,
+        6
+      ],
+      "distance": 5,
+      "one_site_surplus": "11/6",
+      "charge_cap": 14,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 129,
+      "witness": [
+        [
+          6,
+          11
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          7
+        ]
+      ],
+      "relaxed_cap": 12,
+      "relaxed_surplus": "11/6"
+    },
+    {
+      "z": [
+        9,
+        7
+      ],
+      "distance": 5,
+      "one_site_surplus": "4/3",
+      "charge_cap": 13,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 8,
+      "witness": [
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          11,
+          3
+        ]
+      ],
+      "relaxed_cap": 12,
+      "relaxed_surplus": "4/3"
+    },
+    {
+      "z": [
+        9,
+        8
+      ],
+      "distance": 5,
+      "one_site_surplus": "5/6",
+      "charge_cap": 13,
+      "paid": false,
+      "method": "relaxed_only",
+      "nodes": 7,
+      "witness": [
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          3
+        ]
+      ],
+      "relaxed_cap": 13,
+      "relaxed_surplus": "5/6"
+    }
+  ],
+  "paid": 105,
+  "unresolved": 39,
+  "summary": {
+    "(5, 'relaxed_only')": 32,
+    "(5, 'direct')": 16,
+    "(5, 'neighbor_holes')": 8,
+    "(4, 'relaxed_only')": 7,
+    "(4, 'direct')": 37,
+    "(4, 'neighbor_holes')": 4,
+    "(3, 'direct')": 40
+  }
+}

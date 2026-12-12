@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "scope": "exact relaxed jointly closed adjacent-anchor cycle; shared physical bits, derived cap320",
+  "lines": [
+    "INDIVIDUAL kept=1220",
+    "JOINT states=4766",
+    "QUOTIENT edges=7972 filtered=156 components=90 roots=25 empty=25",
+    "RESULT cap=320 lower=268 exact=true roots_checked=25 roots_total=25 states_visited=779"
+  ],
+  "result": {
+    "cap": "320",
+    "lower": "268",
+    "exact": "true",
+    "roots_checked": "25",
+    "roots_total": "25",
+    "states_visited": "779"
+  }
+}

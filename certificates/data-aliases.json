@@ -1,0 +1,347 @@
+{
+  "certificates/rectangle-computation/evidence/rectangle-inverse-threshold-law-v2-20261209/inputs/rectangle-inverse-threshold-law.json": {
+    "source": "certificates/integer-demand/active-face-evaluations.json",
+    "sha256": "b13a89be55337903d7a084dc95835b0641947b7318642331e35d516bdec58427",
+    "bytes": 602980
+  },
+  "certificates/rectangle-computation/evidence/rectangle-demand-lattice-20261207/inputs/rectangle-demand-lattice.json": {
+    "source": "certificates/integer-demand/demand-lattice.json",
+    "sha256": "66b7df9a46aca01526d06cb6e9ef0ece1487d8d2958b21f698ae9a051b118183",
+    "bytes": 175140
+  },
+  "certificates/rectangle-computation/evidence/rectangle-demand10-deficit-20261208/inputs/rectangle-demand10-deficit.json": {
+    "source": "certificates/integer-demand/demand-ten-recurrence.json",
+    "sha256": "70967016deac10215eb94ab579c0ce0aa1678f983f8247d06bb107c1d44a2c9c",
+    "bytes": 2012
+  },
+  "certificates/rectangle-computation/evidence/rectangle-demand10-deficit-20261208/inputs/deficit-q10-width3.txt": {
+    "source": "certificates/integer-demand/demand-ten-vector.txt",
+    "sha256": "45ac465eb8c8dc6cdd15e13267d8cdc42568acfaaddd9b4c39d0f16d8c1ffd87",
+    "bytes": 6821
+  },
+  "certificates/rectangle-computation/evidence/rectangle-8x8-physical-close-20261209/inputs/rectangle-8x8-physical-close.json": {
+    "source": "certificates/integer-demand/eight-by-eight-physical.json",
+    "sha256": "47b7db1a0bee900492dd0015cfafa642e5b87814a92c8d638ea04163c52bbc39",
+    "bytes": 27199
+  },
+  "certificates/rectangle-computation/evidence/rectangle-hard-completion-20261209/inputs/rectangle-8x8-transfer-quotient.json": {
+    "source": "certificates/integer-demand/eight-by-eight-quotient.json",
+    "sha256": "606160822f9347723f16b01b89013d0960d2dcf1ce2627b4a149ceb302f7d02c",
+    "bytes": 14310
+  },
+  "certificates/rectangle-computation/programs/2026-12-10-rectangle-suffix-exception-thresholds-5x10.json": {
+    "source": "certificates/integer-demand/five-by-ten-exceptions.json",
+    "sha256": "32f614342bcf4f1a6ef8a2cbf4142c60e026d87cfac2742cb3f9e74607124c41",
+    "bytes": 6149
+  },
+  "certificates/rectangle-computation/evidence/rectangle-suffix-inverse-5x10-20261210/inputs/rectangle-suffix-inverse-5x10.json": {
+    "source": "certificates/integer-demand/five-by-ten.json",
+    "sha256": "5f0f326a640d991bd33eb87c3f7c9804e0910842f2f2188e83fb4d360b85a32f",
+    "bytes": 172979
+  },
+  "certificates/rectangle-computation/evidence/rectangle-suffix-inverse-4x12-r3-20261210/inputs/rectangle-suffix-inverse-4x12.json": {
+    "source": "certificates/integer-demand/four-by-twelve.json",
+    "sha256": "d56872ab6ab81fc5a3282e27a7ac502dbaa055b8b6bad30559ed6cd30b1040d3",
+    "bytes": 90985
+  },
+  "certificates/rectangle-computation/evidence/rectangle-full-slack-lattice-20261209/inputs/rectangle-full-slack-lattice.json": {
+    "source": "certificates/integer-demand/full-slack-lattice.json",
+    "sha256": "ebe2e82106eb8a39cfe55bfb4d7d560b117815555c9bfe17810e63759bc1de12",
+    "bytes": 14493
+  },
+  "certificates/rectangle-computation/evidence/rectangle-full-slack-replay-20261209/inputs/rectangle-full-slack-replay.json": {
+    "source": "certificates/integer-demand/full-slack-replay.json",
+    "sha256": "965077c9bf692b54b51120429aba1a4e1858563302b71c315c8f3a367119e708",
+    "bytes": 7342
+  },
+  "certificates/rectangle-computation/evidence/rectangle-hard-completion-20261209/inputs/rectangle-hard-completion.json": {
+    "source": "certificates/integer-demand/hard-completion.json",
+    "sha256": "aa762753e1b2de28f4bf90096f5371f4f7e1f3e3bb3bdd04ce246a9d1063944f",
+    "bytes": 1651
+  },
+  "certificates/rectangle-computation/evidence/rectangle-hard-final-replay-20261209/inputs/rectangle-hard-final-replay.json": {
+    "source": "certificates/integer-demand/hard-final-replay.json",
+    "sha256": "1f696421c1a73f7954bc35b15d443a5e11f67223e9c6e03cff0493917817c956",
+    "bytes": 580
+  },
+  "certificates/rectangle-computation/evidence/rectangle-hard-residue-inverse-20261209/inputs/rectangle-hard-residue-inverse.json": {
+    "source": "certificates/integer-demand/hard-residue-inverse.json",
+    "sha256": "d45f28be6e1cff9d58cf04879d43ff39eb8cfe20e54b2dccac574dc6c18f0248",
+    "bytes": 182784
+  },
+  "certificates/rectangle-computation/evidence/rectangle-demand-open-recurrence-20261208/inputs/rectangle-demand-open-recurrence.json": {
+    "source": "certificates/integer-demand/length-recurrences.json",
+    "sha256": "584ffa5b11135e45e524f801f1064dca76ec8002e26f693781c7ada170e8f8e9",
+    "bytes": 11818
+  },
+  "certificates/rectangle-computation/evidence/rectangle-demand-two-final-closure-20261208/inputs/rectangle-demand-two-final-closure.json": {
+    "source": "certificates/integer-demand/rectangle-demand-two-final-closure.json",
+    "sha256": "716653aafcdd9cbe156b1a375bde9c2d871ed14a1909e1f7a1f00a17a897e7d0",
+    "bytes": 9430
+  },
+  "certificates/rectangle-computation/evidence/rectangle-demand-two-final-closure-20261208/inputs/rectangle-final-conditional-tasks.json": {
+    "source": "certificates/integer-demand/rectangle-final-conditional-tasks.json",
+    "sha256": "c1c7b959108a6a22e0356208d42261fa36c904168108fd131f345f7830570073",
+    "bytes": 129221
+  },
+  "certificates/rectangle-computation/evidence/rectangle-demand-two-final-closure-20261208/inputs/rectangle-final-nine-banks.json": {
+    "source": "certificates/integer-demand/rectangle-final-nine-banks.json",
+    "sha256": "9fccacb705fc8f7d2c3366da43009da3f2001d77b45d113ff59779649b6669b1",
+    "bytes": 3700
+  },
+  "certificates/rectangle-computation/evidence/rectangle-demand-two-final-closure-20261208/inputs/rectangle-final-nine-banks.zlib": {
+    "source": "certificates/integer-demand/rectangle-final-nine-banks.zlib",
+    "sha256": "1e7fe80dccccd672f3e27fdf27e0564f8e06b056ada4c72eae9d31dbbc2a59d0",
+    "bytes": 871387
+  },
+  "certificates/rectangle-computation/evidence/rectangle-demand-two-final-closure-20261208/inputs/rectangle-final-nine-independent-collars.json": {
+    "source": "certificates/integer-demand/rectangle-final-nine-independent-collars.json",
+    "sha256": "10d84d26f4c078657795668fa2d21e9ab8a978ec2595b6269142400c8ec878d3",
+    "bytes": 1954
+  },
+  "certificates/rectangle-computation/evidence/rectangle-demand-two-final-closure-20261208/inputs/rectangle-final-nine-independent-minima.json": {
+    "source": "certificates/integer-demand/rectangle-final-nine-independent-minima.json",
+    "sha256": "3a610235a771de4e31b295f9303c5a1f4be1fb23ef4907cbaa2fb1bf74d53d8e",
+    "bytes": 4469
+  },
+  "certificates/rectangle-computation/evidence/rectangle-orf-q3-final-paired-20261209/inputs/rectangle-q3-final-paired-bank.zlib": {
+    "source": "certificates/integer-demand/rectangle-q3-final-paired-bank.zlib",
+    "sha256": "a7967c0aabaeb7c12bf41e127347039761e21f184328b577bae3a7daec1c5c1f",
+    "bytes": 2036749
+  },
+  "certificates/rectangle-computation/evidence/rectangle-orf-q3-final-paired-20261209/inputs/rectangle-q3-final-paired.json": {
+    "source": "certificates/integer-demand/rectangle-q3-final-paired.json",
+    "sha256": "290b4dccb40506fe080e85f4cde6d1c5350a026f22240a753e75202de0097856",
+    "bytes": 851
+  },
+  "certificates/rectangle-computation/evidence/rectangle-demand-two-final-closure-20261208/inputs/rectangle-square20-balanced.json": {
+    "source": "certificates/integer-demand/rectangle-square20-balanced.json",
+    "sha256": "adfd63e4a2aebfaf8f8f4c727493a57969b3bd1c3a75d299d5b45db1508a0c67",
+    "bytes": 13356
+  },
+  "certificates/rectangle-computation/evidence/rectangle-modular-demand-batch0-r2-20261208/inputs/rectangle-modular-demand-batch.json": {
+    "source": "certificates/integer-demand/modular-evaluations-a.json",
+    "sha256": "caa2368560d1dcbc4e4142d998f64c7525adefaf700f42563b981bc83fc954a5",
+    "bytes": 76819
+  },
+  "certificates/rectangle-computation/evidence/rectangle-modular-demand-batch1-20261208/inputs/rectangle-modular-demand-batch.json": {
+    "source": "certificates/integer-demand/modular-evaluations-b.json",
+    "sha256": "8d94ce3de04e15480b521a4a6164ed266621602e43776bc6c8c072f573278ff9",
+    "bytes": 5153706
+  },
+  "certificates/rectangle-computation/evidence/rectangle-q3-perimeter-20261209/inputs/rectangle-q3-h7-potential.zlib": {
+    "source": "certificates/integer-demand/q3-h7-potential.zlib",
+    "sha256": "2a87d05544bbe4b9dafed6918d0bac132deb40480d9a0224b43adc87193f1f03",
+    "bytes": 443057
+  },
+  "certificates/rectangle-computation/evidence/rectangle-residue-close-20261209/inputs/rectangle-residue-close.json": {
+    "source": "certificates/integer-demand/residue-closure.json",
+    "sha256": "08c9c720e1f40f56c6a2947941529594dc940778d40084d598d92d1477835c83",
+    "bytes": 24016
+  },
+  "certificates/rectangle-computation/evidence/rectangle-demand-6x8-exact-r2-20261207/inputs/rectangle-demand-6x8-exact.json": {
+    "source": "certificates/integer-demand/six-by-eight.json",
+    "sha256": "07b44a50f3f72283892659456b80dc92245280ff48c6ef81d281efc79b78b485",
+    "bytes": 23909
+  },
+  "certificates/rectangle-computation/evidence/rectangle-symmetric-face-20261209/inputs/rectangle-symmetric-face.json": {
+    "source": "certificates/integer-demand/symmetric-face.json",
+    "sha256": "813ecbba10841a448cd9daab29163832f4feff556a06daa6edb5662d8b1577ab",
+    "bytes": 31394
+  },
+  "certificates/rectangle-computation/evidence/rectangle-width3-open-perfect-v3-20261208/inputs/rectangle-width3-open-perfect.json": {
+    "source": "certificates/integer-demand/three-by-fourteen.json",
+    "sha256": "b8a42f801794e82c6153672c1eeb86d92edfc7c7cb694cd8b9fb904e7c3b6ef4",
+    "bytes": 10788
+  },
+  "certificates/rectangle-computation/evidence/rectangle-demand-two-final-closure-20261208/inputs/rectangle-final-native-t1-out.txt": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-demand-two-final-closure-20261208/inputs/rectangle-final-cond-1-out.txt",
+    "sha256": "0ed4c934c7b3a8e621a074a0e6fe023145d3c413d56c5d66c8cb83fc7b035ea2",
+    "bytes": 50
+  },
+  "certificates/rectangle-computation/evidence/rectangle-demand-two-final-closure-20261208/inputs/rectangle-final-native-t2-out.txt": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-demand-two-final-closure-20261208/inputs/rectangle-final-cond-2-out.txt",
+    "sha256": "144bd02c2f02b60327912d5d3e8f507989186368c0363e5b12e55d9529e1bd6b",
+    "bytes": 35
+  },
+  "certificates/rectangle-computation/evidence/rectangle-narrow-pair-proof-20261208/inputs/rectangle-narrow-corner-t0.bin": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-b12-coupled-proof-20261208/inputs/rectangle-narrow-corner-t0.bin",
+    "sha256": "faf63f9e51cfbe153d9008e675f34a3be9d288d155d80f5c5b54633506604a3b",
+    "bytes": 2025621
+  },
+  "certificates/rectangle-computation/evidence/rectangle-perimeter-wide-proof-20261208/inputs/rectangle-joint-corner-cap35.bin": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-b12-coupled-proof-20261208/inputs/rectangle-narrow-corner-t0.bin",
+    "sha256": "faf63f9e51cfbe153d9008e675f34a3be9d288d155d80f5c5b54633506604a3b",
+    "bytes": 2025621
+  },
+  "certificates/rectangle-computation/evidence/rectangle-wide-narrow-final-r2-20261208/inputs/rectangle-joint-corner-cap35.bin": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-b12-coupled-proof-20261208/inputs/rectangle-narrow-corner-t0.bin",
+    "sha256": "faf63f9e51cfbe153d9008e675f34a3be9d288d155d80f5c5b54633506604a3b",
+    "bytes": 2025621
+  },
+  "certificates/rectangle-computation/evidence/rectangle-narrow-pair-proof-20261208/inputs/rectangle-narrow-corner-t1.bin": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-b12-coupled-proof-20261208/inputs/rectangle-narrow-corner-t1.bin",
+    "sha256": "ae6a969a189fecebfe8d63494566410bcc521153aa6048f5c73567c4fa8337d3",
+    "bytes": 1262997
+  },
+  "certificates/rectangle-computation/evidence/rectangle-narrow-pair-proof-20261208/inputs/rectangle-narrow-corner-t2.bin": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-b12-coupled-proof-20261208/inputs/rectangle-narrow-corner-t2.bin",
+    "sha256": "69892cf1ab23a87b250de0813c8d93667f47c9865e5ec489ca20a87c6e912f7b",
+    "bytes": 368478
+  },
+  "certificates/rectangle-computation/evidence/rectangle-narrow-pair-proof-20261208/inputs/rectangle-narrow-pair-20-0-2.bin": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-b12-coupled-proof-20261208/inputs/rectangle-narrow-pair-20-0-2.bin",
+    "sha256": "f1e397ba2e0af9c46669a122badd785d34e1e8f4a210ec7db2778ce4eee3370e",
+    "bytes": 1092456
+  },
+  "certificates/rectangle-computation/evidence/rectangle-narrow-pair-proof-20261208/inputs/rectangle-narrow-pair-21-1-2.bin": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-b12-coupled-proof-20261208/inputs/rectangle-narrow-pair-21-1-2.bin",
+    "sha256": "d8045e6d5bbade1338c3bc4e8d96c4c0bc22321296cff911852ddcd72249d39e",
+    "bytes": 205398
+  },
+  "certificates/rectangle-computation/evidence/rectangle-narrow-pair-proof-20261208/inputs/rectangle-narrow-pair-22-2-2.bin": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-b12-coupled-proof-20261208/inputs/rectangle-narrow-pair-22-2-2.bin",
+    "sha256": "6b9c9aacf5e9bb49269fcb0baba4ca31914426c34e91be7483bb3a70215e11bc",
+    "bytes": 365706
+  },
+  "certificates/rectangle-computation/evidence/rectangle-b12-coupled-proof-20261208/inputs/rectangle-ns-20-roots.bin": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-narrow-pair-proof-20261208/inputs/rectangle-ns-20-ends.bin",
+    "sha256": "b64e28c0bc20976b604bfb5bf425e46ebea105b6fd80a9f2fca95bd0b40e6fa4",
+    "bytes": 2056
+  },
+  "certificates/rectangle-computation/evidence/rectangle-b14-proof-20261208/inputs/rectangle-b14-native-21-roots.bin": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-b12-coupled-proof-20261208/inputs/rectangle-ns-21-ends.bin",
+    "sha256": "07cdbbf2a2f3cf6c7ac4f184cf62799cb14209aea84fdefab65c08b8441dba56",
+    "bytes": 2848
+  },
+  "certificates/rectangle-computation/evidence/rectangle-b12-coupled-proof-20261208/inputs/rectangle-ns-22-roots.bin": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-narrow-pair-proof-20261208/inputs/rectangle-ns-22-ends.bin",
+    "sha256": "07813c6aa7a9e58e02be578fa542e920e805adfad3f7d663429cc2000c018a3a",
+    "bytes": 440
+  },
+  "certificates/rectangle-computation/evidence/rectangle-b12-coupled-proof-20261208/inputs/rectangle-ns-D.bin": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-tight-grammar-20261207/inputs/tight-D.bin",
+    "sha256": "11ad4d680047f8f4949504944d601491d0cb32aeca9742c05185553e4d3b725c",
+    "bytes": 2259576
+  },
+  "certificates/rectangle-computation/evidence/rectangle-b14-proof-20261208/inputs/rectangle-b14-native-D.bin": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-tight-grammar-20261207/inputs/tight-D.bin",
+    "sha256": "11ad4d680047f8f4949504944d601491d0cb32aeca9742c05185553e4d3b725c",
+    "bytes": 2259576
+  },
+  "certificates/rectangle-computation/evidence/rectangle-narrow-pair-proof-20261208/inputs/rectangle-ns-D.bin": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-tight-grammar-20261207/inputs/tight-D.bin",
+    "sha256": "11ad4d680047f8f4949504944d601491d0cb32aeca9742c05185553e4d3b725c",
+    "bytes": 2259576
+  },
+  "certificates/rectangle-computation/evidence/rectangle-width18-proof-20261208/inputs/rectangle-w18-proof-D.bin": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-tight-grammar-20261207/inputs/tight-D.bin",
+    "sha256": "11ad4d680047f8f4949504944d601491d0cb32aeca9742c05185553e4d3b725c",
+    "bytes": 2259576
+  },
+  "certificates/rectangle-computation/evidence/rectangle-width18-proof-r2-20261208/inputs/rectangle-w18-proof-D.bin": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-tight-grammar-20261207/inputs/tight-D.bin",
+    "sha256": "11ad4d680047f8f4949504944d601491d0cb32aeca9742c05185553e4d3b725c",
+    "bytes": 2259576
+  },
+  "certificates/rectangle-computation/evidence/rectangle-perimeter-wide-proof-20261208/inputs/rectangle-perimeter-budget46-D.bin": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-tight-grammar-20261207/inputs/tight-D.bin",
+    "sha256": "11ad4d680047f8f4949504944d601491d0cb32aeca9742c05185553e4d3b725c",
+    "bytes": 2259576
+  },
+  "certificates/rectangle-computation/evidence/rectangle-perimeter-budget2-proof-r2-20261208/inputs/rectangle-perimeter-budget2-D.bin": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-tight-grammar-20261207/inputs/tight-D.bin",
+    "sha256": "11ad4d680047f8f4949504944d601491d0cb32aeca9742c05185553e4d3b725c",
+    "bytes": 2259576
+  },
+  "certificates/rectangle-computation/evidence/rectangle-narrow-pair-proof-20261208/inputs/rectangle-ns-21-roots.bin": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-narrow-pair-proof-20261208/inputs/rectangle-ns-21-ends.bin",
+    "sha256": "bf754d899adf4bd72987007d73873ba607d33d0e8f626eded8c38864341aa8c6",
+    "bytes": 100
+  },
+  "certificates/rectangle-computation/evidence/rectangle-narrow-pair-proof-20261208/inputs/rectangle-ns-24-roots.bin": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-narrow-pair-proof-20261208/inputs/rectangle-ns-24-ends.bin",
+    "sha256": "2213e95e24d3ef4c599c658d6a7c8acbb551f3171af0aab8181f81eb8ab2548f",
+    "bytes": 28
+  },
+  "certificates/rectangle-computation/evidence/rectangle-perimeter-budget2-proof-r2-20261208/inputs/rectangle-perimeter-budget2-reverse.bin": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-perimeter-budget2-proof-r2-20261208/inputs/rectangle-perimeter-budget2-forward.bin",
+    "sha256": "242b89dac9347db73d16cbf20396915d37aaf77554719a30d64ae78f0e7160ee",
+    "bytes": 15125
+  },
+  "certificates/rectangle-computation/evidence/rectangle-wide-narrow-final-r2-20261208/inputs/rectangle-perimeter-budget46-ends.bin": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-perimeter-wide-proof-20261208/inputs/rectangle-perimeter-budget46-ends.bin",
+    "sha256": "c35d13dfe8c19a8ad75f81f9a7feaa93c3844e393975108bcd47c6e44436707c",
+    "bytes": 4656
+  },
+  "certificates/rectangle-computation/evidence/rectangle-perimeter-wide-proof-20261208/inputs/rectangle-perimeter-budget46-reverse.bin": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-perimeter-wide-proof-20261208/inputs/rectangle-perimeter-budget46-forward.bin",
+    "sha256": "98de53d1d44849e35c682d8eeb0ff421f1e48b237854e5879267a0ef74602a49",
+    "bytes": 6774480
+  },
+  "certificates/rectangle-computation/evidence/rectangle-wide-narrow-final-r2-20261208/inputs/rectangle-perimeter-budget46-forward.bin": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-perimeter-wide-proof-20261208/inputs/rectangle-perimeter-budget46-forward.bin",
+    "sha256": "98de53d1d44849e35c682d8eeb0ff421f1e48b237854e5879267a0ef74602a49",
+    "bytes": 6774480
+  },
+  "certificates/rectangle-computation/evidence/rectangle-wide-narrow-final-r2-20261208/inputs/rectangle-perimeter-budget46-reverse.bin": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-perimeter-wide-proof-20261208/inputs/rectangle-perimeter-budget46-forward.bin",
+    "sha256": "98de53d1d44849e35c682d8eeb0ff421f1e48b237854e5879267a0ef74602a49",
+    "bytes": 6774480
+  },
+  "certificates/rectangle-computation/evidence/rectangle-wide-narrow-final-r2-20261208/inputs/rectangle-perimeter-budget46-grouped.json": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-perimeter-wide-proof-20261208/inputs/rectangle-perimeter-budget46-grouped.json",
+    "sha256": "571863a0fd1aaf031a380b1a6176374d0f2a1b34819ded2c3c6bfbb6aff4c844",
+    "bytes": 1871
+  },
+  "certificates/rectangle-computation/evidence/rectangle-wide-narrow-final-r2-20261208/inputs/rectangle-triangle-cap35.json": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-perimeter-wide-proof-20261208/inputs/rectangle-triangle-cap35.json",
+    "sha256": "b17ec94dc93a5a03c6a53676bb5231ac27cbc8e4a2064e23abc2ad43fa23cf40",
+    "bytes": 1184457
+  },
+  "certificates/rectangle-computation/evidence/rectangle-width18-proof-r2-20261208/inputs/rectangle-ns-18-forward.bin": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-width18-proof-20261208/inputs/rectangle-ns-18-forward.bin",
+    "sha256": "862d74d6bb4cf0e3bd6dcd97863553d38029d358a96e5d3757eebcccc6560a23",
+    "bytes": 101670
+  },
+  "certificates/rectangle-computation/evidence/rectangle-width18-proof-r2-20261208/inputs/rectangle-ns-18-reverse.bin": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-width18-proof-20261208/inputs/rectangle-ns-18-reverse.bin",
+    "sha256": "8ea6dea8399b6f19e1cf86b8746a533d6d82b5aba97144357a0b0f2480ea09df",
+    "bytes": 101670
+  },
+  "certificates/rectangle-computation/evidence/rectangle-width18-proof-r2-20261208/inputs/rectangle-w18-proof-ends.bin": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-width18-proof-20261208/inputs/rectangle-w18-proof-ends.bin",
+    "sha256": "c9ad692e57d9b181c7ef2b912f6d290181904302979d01c638c6a5b9c4c35af9",
+    "bytes": 100164
+  },
+  "certificates/rectangle-computation/evidence/rectangle-width18-proof-r2-20261208/inputs/rectangle-w18-proof-roots.bin": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-width18-proof-20261208/inputs/rectangle-w18-proof-roots.bin",
+    "sha256": "989628e6b97d348eb3d0c6cd7bb36be20b7606351a82cc84b111531fdec2328b",
+    "bytes": 16044
+  },
+  "certificates/rectangle-computation/evidence/rectangle-width18-proof-r2-20261208/inputs/rectangle-width18-b10-coupled.json": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-width18-proof-20261208/inputs/rectangle-width18-b10-coupled.json",
+    "sha256": "d2feab3927161add257390859d9d659eee81fcf521041deccd6f6e473bb5d02e",
+    "bytes": 12543
+  },
+  "certificates/rectangle-computation/evidence/rectangle-width18-proof-r2-20261208/inputs/rectangle-width18-b12-coupled.json": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-width18-proof-20261208/inputs/rectangle-width18-b12-coupled.json",
+    "sha256": "5528d44dc10f32f8febdea406d60209e61a407ca865026bd78a8aaae54e1b055",
+    "bytes": 135855
+  },
+  "certificates/rectangle-computation/evidence/rectangle-width18-proof-r2-20261208/inputs/rectangle-width18-b14-coupled.json": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-width18-proof-20261208/inputs/rectangle-width18-b14-coupled.json",
+    "sha256": "86ab1cc65042e176be71bc541e53cd87562efb56d4cccd22cb3069befd6338b8",
+    "bytes": 3740431
+  },
+  "certificates/rectangle-computation/evidence/rectangle-width18x23-proof-20261208/inputs/rectangle-width18-b14-coupled.json": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-width18-proof-20261208/inputs/rectangle-width18-b14-coupled.json",
+    "sha256": "86ab1cc65042e176be71bc541e53cd87562efb56d4cccd22cb3069befd6338b8",
+    "bytes": 3740431
+  },
+  "certificates/rectangle-computation/evidence/rectangle-width18-proof-r2-20261208/inputs/rectangle-width18-first-bank-priced.bin": {
+    "source": "certificates/rectangle-computation/evidence/rectangle-width18-proof-20261208/inputs/rectangle-width18-first-bank-priced.bin",
+    "sha256": "f87c473badced8ae6045bed19684eb342341116c7d08d3286182318b1d79c458",
+    "bytes": 733788
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "stats": [
+    {
+      "m": 14,
+      "n_min": 22,
+      "candidates": 166,
+      "max_balanced_y_moment": 9,
+      "max_positive_halo_y_span": 17,
+      "counts": {
+        "balanced_moment": 52,
+        "unbalanced": 106,
+        "nodes": 32,
+        "overlap_reject": 6,
+        "positive_cases": 8,
+        "missing": 2
+      }
+    },
+    {
+      "m": 18,
+      "n_min": 26,
+      "candidates": 166,
+      "max_balanced_y_moment": 9,
+      "max_positive_halo_y_span": 17,
+      "counts": {
+        "balanced_moment": 52,
+        "unbalanced": 106,
+        "nodes": 32,
+        "overlap_reject": 6,
+        "positive_cases": 8,
+        "missing": 2
+      }
+    }
+  ]
+}

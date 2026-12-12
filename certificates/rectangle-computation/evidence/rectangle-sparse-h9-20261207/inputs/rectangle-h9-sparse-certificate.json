@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "h": 9,
+  "lambda_lower": 1,
+  "default_potential": 0,
+  "negative_states": 251064,
+  "full_state_space": 387420489,
+  "full_triple_space": 7625597484987,
+  "potential_range": [
+    -4,
+    0
+  ],
+  "seed_checks": 159168,
+  "low_cost_edges_checked": 218430,
+  "generation_queue_pops": 263785,
+  "generation_edges": 223906,
+  "generation_updates": 111464,
+  "generation_s": 7.728934300000219,
+  "independent_replay_s": 5.871779099999912,
+  "mutant_rejected": true,
+  "raw_sha256": "11ad4d680047f8f4949504944d601491d0cb32aeca9742c05185553e4d3b725c",
+  "compressed_sha256": "bc5e79155f85c5680c408a63389b2a2d8a70df2698691bbc61d33965ef30b677",
+  "boundary": "Every absent-source w>=1 edge and every negative-source w>=d+1 edge is automatically valid; all remaining edges replayed. Exact lower mean1, not a proof of global optimum."
+}

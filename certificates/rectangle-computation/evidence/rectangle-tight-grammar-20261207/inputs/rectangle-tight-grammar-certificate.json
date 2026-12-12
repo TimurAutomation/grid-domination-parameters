@@ -1,0 +1,444 @@
+{
+  "status": "PASS",
+  "patterns": 55,
+  "phase_orbits": 11,
+  "allowed_tags": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    9,
+    10,
+    12,
+    18,
+    27,
+    28,
+    30,
+    36,
+    54
+  ],
+  "edge_count": 380021,
+  "edge_classes": {
+    "zero_H": 77624,
+    "positive_H": 302397
+  },
+  "edge_sha256": "85a5e4e994ee5851b0632c4ecc9a954cc54f3cea8b548b696cd11967036eaffd",
+  "all_cyclic_simple_period5": false,
+  "simple_cycle_common_period": null,
+  "max_rank": 11,
+  "reports": [
+    {
+      "sequence": [
+        0,
+        2,
+        6,
+        18,
+        54
+      ],
+      "nodes": 256884,
+      "edges": 133583,
+      "components": 256884,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 9,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        0,
+        4,
+        12,
+        36,
+        28
+      ],
+      "nodes": 252866,
+      "edges": 132560,
+      "components": 252862,
+      "cyclic_components": 1,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {
+        "5": 1
+      },
+      "max_condensation_rank": 6,
+      "rank_tight": true,
+      "cyclic_nodes": 5
+    },
+    {
+      "sequence": [
+        0,
+        6,
+        18,
+        54,
+        2
+      ],
+      "nodes": 256884,
+      "edges": 133583,
+      "components": 256884,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 9,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        1,
+        1,
+        6,
+        18,
+        54
+      ],
+      "nodes": 231081,
+      "edges": 121024,
+      "components": 231070,
+      "cyclic_components": 1,
+      "all_cyclic_simple": false,
+      "cyclic_sizes": {
+        "12": 1
+      },
+      "max_condensation_rank": 6,
+      "rank_tight": true,
+      "cyclic_nodes": 12
+    },
+    {
+      "sequence": [
+        1,
+        3,
+        12,
+        36,
+        28
+      ],
+      "nodes": 226798,
+      "edges": 119608,
+      "components": 226789,
+      "cyclic_components": 1,
+      "all_cyclic_simple": false,
+      "cyclic_sizes": {
+        "10": 1
+      },
+      "max_condensation_rank": 10,
+      "rank_tight": true,
+      "cyclic_nodes": 10
+    },
+    {
+      "sequence": [
+        1,
+        4,
+        12,
+        36,
+        27
+      ],
+      "nodes": 226798,
+      "edges": 119608,
+      "components": 226789,
+      "cyclic_components": 1,
+      "all_cyclic_simple": false,
+      "cyclic_sizes": {
+        "10": 1
+      },
+      "max_condensation_rank": 10,
+      "rank_tight": true,
+      "cyclic_nodes": 10
+    },
+    {
+      "sequence": [
+        2,
+        3,
+        12,
+        36,
+        27
+      ],
+      "nodes": 226610,
+      "edges": 119215,
+      "components": 226610,
+      "cyclic_components": 0,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {},
+      "max_condensation_rank": 9,
+      "rank_tight": true,
+      "cyclic_nodes": 0
+    },
+    {
+      "sequence": [
+        3,
+        10,
+        30,
+        9,
+        28
+      ],
+      "nodes": 242306,
+      "edges": 126830,
+      "components": 242302,
+      "cyclic_components": 1,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {
+        "5": 1
+      },
+      "max_condensation_rank": 11,
+      "rank_tight": true,
+      "cyclic_nodes": 5
+    },
+    {
+      "sequence": [
+        3,
+        10,
+        30,
+        10,
+        27
+      ],
+      "nodes": 226970,
+      "edges": 119391,
+      "components": 226966,
+      "cyclic_components": 1,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {
+        "5": 1
+      },
+      "max_condensation_rank": 11,
+      "rank_tight": true,
+      "cyclic_nodes": 5
+    },
+    {
+      "sequence": [
+        4,
+        9,
+        30,
+        9,
+        28
+      ],
+      "nodes": 257639,
+      "edges": 134269,
+      "components": 257630,
+      "cyclic_components": 1,
+      "all_cyclic_simple": false,
+      "cyclic_sizes": {
+        "10": 1
+      },
+      "max_condensation_rank": 10,
+      "rank_tight": true,
+      "cyclic_nodes": 10
+    },
+    {
+      "sequence": [
+        4,
+        9,
+        30,
+        10,
+        27
+      ],
+      "nodes": 242306,
+      "edges": 126830,
+      "components": 242302,
+      "cyclic_components": 1,
+      "all_cyclic_simple": true,
+      "cyclic_sizes": {
+        "5": 1
+      },
+      "max_condensation_rank": 11,
+      "rank_tight": true,
+      "cyclic_nodes": 5
+    }
+  ],
+  "cyclic_edges": [
+    {
+      "sequence": [
+        0,
+        2,
+        6,
+        18,
+        54
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        0,
+        4,
+        12,
+        36,
+        28
+      ],
+      "edges": [
+        [
+          131273952,
+          545383233
+        ],
+        [
+          545383233,
+          906109345
+        ],
+        [
+          906109345,
+          1210290427
+        ],
+        [
+          1210290427,
+          1597715145
+        ],
+        [
+          1597715145,
+          131273952
+        ]
+      ]
+    },
+    {
+      "sequence": [
+        0,
+        6,
+        18,
+        54,
+        2
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        1,
+        1,
+        6,
+        18,
+        54
+      ],
+      "non_simple": true
+    },
+    {
+      "sequence": [
+        1,
+        3,
+        12,
+        36,
+        28
+      ],
+      "non_simple": true
+    },
+    {
+      "sequence": [
+        1,
+        4,
+        12,
+        36,
+        27
+      ],
+      "non_simple": true
+    },
+    {
+      "sequence": [
+        2,
+        3,
+        12,
+        36,
+        27
+      ],
+      "edges": []
+    },
+    {
+      "sequence": [
+        3,
+        10,
+        30,
+        9,
+        28
+      ],
+      "edges": [
+        [
+          131275416,
+          574192801
+        ],
+        [
+          574192801,
+          781246737
+        ],
+        [
+          781246737,
+          1335157915
+        ],
+        [
+          1335157915,
+          1568899233
+        ],
+        [
+          1568899233,
+          131275416
+        ]
+      ]
+    },
+    {
+      "sequence": [
+        3,
+        10,
+        30,
+        10,
+        27
+      ],
+      "edges": [
+        [
+          144086880,
+          531500374
+        ],
+        [
+          531500374,
+          781248906
+        ],
+        [
+          781248906,
+          1377849691
+        ],
+        [
+          1377849691,
+          1556086251
+        ],
+        [
+          1556086251,
+          144086880
+        ]
+      ]
+    },
+    {
+      "sequence": [
+        4,
+        9,
+        30,
+        9,
+        28
+      ],
+      "non_simple": true
+    },
+    {
+      "sequence": [
+        4,
+        9,
+        30,
+        10,
+        27
+      ],
+      "edges": [
+        [
+          186778656,
+          518687392
+        ],
+        [
+          518687392,
+          794060370
+        ],
+        [
+          794060370,
+          1335157264
+        ],
+        [
+          1335157264,
+          1556088420
+        ],
+        [
+          1556088420,
+          186778656
+        ]
+      ]
+    }
+  ],
+  "boundary": "Complete two-direction tight graph for actual periodic bulk patterns. No theorem for positive-cost transitions or unclassified bulk; universal bridge analytic. If non-simple cycles occur, no simple-cycle pumping claim."
+}

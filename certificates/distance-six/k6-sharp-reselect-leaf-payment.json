@@ -1,0 +1,2456 @@
+{
+  "status": "PASS",
+  "selection": [
+    {
+      "P": [
+        [
+          7,
+          13
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          9
+        ]
+      ],
+      "eligible": 4,
+      "remaining_receivers": 9,
+      "small": 131,
+      "objects": 187,
+      "nodes": 205,
+      "budget2_feasible": false
+    },
+    {
+      "P": [
+        [
+          8,
+          12
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          12,
+          8
+        ]
+      ],
+      "eligible": 4,
+      "remaining_receivers": 8,
+      "small": 123,
+      "objects": 174,
+      "nodes": 205,
+      "budget2_feasible": false
+    },
+    {
+      "P": [
+        [
+          8,
+          13
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          12,
+          9
+        ]
+      ],
+      "eligible": 4,
+      "remaining_receivers": 10,
+      "small": 141,
+      "objects": 198,
+      "nodes": 34,
+      "budget2_feasible": false
+    },
+    {
+      "P": [
+        [
+          8,
+          14
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          10
+        ]
+      ],
+      "eligible": 4,
+      "remaining_receivers": 12,
+      "small": 159,
+      "objects": 219,
+      "nodes": 34,
+      "budget2_feasible": false
+    },
+    {
+      "P": [
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          13,
+          7
+        ]
+      ],
+      "eligible": 4,
+      "remaining_receivers": 8,
+      "small": 125,
+      "objects": 176,
+      "nodes": 205,
+      "budget2_feasible": false
+    },
+    {
+      "P": [
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          13,
+          8
+        ]
+      ],
+      "eligible": 4,
+      "remaining_receivers": 9,
+      "small": 139,
+      "objects": 191,
+      "nodes": 34,
+      "budget2_feasible": false
+    },
+    {
+      "P": [
+        [
+          9,
+          13
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          13,
+          9
+        ]
+      ],
+      "eligible": 5,
+      "remaining_receivers": 11,
+      "small": 157,
+      "objects": 216,
+      "nodes": 34,
+      "budget2_feasible": false
+    },
+    {
+      "P": [
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          13,
+          7
+        ],
+        [
+          14,
+          6
+        ]
+      ],
+      "eligible": 4,
+      "remaining_receivers": 8,
+      "small": 137,
+      "objects": 188,
+      "nodes": 205,
+      "budget2_feasible": false
+    },
+    {
+      "P": [
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          13,
+          9
+        ],
+        [
+          14,
+          8
+        ]
+      ],
+      "eligible": 4,
+      "remaining_receivers": 11,
+      "small": 157,
+      "objects": 216,
+      "nodes": 34,
+      "budget2_feasible": false
+    }
+  ],
+  "leaf_placements": 416,
+  "leaf_edges": 37926,
+  "contacts": [
+    {
+      "z": [
+        -5,
+        -5
+      ],
+      "distance": 5,
+      "credit": "3/2",
+      "cap": 10,
+      "case": "joint_paid",
+      "families": [
+        {
+          "S": [
+            78,
+            196,
+            227,
+            333
+          ],
+          "weight": 10,
+          "reason": "uncovered_receiver",
+          "point": [
+            8,
+            4
+          ],
+          "leaves": [
+            [
+              [
+                -11,
+                2
+              ],
+              [
+                -10,
+                3
+              ],
+              [
+                -9,
+                4
+              ],
+              [
+                -8,
+                6
+              ],
+              [
+                -7,
+                5
+              ]
+            ],
+            [
+              [
+                -1,
+                12
+              ],
+              [
+                0,
+                11
+              ],
+              [
+                1,
+                13
+              ],
+              [
+                2,
+                14
+              ],
+              [
+                3,
+                15
+              ]
+            ],
+            [
+              [
+                2,
+                -11
+              ],
+              [
+                3,
+                -10
+              ],
+              [
+                4,
+                -9
+              ],
+              [
+                5,
+                -7
+              ],
+              [
+                6,
+                -8
+              ]
+            ],
+            [
+              [
+                11,
+                0
+              ],
+              [
+                12,
+                -1
+              ],
+              [
+                13,
+                1
+              ],
+              [
+                14,
+                2
+              ],
+              [
+                15,
+                3
+              ]
+            ]
+          ],
+          "all25_witnesses": [
+            [
+              5,
+              1
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              5,
+              7
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              8,
+              7
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              9,
+              7
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              10,
+              7
+            ],
+            [
+              11,
+              1
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              3
+            ],
+            [
+              11,
+              4
+            ],
+            [
+              11,
+              5
+            ],
+            [
+              11,
+              6
+            ],
+            [
+              11,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "z": [
+        -5,
+        -4
+      ],
+      "distance": 5,
+      "credit": "2",
+      "cap": 9,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -5,
+        -3
+      ],
+      "distance": 5,
+      "credit": "5/2",
+      "cap": 9,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -5,
+        -2
+      ],
+      "distance": 5,
+      "credit": "3",
+      "cap": 10,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -5,
+        -1
+      ],
+      "distance": 5,
+      "credit": "7/2",
+      "cap": 11,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -5,
+        0
+      ],
+      "distance": 5,
+      "credit": "13/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -5,
+        1
+      ],
+      "distance": 5,
+      "credit": "23/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -5,
+        2
+      ],
+      "distance": 5,
+      "credit": "10/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -5,
+        3
+      ],
+      "distance": 5,
+      "credit": "17/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -5,
+        4
+      ],
+      "distance": 5,
+      "credit": "7/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -5,
+        5
+      ],
+      "distance": 5,
+      "credit": "11/6",
+      "cap": 11,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -4,
+        -5
+      ],
+      "distance": 5,
+      "credit": "2",
+      "cap": 9,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -4,
+        -4
+      ],
+      "distance": 4,
+      "credit": "5/2",
+      "cap": 10,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -4,
+        -3
+      ],
+      "distance": 4,
+      "credit": "3",
+      "cap": 9,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -4,
+        -2
+      ],
+      "distance": 4,
+      "credit": "7/2",
+      "cap": 10,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -4,
+        -1
+      ],
+      "distance": 4,
+      "credit": "4",
+      "cap": 11,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -4,
+        0
+      ],
+      "distance": 4,
+      "credit": "31/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -4,
+        1
+      ],
+      "distance": 4,
+      "credit": "14/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -4,
+        2
+      ],
+      "distance": 4,
+      "credit": "25/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -4,
+        3
+      ],
+      "distance": 4,
+      "credit": "11/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -4,
+        4
+      ],
+      "distance": 4,
+      "credit": "19/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -4,
+        5
+      ],
+      "distance": 5,
+      "credit": "8/3",
+      "cap": 11,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -4,
+        6
+      ],
+      "distance": 5,
+      "credit": "2",
+      "cap": 10,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -3,
+        -5
+      ],
+      "distance": 5,
+      "credit": "5/2",
+      "cap": 9,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -3,
+        -4
+      ],
+      "distance": 4,
+      "credit": "3",
+      "cap": 9,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -3,
+        -3
+      ],
+      "distance": 3,
+      "credit": "23/6",
+      "cap": 10,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -3,
+        -2
+      ],
+      "distance": 3,
+      "credit": "13/3",
+      "cap": 10,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -3,
+        -1
+      ],
+      "distance": 3,
+      "credit": "29/6",
+      "cap": 11,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -3,
+        0
+      ],
+      "distance": 3,
+      "credit": "19/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -3,
+        1
+      ],
+      "distance": 3,
+      "credit": "35/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -3,
+        2
+      ],
+      "distance": 3,
+      "credit": "16/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -3,
+        3
+      ],
+      "distance": 3,
+      "credit": "29/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -3,
+        4
+      ],
+      "distance": 4,
+      "credit": "4",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -3,
+        5
+      ],
+      "distance": 4,
+      "credit": "7/2",
+      "cap": 11,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -3,
+        6
+      ],
+      "distance": 5,
+      "credit": "8/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -3,
+        7
+      ],
+      "distance": 5,
+      "credit": "2",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -2,
+        -5
+      ],
+      "distance": 5,
+      "credit": "3",
+      "cap": 10,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -2,
+        -4
+      ],
+      "distance": 4,
+      "credit": "7/2",
+      "cap": 10,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -2,
+        -3
+      ],
+      "distance": 3,
+      "credit": "13/3",
+      "cap": 10,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -2,
+        -2
+      ],
+      "distance": 2,
+      "credit": "29/6",
+      "cap": 10,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -2,
+        -1
+      ],
+      "distance": 2,
+      "credit": "16/3",
+      "cap": 11,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -2,
+        0
+      ],
+      "distance": 2,
+      "credit": "43/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -2,
+        1
+      ],
+      "distance": 2,
+      "credit": "20/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -2,
+        2
+      ],
+      "distance": 2,
+      "credit": "37/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -2,
+        3
+      ],
+      "distance": 3,
+      "credit": "16/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -2,
+        4
+      ],
+      "distance": 3,
+      "credit": "31/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -2,
+        5
+      ],
+      "distance": 4,
+      "credit": "13/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -2,
+        6
+      ],
+      "distance": 4,
+      "credit": "10/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -2,
+        7
+      ],
+      "distance": 5,
+      "credit": "8/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -2,
+        8
+      ],
+      "distance": 5,
+      "credit": "2",
+      "cap": 10,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -1,
+        -5
+      ],
+      "distance": 5,
+      "credit": "7/2",
+      "cap": 11,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -1,
+        -4
+      ],
+      "distance": 4,
+      "credit": "4",
+      "cap": 11,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -1,
+        -3
+      ],
+      "distance": 3,
+      "credit": "29/6",
+      "cap": 11,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -1,
+        -2
+      ],
+      "distance": 2,
+      "credit": "16/3",
+      "cap": 11,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -1,
+        2
+      ],
+      "distance": 2,
+      "credit": "23/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -1,
+        3
+      ],
+      "distance": 2,
+      "credit": "7",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -1,
+        4
+      ],
+      "distance": 3,
+      "credit": "20/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -1,
+        5
+      ],
+      "distance": 3,
+      "credit": "6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -1,
+        6
+      ],
+      "distance": 4,
+      "credit": "13/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -1,
+        7
+      ],
+      "distance": 4,
+      "credit": "7/2",
+      "cap": 11,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -1,
+        8
+      ],
+      "distance": 5,
+      "credit": "8/3",
+      "cap": 11,
+      "case": "direct"
+    },
+    {
+      "z": [
+        -1,
+        9
+      ],
+      "distance": 5,
+      "credit": "11/6",
+      "cap": 11,
+      "case": "direct"
+    },
+    {
+      "z": [
+        0,
+        -5
+      ],
+      "distance": 5,
+      "credit": "13/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        0,
+        -4
+      ],
+      "distance": 4,
+      "credit": "31/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        0,
+        -3
+      ],
+      "distance": 3,
+      "credit": "19/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        0,
+        -2
+      ],
+      "distance": 2,
+      "credit": "43/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        0,
+        3
+      ],
+      "distance": 2,
+      "credit": "9",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        0,
+        4
+      ],
+      "distance": 2,
+      "credit": "25/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        0,
+        5
+      ],
+      "distance": 3,
+      "credit": "20/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        0,
+        6
+      ],
+      "distance": 3,
+      "credit": "31/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        0,
+        7
+      ],
+      "distance": 4,
+      "credit": "4",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        0,
+        8
+      ],
+      "distance": 4,
+      "credit": "19/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        0,
+        9
+      ],
+      "distance": 5,
+      "credit": "7/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        1,
+        -5
+      ],
+      "distance": 5,
+      "credit": "23/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        1,
+        -4
+      ],
+      "distance": 4,
+      "credit": "14/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        1,
+        -3
+      ],
+      "distance": 3,
+      "credit": "35/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        1,
+        -2
+      ],
+      "distance": 2,
+      "credit": "20/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        1,
+        4
+      ],
+      "distance": 2,
+      "credit": "9",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        1,
+        5
+      ],
+      "distance": 2,
+      "credit": "7",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        1,
+        6
+      ],
+      "distance": 3,
+      "credit": "16/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        1,
+        7
+      ],
+      "distance": 3,
+      "credit": "29/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        1,
+        8
+      ],
+      "distance": 4,
+      "credit": "11/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        1,
+        9
+      ],
+      "distance": 5,
+      "credit": "17/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        2,
+        -5
+      ],
+      "distance": 5,
+      "credit": "10/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        2,
+        -4
+      ],
+      "distance": 4,
+      "credit": "25/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        2,
+        -3
+      ],
+      "distance": 3,
+      "credit": "16/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        2,
+        -2
+      ],
+      "distance": 2,
+      "credit": "37/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        2,
+        -1
+      ],
+      "distance": 2,
+      "credit": "23/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        2,
+        5
+      ],
+      "distance": 2,
+      "credit": "23/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        2,
+        6
+      ],
+      "distance": 2,
+      "credit": "37/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        2,
+        7
+      ],
+      "distance": 3,
+      "credit": "16/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        2,
+        8
+      ],
+      "distance": 4,
+      "credit": "25/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        2,
+        9
+      ],
+      "distance": 5,
+      "credit": "10/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        3,
+        -5
+      ],
+      "distance": 5,
+      "credit": "17/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        3,
+        -4
+      ],
+      "distance": 4,
+      "credit": "11/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        3,
+        -3
+      ],
+      "distance": 3,
+      "credit": "29/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        3,
+        -2
+      ],
+      "distance": 3,
+      "credit": "16/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        3,
+        -1
+      ],
+      "distance": 2,
+      "credit": "7",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        3,
+        0
+      ],
+      "distance": 2,
+      "credit": "9",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        3,
+        6
+      ],
+      "distance": 2,
+      "credit": "20/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        3,
+        7
+      ],
+      "distance": 3,
+      "credit": "35/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        3,
+        8
+      ],
+      "distance": 4,
+      "credit": "14/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        3,
+        9
+      ],
+      "distance": 5,
+      "credit": "23/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        4,
+        -5
+      ],
+      "distance": 5,
+      "credit": "7/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        4,
+        -4
+      ],
+      "distance": 4,
+      "credit": "19/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        4,
+        -3
+      ],
+      "distance": 4,
+      "credit": "4",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        4,
+        -2
+      ],
+      "distance": 3,
+      "credit": "31/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        4,
+        -1
+      ],
+      "distance": 3,
+      "credit": "20/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        4,
+        0
+      ],
+      "distance": 2,
+      "credit": "25/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        4,
+        1
+      ],
+      "distance": 2,
+      "credit": "9",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        4,
+        6
+      ],
+      "distance": 2,
+      "credit": "43/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        4,
+        7
+      ],
+      "distance": 3,
+      "credit": "19/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        4,
+        8
+      ],
+      "distance": 4,
+      "credit": "31/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        4,
+        9
+      ],
+      "distance": 5,
+      "credit": "13/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        5,
+        -5
+      ],
+      "distance": 5,
+      "credit": "11/6",
+      "cap": 11,
+      "case": "direct"
+    },
+    {
+      "z": [
+        5,
+        -4
+      ],
+      "distance": 5,
+      "credit": "8/3",
+      "cap": 11,
+      "case": "direct"
+    },
+    {
+      "z": [
+        5,
+        -3
+      ],
+      "distance": 4,
+      "credit": "7/2",
+      "cap": 11,
+      "case": "direct"
+    },
+    {
+      "z": [
+        5,
+        -2
+      ],
+      "distance": 4,
+      "credit": "13/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        5,
+        -1
+      ],
+      "distance": 3,
+      "credit": "6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        5,
+        0
+      ],
+      "distance": 3,
+      "credit": "20/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        5,
+        1
+      ],
+      "distance": 2,
+      "credit": "7",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        5,
+        2
+      ],
+      "distance": 2,
+      "credit": "23/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        5,
+        6
+      ],
+      "distance": 2,
+      "credit": "16/3",
+      "cap": 11,
+      "case": "direct"
+    },
+    {
+      "z": [
+        5,
+        7
+      ],
+      "distance": 3,
+      "credit": "29/6",
+      "cap": 11,
+      "case": "direct"
+    },
+    {
+      "z": [
+        5,
+        8
+      ],
+      "distance": 4,
+      "credit": "4",
+      "cap": 11,
+      "case": "direct"
+    },
+    {
+      "z": [
+        5,
+        9
+      ],
+      "distance": 5,
+      "credit": "7/2",
+      "cap": 11,
+      "case": "direct"
+    },
+    {
+      "z": [
+        6,
+        -4
+      ],
+      "distance": 5,
+      "credit": "2",
+      "cap": 10,
+      "case": "direct"
+    },
+    {
+      "z": [
+        6,
+        -3
+      ],
+      "distance": 5,
+      "credit": "8/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        6,
+        -2
+      ],
+      "distance": 4,
+      "credit": "10/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        6,
+        -1
+      ],
+      "distance": 4,
+      "credit": "13/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        6,
+        0
+      ],
+      "distance": 3,
+      "credit": "31/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        6,
+        1
+      ],
+      "distance": 3,
+      "credit": "16/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        6,
+        2
+      ],
+      "distance": 2,
+      "credit": "37/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        6,
+        3
+      ],
+      "distance": 2,
+      "credit": "20/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        6,
+        4
+      ],
+      "distance": 2,
+      "credit": "43/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        6,
+        5
+      ],
+      "distance": 2,
+      "credit": "16/3",
+      "cap": 11,
+      "case": "direct"
+    },
+    {
+      "z": [
+        6,
+        6
+      ],
+      "distance": 2,
+      "credit": "29/6",
+      "cap": 10,
+      "case": "direct"
+    },
+    {
+      "z": [
+        6,
+        7
+      ],
+      "distance": 3,
+      "credit": "13/3",
+      "cap": 10,
+      "case": "direct"
+    },
+    {
+      "z": [
+        6,
+        8
+      ],
+      "distance": 4,
+      "credit": "7/2",
+      "cap": 10,
+      "case": "direct"
+    },
+    {
+      "z": [
+        6,
+        9
+      ],
+      "distance": 5,
+      "credit": "3",
+      "cap": 10,
+      "case": "direct"
+    },
+    {
+      "z": [
+        7,
+        -3
+      ],
+      "distance": 5,
+      "credit": "2",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        7,
+        -2
+      ],
+      "distance": 5,
+      "credit": "8/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        7,
+        -1
+      ],
+      "distance": 4,
+      "credit": "7/2",
+      "cap": 11,
+      "case": "direct"
+    },
+    {
+      "z": [
+        7,
+        0
+      ],
+      "distance": 4,
+      "credit": "4",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        7,
+        1
+      ],
+      "distance": 3,
+      "credit": "29/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        7,
+        2
+      ],
+      "distance": 3,
+      "credit": "16/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        7,
+        3
+      ],
+      "distance": 3,
+      "credit": "35/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        7,
+        4
+      ],
+      "distance": 3,
+      "credit": "19/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        7,
+        5
+      ],
+      "distance": 3,
+      "credit": "29/6",
+      "cap": 11,
+      "case": "direct"
+    },
+    {
+      "z": [
+        7,
+        6
+      ],
+      "distance": 3,
+      "credit": "13/3",
+      "cap": 10,
+      "case": "direct"
+    },
+    {
+      "z": [
+        7,
+        7
+      ],
+      "distance": 3,
+      "credit": "23/6",
+      "cap": 10,
+      "case": "direct"
+    },
+    {
+      "z": [
+        7,
+        8
+      ],
+      "distance": 4,
+      "credit": "3",
+      "cap": 9,
+      "case": "direct"
+    },
+    {
+      "z": [
+        7,
+        9
+      ],
+      "distance": 5,
+      "credit": "5/2",
+      "cap": 9,
+      "case": "direct"
+    },
+    {
+      "z": [
+        8,
+        -2
+      ],
+      "distance": 5,
+      "credit": "2",
+      "cap": 10,
+      "case": "direct"
+    },
+    {
+      "z": [
+        8,
+        -1
+      ],
+      "distance": 5,
+      "credit": "8/3",
+      "cap": 11,
+      "case": "direct"
+    },
+    {
+      "z": [
+        8,
+        0
+      ],
+      "distance": 4,
+      "credit": "19/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        8,
+        1
+      ],
+      "distance": 4,
+      "credit": "11/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        8,
+        2
+      ],
+      "distance": 4,
+      "credit": "25/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        8,
+        3
+      ],
+      "distance": 4,
+      "credit": "14/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        8,
+        4
+      ],
+      "distance": 4,
+      "credit": "31/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        8,
+        5
+      ],
+      "distance": 4,
+      "credit": "4",
+      "cap": 11,
+      "case": "direct"
+    },
+    {
+      "z": [
+        8,
+        6
+      ],
+      "distance": 4,
+      "credit": "7/2",
+      "cap": 10,
+      "case": "direct"
+    },
+    {
+      "z": [
+        8,
+        7
+      ],
+      "distance": 4,
+      "credit": "3",
+      "cap": 9,
+      "case": "direct"
+    },
+    {
+      "z": [
+        8,
+        8
+      ],
+      "distance": 4,
+      "credit": "5/2",
+      "cap": 10,
+      "case": "direct"
+    },
+    {
+      "z": [
+        8,
+        9
+      ],
+      "distance": 5,
+      "credit": "2",
+      "cap": 9,
+      "case": "direct"
+    },
+    {
+      "z": [
+        9,
+        -1
+      ],
+      "distance": 5,
+      "credit": "11/6",
+      "cap": 11,
+      "case": "direct"
+    },
+    {
+      "z": [
+        9,
+        0
+      ],
+      "distance": 5,
+      "credit": "7/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        9,
+        1
+      ],
+      "distance": 5,
+      "credit": "17/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        9,
+        2
+      ],
+      "distance": 5,
+      "credit": "10/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        9,
+        3
+      ],
+      "distance": 5,
+      "credit": "23/6",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        9,
+        4
+      ],
+      "distance": 5,
+      "credit": "13/3",
+      "cap": 12,
+      "case": "direct"
+    },
+    {
+      "z": [
+        9,
+        5
+      ],
+      "distance": 5,
+      "credit": "7/2",
+      "cap": 11,
+      "case": "direct"
+    },
+    {
+      "z": [
+        9,
+        6
+      ],
+      "distance": 5,
+      "credit": "3",
+      "cap": 10,
+      "case": "direct"
+    },
+    {
+      "z": [
+        9,
+        7
+      ],
+      "distance": 5,
+      "credit": "5/2",
+      "cap": 9,
+      "case": "direct"
+    },
+    {
+      "z": [
+        9,
+        8
+      ],
+      "distance": 5,
+      "credit": "2",
+      "cap": 9,
+      "case": "direct"
+    },
+    {
+      "z": [
+        9,
+        9
+      ],
+      "distance": 5,
+      "credit": "3/2",
+      "cap": 10,
+      "case": "joint_paid",
+      "families": [
+        {
+          "S": [
+            76,
+            185,
+            216,
+            331
+          ],
+          "weight": 10,
+          "reason": "uncovered_receiver",
+          "point": [
+            -2,
+            -7
+          ],
+          "leaves": [
+            [
+              [
+                -11,
+                1
+              ],
+              [
+                -10,
+                2
+              ],
+              [
+                -9,
+                3
+              ],
+              [
+                -8,
+                5
+              ],
+              [
+                -7,
+                4
+              ]
+            ],
+            [
+              [
+                -2,
+                12
+              ],
+              [
+                -1,
+                11
+              ],
+              [
+                0,
+                13
+              ],
+              [
+                1,
+                14
+              ],
+              [
+                2,
+                15
+              ]
+            ],
+            [
+              [
+                1,
+                -11
+              ],
+              [
+                2,
+                -10
+              ],
+              [
+                3,
+                -9
+              ],
+              [
+                4,
+                -7
+              ],
+              [
+                5,
+                -8
+              ]
+            ],
+            [
+              [
+                11,
+                -1
+              ],
+              [
+                12,
+                -2
+              ],
+              [
+                13,
+                0
+              ],
+              [
+                14,
+                1
+              ],
+              [
+                15,
+                2
+              ]
+            ]
+          ],
+          "all25_witnesses": [
+            [
+              -5,
+              -10
+            ],
+            [
+              -5,
+              -9
+            ],
+            [
+              -5,
+              -8
+            ],
+            [
+              -5,
+              -7
+            ],
+            [
+              -5,
+              -6
+            ],
+            [
+              -5,
+              -5
+            ],
+            [
+              -5,
+              -4
+            ],
+            [
+              -4,
+              -10
+            ],
+            [
+              -4,
+              -4
+            ],
+            [
+              -3,
+              -10
+            ],
+            [
+              -3,
+              -4
+            ],
+            [
+              -2,
+              -10
+            ],
+            [
+              -2,
+              -7
+            ],
+            [
+              -2,
+              -4
+            ],
+            [
+              -1,
+              -10
+            ],
+            [
+              -1,
+              -4
+            ],
+            [
+              0,
+              -10
+            ],
+            [
+              0,
+              -4
+            ],
+            [
+              1,
+              -10
+            ],
+            [
+              1,
+              -9
+            ],
+            [
+              1,
+              -8
+            ],
+            [
+              1,
+              -7
+            ],
+            [
+              1,
+              -6
+            ],
+            [
+              1,
+              -5
+            ],
+            [
+              1,
+              -4
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "unpaid": 0
+}

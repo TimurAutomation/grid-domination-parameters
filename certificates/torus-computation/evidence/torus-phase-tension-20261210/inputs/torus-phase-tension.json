@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "scope": "exact necessary physical four-column phase transition cost; not full winding closure unless bound sufficient",
+  "table": "TABLE 1048576 impossible 943",
+  "rows": [
+    {
+      "strong": "false",
+      "sources": 122880,
+      "settled": 123035,
+      "cost": 42
+    },
+    {
+      "strong": "true",
+      "sources": 30720,
+      "settled": 31693,
+      "cost": 42
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "scope": "exact relaxed cyclic phase-changing strip lower through common state, cap160",
+  "lines": [
+    "TABLE 1048576 impossible 943",
+    "FILTER states=548 full=186 empty=186",
+    "QUOTIENT edges=1080 components=498 roots=161 empty=161",
+    "RESULT cap=160 lower=84 exact=true roots_checked=63 roots_total=161 states_visited=13358"
+  ],
+  "result": {
+    "cap": "160",
+    "lower": "84",
+    "exact": "true",
+    "roots_checked": "63",
+    "roots_total": "161",
+    "states_visited": "13358"
+  }
+}
