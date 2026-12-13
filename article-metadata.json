@@ -51,8 +51,8 @@
     ],
     "manuscript_date": "2026-12-13",
     "manuscript_date_type": "revision",
-    "pages": 28,
-    "version_delta": "Editorial typography, page flow, bibliography and attribution; mathematical statements and proofs unchanged.",
+    "pages": 24,
+    "version_delta": "Four scientific models grouped consecutively, theorem titles clarified, explicit masks and exact residue/seed tables moved to the companion supplement; mathematical results and proof data unchanged.",
     "repository": "https://github.com/TimurAutomation/grid-domination-parameters",
     "previous_version": {
       "version": "v3",
@@ -64,8 +64,8 @@
       "language": "en",
       "pdf": "Supplement.en.pdf",
       "tex": "Supplement.en.tex",
-      "pages": 11,
-      "scope": "Detailed finite premises for the retained broadcast and integer-demand bound proofs"
+      "pages": 14,
+      "scope": "Finite premises for the retained broadcast and integer-demand bound proofs; Appendix A exact periodic masks and witness distances; Appendix B exact residue tables and seed data for 38 rectangles and twelve all-length families"
     },
     "doi": "10.5281/zenodo.25151798"
   }

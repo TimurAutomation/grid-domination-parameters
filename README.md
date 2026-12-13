@@ -29,20 +29,43 @@ Identical numerical input banks are stored once. The stage preparation script re
 
 ### Broadcast domination on the truncated square tiling
 
-[Result 9](Article.en.pdf#page=8) · [Result 10](Article.en.pdf#page=8) · [Result 11](Article.en.pdf#page=9) · [Result 12](Article.en.pdf#page=9) · [Result 16](Article.en.pdf#page=15) · [Result 8](Article.en.pdf#page=7) · [Result 7](Article.en.pdf#page=7) · [Result 3](Article.en.pdf#page=4) · [Result 13](Article.en.pdf#page=12) · [Result 5](Article.en.pdf#page=6) · [Result 6](Article.en.pdf#page=6) · [Result 1](Article.en.pdf#page=3) · [Result 2](Article.en.pdf#page=3) · [Result 4](Article.en.pdf#page=5).
+- [Exact (2,2) broadcast density on the truncated square tiling](Article.en.pdf#page=7)
+- [Exact (3,1) broadcast density on the truncated square tiling](Article.en.pdf#page=8)
+- [Exact (3,2) broadcast density on the truncated square tiling](Article.en.pdf#page=8)
+- [Exact (4,1) broadcast density on the truncated square tiling](Article.en.pdf#page=10)
+- [Upper bound for (3,3) broadcast density on the truncated square tiling](Article.en.pdf#page=13)
+- [Periodic broadcast density bounds at strength four](Article.en.pdf#page=7)
+- [Feasibility and density lower bounds for infinite truncated-square broadcasts](Article.en.pdf#page=6)
+- [Exact radius of finite truncated-square grids](Article.en.pdf#page=4)
+- [Broadcast domination upper bounds on finite truncated-square grids](Article.en.pdf#page=12)
+- [Lower bounds for broadcast domination on finite truncated-square grids](Article.en.pdf#page=5)
+- [Feasibility of broadcasts on finite truncated-square grids](Article.en.pdf#page=6)
+- [Exact distance formula on the truncated square tiling](Article.en.pdf#page=3)
+- [Isometric retraction onto truncated-square rectangles](Article.en.pdf#page=3)
+- [Exact ball cardinalities on the truncated square tiling](Article.en.pdf#page=5)
 
 ### Exact-distance six domination on the square grid
 
-[Result 17](Article.en.pdf#page=16).
+- [Exact distance-six domination on the square grid](Article.en.pdf#page=14)
 
 ### Disjunctive domination on Cartesian tori
 
-[Result 19](Article.en.pdf#page=20) · [Result 18](Article.en.pdf#page=19).
+- [Exact disjunctive domination numbers of Cartesian tori](Article.en.pdf#page=17)
+- [Affine-residue law for disjunctive domination on Cartesian tori](Article.en.pdf#page=16)
 
 ### Integer-demand domination on path rectangles
 
-[Result 21](Article.en.pdf#page=22) · [Result 23](Article.en.pdf#page=22) · [Result 24](Article.en.pdf#page=22) · [Result 25](Article.en.pdf#page=22) · [Result 15](Article.en.pdf#page=15) · [Result 20](Article.en.pdf#page=21) · [Result 14](Article.en.pdf#page=13) · [Result 22](Article.en.pdf#page=23).
+- [Exact integer 2-domination of large rectangular grids](Article.en.pdf#page=22)
+- [Exact demand-three domination in five residue classes](Article.en.pdf#page=22)
+- [Twelve exact fixed-width integer-demand families](Article.en.pdf#page=22)
+- [Exact residue laws for 38 fixed rectangles](Article.en.pdf#page=22)
+- [Eventual periodicity of integer-demand domination on rectangles](Article.en.pdf#page=20)
+- [Exact threshold characterization of integer-demand domination on rectangles](Article.en.pdf#page=21)
+- [Fractional and integer-demand lower bounds on rectangular grids](Article.en.pdf#page=19)
+- [Integer-demand domination upper bounds on large rectangles](Article.en.pdf#page=23)
+
+[Appendix A: periodic masks and witness distances](Supplement.en.pdf#page=11) · [Appendix B: exact residue and seed tables](Supplement.en.pdf#page=12) · [Exact evidence](certificates/README.md).
 
 ## Revision history
 
-[Previous version v3](https://doi.org/10.5281/zenodo.25020020). This editorial revision improves attribution, typography, and proof navigation; the mathematical results are unchanged.
+[Previous version v3](https://doi.org/10.5281/zenodo.25020020). This editorial revision groups the four scientific models, clarifies theorem titles, and moves detailed tables into the mathematical supplement. Mathematical results and proof data are unchanged.
