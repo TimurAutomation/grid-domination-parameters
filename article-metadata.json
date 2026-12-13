@@ -73,6 +73,12 @@
         "landing_url_planned": "https://timurautomation.github.io/mathematical-proofs/grid-domination-parameters/",
         "pdf_url_planned": "https://timurautomation.github.io/mathematical-proofs/grid-domination-parameters/Article.en.pdf"
       }
-    }
+    },
+    "msc2020": [
+      "05C69",
+      "05C12",
+      "05C63",
+      "05C72"
+    ]
   }
 }
