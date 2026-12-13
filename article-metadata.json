@@ -67,6 +67,12 @@
       "pages": 14,
       "scope": "Finite premises for the retained broadcast and integer-demand bound proofs; Appendix A exact periodic masks and witness distances; Appendix B exact residue tables and seed data for 38 rectangles and twelve all-length families"
     },
-    "doi": "10.5281/zenodo.25151798"
+    "doi": "10.5281/zenodo.25151798",
+    "discovery": {
+      "scholar": {
+        "landing_url_planned": "https://timurautomation.github.io/mathematical-proofs/grid-domination-parameters/",
+        "pdf_url_planned": "https://timurautomation.github.io/mathematical-proofs/grid-domination-parameters/Article.en.pdf"
+      }
+    }
   }
 }
