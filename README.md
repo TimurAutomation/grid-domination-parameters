@@ -2,6 +2,10 @@
 
 Timur Bakhodirkhodzhaev · [ORCID](https://orcid.org/0009-0009-0068-8582) · Manuscript revision: 13 December 2026 · 3.0.1 · [DOI](https://doi.org/10.5281/zenodo.25151798)
 
+[Read the article (PDF)](reading-edition/Article.en.pdf) · [LaTeX source](reading-edition/Article.en.tex) · [Archived version DOI](https://doi.org/10.5281/zenodo.25151798)
+
+Editorial reading copy: the mathematical text, references and evidence are unchanged; the DOI identifies the original archived files.
+
 [Article](Article.en.pdf) · [LaTeX source](Article.en.tex) · [Mathematical supplement](Supplement.en.pdf) · [Supplement source](Supplement.en.tex) · [Exact evidence](certificates/README.md) · [Previous release](https://github.com/TimurAutomation/grid-domination-parameters/releases/tag/v3)
 
 ## Abstract
