@@ -1,6 +1,6 @@
 # Torus seam constructions, rigidity and cut lower bounds
 
-The following mathematical arguments supplement the evaluated results in the article. The exact finite computational premises are identified in the companion certificate directories. Prior compatible torus constructions and earlier results retain the attribution in the article; no general bivariate classification or independent human review is asserted.
+The following mathematical arguments supplement the evaluated results in the article. The exact finite computational premises are identified in the companion certificate directories. Prior compatible torus constructions and earlier results retain the attribution in the article; no general bivariate classification is established.
 
 ## Equality rigidity
 

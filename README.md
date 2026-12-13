@@ -21,7 +21,7 @@ Original manuscript CC BY 4.0; original software Apache-2.0 to the extent rights
 
 ## Proof companion
 
-The mathematical reductions and exact finite evidence are organized in [the proof and replay guide](certificates/Replay-Guide.md). The earlier formal proof sources remain in the preceding published version; the new computations are not claimed to be end-to-end formally verified.
+The mathematical reductions and exact finite evidence are organized in [the proof and replay guide](certificates/Replay-Guide.md). The earlier formal proof sources remain in the preceding published version.
 
 Identical numerical input banks are stored once. The stage preparation script restores all required paths in its scratch copy and verifies their SHA-256 digests. For manual replay of the entire companion, run python certificates/restore-data.py NEW_DIRECTORY from the distribution root; the original distribution remains unchanged. The manifest certificates/data-aliases.json lists the exact shared data.
 
