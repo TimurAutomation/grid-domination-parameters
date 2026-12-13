@@ -26,7 +26,7 @@
 \newcommand{\ball}{B}
 \title{Exact Densities and Domination Numbers on Grid Graphs}
 \author{Timur Bakhodirkhodzhaev}
-\date{}
+\date{13 December 2026}
 \hypersetup{pdftitle={Exact Densities and Domination Numbers on Grid Graphs},pdfauthor={Timur Bakhodirkhodzhaev},pdfkeywords={broadcast domination; exact-distance domination; disjunctive domination; integer domination; grid graphs; density},pdfsubject={Combinatorics; graph theory; MSC2020 05C69, 05C12, 05C63, 05C72}}
 \begin{document}
 \begin{center}\vspace*{-3mm}
@@ -34,8 +34,7 @@
 Exact Densities and Domination\\
 Numbers on Grid Graphs\par}
 \vspace{2mm}{\normalsize Timur Bakhodirkhodzhaev\par}
-\vspace{1mm}{\normalsize\href{https://orcid.org/0009-0009-0068-8582}{\underline{ORCID: 0009-0009-0068-8582}}\par}
-\vspace{1mm}{\normalsize\href{https://doi.org/10.5281/zenodo.25020020}{\underline{DOI}}\par}
+\vspace{1mm}{\normalsize\href{https://orcid.org/0009-0009-0068-8582}{\underline{ORCID}}\quad 13 December 2026\quad\href{https://doi.org/10.5281/zenodo.25151798}{\underline{DOI}}\par}
 \end{center}\vspace{1mm}
 \par\smallskip\begingroup\leftskip=4mm\rightskip=4mm plus 1.5em\relax\fontsize{11}{13.5}\selectfont\noindent{\fontsize{12}{14}\selectfont\bfseries Abstract}\par\smallskip\noindent
 We study four local covering models on grid graphs. On the truncated square tiling we retain the exact unrestricted broadcast densities $1/2$, $1/8$, $1/6$, and $1/16$ for parameter pairs $(2,2),(3,1),(3,2),(4,1)$, the rectangular radius formula and boundary estimates, and give a $(3,3)$ construction of density $11/45$. For exact-distance domination on the ordinary square grid we give the unrestricted distance-six value $5/101$ by additive component compensation and finite exact checks. For disjunctive domination on Cartesian tori we derive a finite affine-residue formula and evaluate infinite families of widths and seam offsets. For integer-demand domination of path rectangles we give an active-face threshold law, an exact demand-two classification for both dimensions at least eleven, exact residue laws for 38 fixed rectangles at all demands at least three, and twelve all-length families. The general simultaneous dimension-and-demand classification and several unrestricted density questions remain open. The earlier broadcast and demand-bound results retain their machine-checked proof materials; the additional arguments use mathematical proofs and exact finite certificates.
@@ -50,7 +49,7 @@ Integer-demand domination on Cartesian path grids is a separate model. Here vert
 
 The principal contributions in the first model are exact unrestricted density arguments and the rectangular and boundary-sensitive estimates below. Previously published or proposed upper constructions are explicitly attributed; their verification is not a claim of new constructions. The fractional comparison in the second model is specifically with the accessible bound in \cite{Hare1994}. No worldwide priority assertion is made for the earlier integer-demand literature.
 
-The present revision extends the same covering study to exact-distance domination of the ordinary square grid and disjunctive domination on Cartesian tori, and strengthens the integer-demand results beyond the earlier lower and periodicity bounds. These are different predicates, not equivalent interpretations of the port graph. Each exact conclusion is restricted to the domain stated in its theorem; the new arguments do not claim a complete classification in all parameters.
+The present revision extends the same covering study to exact-distance domination of the ordinary square grid and disjunctive domination on Cartesian tori, and strengthens the integer-demand results beyond the earlier lower and periodicity bounds. These are different predicates, not equivalent interpretations of the port graph. Binary reception optimization is prior work \cite{Buathong}; the exact-distance covering model also belongs to the general framework of covering by translates \cite{BJR}. Each exact conclusion is restricted to the domain stated in its theorem; the new arguments do not claim a complete classification in all parameters.
 
 \section{Geometry and density conventions}\label{sec:geometry}
 Let $H$ have vertices $(x,y,i)$ with $(x,y)\in\Z^2$ and $i\in\{0,1,2,3\}$, denoted N, E, S, W. Let
@@ -105,6 +104,7 @@ The distance between any two retained vertices of $H_{m,n}$ equals their distanc
 Clamp the $x$ coordinate to $[0,n]$ and replace an outward horizontal port at the new boundary by its inward opposite. The endpoints of a cycle edge remain adjacent or collapse; a bridge in a collapsed horizontal interval collapses to the same inward port, while every other horizontal or vertical bridge is preserved. Apply the analogous $y$ clamp and outward vertical-port reversal. The composition fixes every retained vertex, maps every edge to an edge or a point, and takes values in $H_{m,n}$. Projecting any path proves the finite distance is no greater than the infinite distance; inclusion gives the opposite inequality.
 \end{proof}
 
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<250pt\relax\newpage\fi
 \begin{theorem}[Exact rectangular radius]\label{thm:radius}
 For $1\le m\le n$, put $A=\lceil n/2\rceil$ and $B=\lceil m/2\rceil$. Then
 \[
@@ -157,6 +157,7 @@ For positive $t,r$ define the exact infinite capacity and the maximum finite cap
  K_G(t,r)=\max_{v\in V(G)}
  \sum_{s=\max(0,t-r)}^{t-1}|\ball_s^G(v)|.
 \]
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<240pt\relax\newpage\fi
 \begin{theorem}[Clipped reception bounds]\label{thm:capacity}
 For all feasible positive parameters on $G=H_{m,n}$,
 \[
@@ -196,6 +197,7 @@ All vertices selected maximize every receiver's signal, proving feasibility. If 
 \end{proof}
 
 \subsection{Infinite capacity}\label{infinite-capacity}
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<180pt\relax\newpage\fi
 \begin{theorem}[Unrestricted infinite capacity]\label{thm:infinite-capacity}
 On $H$, feasibility for positive $t,r$ is equivalent to
 $r\le\sum_{s=0}^{t-1}B_s$. For every feasible set,
@@ -217,6 +219,7 @@ For a lattice with basis $(w,0),(s,-h)$ in the upward-$y$ convention, use residu
  i=(x-s\lfloor-y/h\rfloor)\bmod w .
 \]
 A set of triples $(i,j,a)$ determines all selected ports. This is the convention obtained by reflecting the source's downward coordinate while retaining its named port identities. The periodic witnesses proposed in \cite[Figure 25]{CH2026} have the following parameters.
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<150pt\relax\newpage\fi
 \begin{theorem}[Verified periodic upper constructions]\label{thm:figures}
 There exist $(4,2)$, $(4,3)$, and $(4,4)$ broadcasts of densities $9/80$, $1/7$, and $1/6$, respectively.
 \end{theorem}
@@ -236,7 +239,9 @@ $(4,4)$ & $(18,3,3)$ & 36 & 216 & 4 & $1/6$\\
 For each of the $4wh$ representatives, enumerate distinct physical vertices in the closed radius-three ball by the port-neighbor rule in Section \ref{sec:geometry}. For each selected vertex add $4-d$, where $d$ is its first BFS layer. Equivalently sum the selected counts in the four nested closed balls. The finite minima in the table are obtained by this exact check and are certified by the formal witness proofs. The selection and reception are invariant under both period vectors, so every infinite receiver is covered; coincident residues in a ball are not identified as one physical tower. For density, complete fundamental tiles contribute exactly the stated mass, with only $O(\ell)$ cells in partial tiles at the edge of a large square; the same limit holds on $F_\ell$. These are verified upper constructions, not optimality assertions.
 \end{proof}
 
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<230pt\relax\newpage\fi
 \section{Four exact unrestricted densities}
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<180pt\relax\newpage\fi
 \subsection{Demand two at strength two}\label{exact-density-two-two}
 \begin{theorem}[Exact strength-two demand-two density]\label{thm:density22}
 $\delta_{2,2}(H)=1/2$.
@@ -246,6 +251,7 @@ Each complete four-port cell must contain at least two towers. If there are none
 \end{proof}
 
 \subsection{Strength three and demand one}\label{exact-density-three-one}
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<150pt\relax\newpage\fi
 \begin{theorem}[Exact strength-three demand-one density]\label{thm:density31}
 $\delta_{3,1}(H)=1/8$.
 \end{theorem}
@@ -268,6 +274,7 @@ Sum \eqref{eq:star} over $A_\ell$. Every complete interior plaquette groups prec
 Dividing by $16\cdot4(2\ell+1)^2$ gives the lower limit at least $1/8$ for every broadcast. The matching construction, obtained from the known distance-two pattern in \cite{Carevic}, selects E at $(x,y)\equiv(0,1)\pmod2$ and N at $(1,0)\pmod2$. In the four representative cells, the nearest-tower distances in N,E,S,W order are $(2,2,2,2)$, $(1,0,1,2)$, $(0,1,2,1)$, $(2,2,1,1)$ for $(x,y)=(0,0),(0,1),(1,0),(1,1)$. These establish coverage and the density $2/16$. The face-window comparison completes the proof.
 \end{proof}
 
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<180pt\relax\newpage\fi
 \subsection{Strength three and demand two}\label{exact-density-three-two}
 \begin{theorem}[Exact strength-three demand-two density]\label{thm:density32}
 $\delta_{3,2}(H)=1/6$.
@@ -339,6 +346,7 @@ Finally, the known distance-three pattern extracted from \cite{Carevic} selects 
 \end{proof}
 
 \section{Finite rectangular upper bounds}\label{rectangle-transfers}
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<350pt\relax\newpage\fi
 \begin{theorem}[Finite rectangular upper bounds]\label{thm:finite-transfers}
 For every $m,n\ge1$,
 \begin{align*}
@@ -448,6 +456,7 @@ For $m\ge15$ the strict difference exceeds $162/275>1/2$, so twice the differenc
 \subsection{Fixed-rectangle scaling in the demand}\label{integer-demand-period}
 The eventual quasi-polynomial behavior of parametric integer programming is known from Shen's general results \cite[Theorem 1.3]{Shen2018}. Here we give a direct proof of eventual affine scaling for integer domination, identifying an admissible period from any rational fractional optimum.
 
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<230pt\relax\newpage\fi
 \begin{theorem}[Eventual demand scaling]\label{thm:period}
 Fix a rectangle $G=P_m\times P_n$ with $m,n\ge3$. Let
 \[
@@ -557,10 +566,11 @@ Summing the disjoint payment inequalities within each large component gives $\si
 For an arbitrary infinite cover, clip to a large square and select its width-three boundary collar, then periodically repeat. The added mass is $O(L)$ for side $L$. Dividing the periodic lower bound by $L^2$ and letting $L\to\infty$ proves the unrestricted lower density in each parity plane. The original square density follows by the parity isomorphism and a boundary-negligible decomposition into transformed squares. This completes the reduction to the finite compensation checks.
 \end{proof}
 
-\clearpage
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<230pt\relax\newpage\fi
 \section{Disjunctive domination on Cartesian tori}\label{sec:tori}
 Let $g(m,n)$ be the minimum size of a subset of $C_m\times C_n$ such that each vertex is selected, has a selected neighbor, or has at least two distinct selected vertices at distance two. We take $m,n\ge5$. This is equivalent to $(3,2)$ broadcast on the ordinary square torus, and is not the port-graph broadcast of the preceding sections. The earlier exact families of Qiao, Xia and Hong \cite{QiaoTori} and the periodic-lift consequence of the infinite-grid result of Drews, Harris and Randolph \cite{DHR} are retained. In particular $mn/8$ when both sides are multiples of four is not asserted as a new value.
 
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<260pt\relax\newpage\fi
 \begin{theorem}[Finite affine-residue formula]\label{thm:torus-residue}
 Fix the width $m$ and use the finite directed graph described below, with $S$ states. If $B(v,l)$ is the least weight of a closed walk of length $l$ at $v$ (and $B(v,0)=0$), then for every $n\ge5$,
 \[
@@ -592,6 +602,7 @@ with weight $|c|$. The first test closes the oldest pending receivers, and the s
 Concatenating the two walks in the expression gives a feasible length-$n$ walk at their common root. Conversely take an optimal closed walk and a minimum-mean simple cycle in its support, of length $d\le S$. Rotate the walk to a vertex $v$ on this cycle. In the lifted graph of pairs (state, step modulo $d$), erase all segments between repeated lifted vertices. Each erased segment is closed in the original graph, has length divisible by $d$, and has mean at least the chosen cycle mean by decomposition into simple cycles in the same support. The remaining closed seed has length $l<Sd$ and $l\equiv n\bmod d$. Replacing erased segments with copies of the cycle does not increase weight. Minimizing the two walks at $v$ proves the equality. The common root is essential: independent cycles at different vertices cannot simply be spliced. The bank is exponential in the fixed width, not an efficient elementary bivariate formula.
 \end{proof}
 
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<460pt\relax\newpage\fi
 \begin{theorem}[Evaluated toroidal families]\label{thm:torus-families}
 Transposition is allowed. For the indicated widths, the following exact values hold ($n\ge5$, except width eight where $n\ge8$). Brackets denote indicators.
 \[
@@ -616,6 +627,7 @@ For $b=ka+2j$, $-k\le j\le k$, the value is $(ab+k)/2$ for $k=2,3$ and odd $a\ge
  4k<a+6,\qquad 146k<(k+18)a+252 .
 \]
 \end{theorem}
+\begin{proof}
 The finite-width formulas use exact normalized closed-walk residue banks, not finite-prefix extrapolation. The other families combine literal two-row seam constructions with unrestricted cut lower bounds. To specify the latter argument, put $\Delta=g(2a,n)-an/4$. The arbitrary-defect lower inequality established by the shared physical cut and run-payment proof is
 \[
  \Delta\ge n\min\left(\frac1{4(a+6)},\frac5{18(a+14)}\right)
@@ -624,6 +636,8 @@ The finite-width formulas use exact normalized closed-walk residue banks, not fi
 Its proof charges each physical cut edge once, and each local slack term at most once in the pure-run packing. A minimum-mass cover with minimum cut has no restorable planar component of cut at most 18. Same-type gaps of $p$ partial rows then contribute at least $\max(800,80p+240)$ in the scale $2880\Delta$; opposite-type gaps contribute at least $80a+80p$. Disjoint pure-run anchor windows give 720 per full block of length $a+6$ plus end corrections. More precisely, for $k=\max(0,\lfloor(L-4)/(a+6)\rfloor)$ and $r=L-k(a+6)$, the slack lower bound is $720k$, plus 48 at $r=a+8$ or 384 at $r=a+9$. Let $c=\min(720/(a+6),800/(a+14))$. The gap charges pay $c(r+p)$ for $r\le a+7$; the end corrections cover the other one or two rows since $c\le48$. Summing gives $2880\Delta\ge cn$. All-pure and all-partial cases obey the same lower bound; an odd length is handled by doubling the period and dividing its mass by two. This yields the displayed inequality, with the local cut and slack lemmas as essential proof dependencies.
 
 The seam upper construction gives mass $(ab+k)/2$ for the stated offset band. A strictly smaller integer mass would have defect at most $(k-2)/2$. For $b\ge k(a-2)$ the two inequalities on $a,k$ imply $b>(k-2)(a+6)$ and $10b>9(k-2)(a+14)$. The unrestricted lower bound is then strictly larger than $(k-2)/2$, proving equality. The small $k$ cases use the separate area-equality and rounded-defect classifications and their explicit seam witnesses. The evaluated statements require the precise finite-width, rigidity, small-cut restoration, run-price and seam certificates; these are not consequences of the structural formula alone. No general elementary formula for the bivariate wrap defect is asserted.
+
+\end{proof}
 
 \section{Exact integer-demand structure and evaluated families}\label{sec:demand-extension}
 Let $A$ be the literal closed-neighborhood matrix of a fixed path rectangle, and $\gamma_q=\min\{\mathbf1^Tf:f\in\mathbb Z_{\ge0}^{mn}, Af\ge q\mathbf1\}$. This is the same integer-weight model as Section~\ref{sec:integer}. We strengthen the earlier eventual-scaling statement by an explicit finite threshold characterization.
@@ -700,6 +714,7 @@ the exact value is $\lceil(3mn+2(m+n)+4)/5\rceil$. Other residue classes are not
 
 For fixed dimensions there are 38 distinct evaluated unordered pairs for all integer $q\ge3$. The table in Appendix~\ref{app:demand-table} gives their exact residue corrections. Their proof consists of exact lower potentials on the integer-image quotient and literal feasible base seeds, followed by addition of a nonnegative perfect demand ray. Exceptional finite prefixes are not inferred from large demands. The accompanying finite banks, including both correction arrays for periods 131 and 419, are necessary for the evaluated claims. The general simultaneous dimension-and-demand classification remains open.
 
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<290pt\relax\newpage\fi
 \begin{theorem}[Uniform signed boundary repairs]\label{thm:signed-bound}
 For $m,n\ge8$, write $t=4a+5b+3c\ge3$ with nonnegative integers $a,b,c$. Define
 \begin{align*}
@@ -860,7 +875,6 @@ For each width $m$ and demand $q$, let the table's triple be $(a,t,b)$. If $n<a+
 \noindent\textbf{$m=4,q=5$.} 10, 12, 17, 20, 27, 31, 35, 40, 45, 49, 53, 59, 63, 68, 72, 77, 82, 86, 91, 96, 100, 104, 110, 114, 118, 123, 128, 132, 137, 142, 146, 150, 156.\par
 \noindent\textbf{$m=5,q=3$.} 6, 9, 12.\par
 
-\clearpage
 \begin{thebibliography}{99}
 \normalsize
 \setlength{\itemsep}{3pt}
@@ -878,15 +892,17 @@ For each width $m$ and demand $q$, let the table's triple be $(a,t,b)$. If $n<a+
 \bibitem{Hare1994} E. O. Hare, Fibonacci Numbers and Fractional Domination of $P_m\times P_n$, \emph{The Fibonacci Quarterly} 32 (1994), 69--73.
 \href{https://doi.org/10.1080/00150517.1994.12429258}{\underline{DOI}}; \href{https://www.fq.math.ca/Scanned/32-1/hare.pdf}{Journal copy}.
 \bibitem{LeeLiu} J.-Y. Lee and C.-A. Liu, The integer $\{2\}$-domination number of grids (2025).
-\href{https://arxiv.org/abs/2502.00134v1}{arXiv:2502.00134v1}.
+\href{https://arxiv.org/abs/2502.00134v1}{\underline{arXiv}}.
 \bibitem{Bonomo} F. Bonomo et al., Domination parameters with number 2: Interrelations and algorithmic consequences, \emph{Discrete Applied Mathematics} 235 (2018), 23--50.
 \href{https://doi.org/10.1016/j.dam.2017.08.017}{\underline{DOI}}.
 \bibitem{Hall1935} P. Hall, On Representatives of Subsets, \emph{Journal of the London Mathematical Society} s1-10 (1935), 26--30. \href{https://doi.org/10.1112/jlms/s1-10.37.26}{\underline{DOI}}.
 \bibitem{Shen2018} B. Shen, Parametrizing an Integer Linear Program by an Integer, \emph{SIAM Journal on Discrete Mathematics} 32(1) (2018), 173--190. \href{https://doi.org/10.1137/16M1102458}{\underline{DOI}}.
-\bibitem{DDS} Das, Das and Sadhukhan, study of exact-distance domination on square grids, \href{https://arxiv.org/abs/2607.29648v2}{arXiv:2607.29648v2}.
-\bibitem{SniperExact} Sniper project, exact-distance grid domination proof collection, commit d588f5ae0b0c259c724c996a0280262d09459484, \href{https://github.com/flarez123/sniper/tree/d588f5ae0b0c259c724c996a0280262d09459484/problems/exact-distance-grid-domination}{pinned source collection}.
-\bibitem{SniperCluster} Sniper project, \emph{Distance-six cluster classification at the sharp target and stronger corona-packing bound}, 30 November 2026, Sections 1--3. \href{https://github.com/FlareZ123/sniper/blob/d588f5ae0b0c259c724c996a0280262d09459484/problems/exact-distance-grid-domination/im-results/delta6-cluster-packing-agent48.md}{Immutable source}.
-\bibitem{QiaoTori} Qiao, Xia and Hong, disjunctive domination on Cartesian tori, \href{https://arxiv.org/abs/2605.19497v2}{arXiv:2605.19497v2}.
-\bibitem{DHR} Drews, Harris and Randolph, $(t,r)$ broadcast domination in the infinite grid, \emph{Discrete Applied Mathematics} 255 (2019), 183--197, \href{https://doi.org/10.1016/j.dam.2018.08.009}{DOI}.
+\bibitem{DDS} Das, Das and Sadhukhan, study of exact-distance domination on square grids, \href{https://arxiv.org/abs/2607.29648v2}{\underline{arXiv}}.
+\bibitem{SniperExact} Sniper project, exact-distance grid domination proof collection, \href{https://github.com/flarez123/sniper/tree/d588f5ae0b0c259c724c996a0280262d09459484/problems/exact-distance-grid-domination}{\underline{Repository}}.
+\bibitem{SniperCluster} Sniper project, \emph{Distance-six cluster classification at the sharp target and stronger corona-packing bound}, 30 November 2026, Sections 1--3. \href{https://github.com/FlareZ123/sniper/blob/d588f5ae0b0c259c724c996a0280262d09459484/problems/exact-distance-grid-domination/im-results/delta6-cluster-packing-agent48.md}{\underline{Repository}}.
+\bibitem{QiaoTori} Qiao, Xia and Hong, disjunctive domination on Cartesian tori, \href{https://arxiv.org/abs/2605.19497v2}{\underline{arXiv}}.
+\bibitem{DHR} Drews, Harris and Randolph, Optimal $(t,r)$ broadcasts on the infinite grid, \emph{Discrete Applied Mathematics} 255 (2019), 183--197, \href{https://doi.org/10.1016/j.dam.2018.08.009}{\underline{DOI}}.
+\bibitem{Buathong} P. Buathong and T. Krityakierne, Optimization models for efficient $(t,r)$ broadcast domination in graphs, \emph{Symmetry} 13 (2021), 1028. \href{https://doi.org/10.3390/sym13061028}{\underline{DOI}}.
+\bibitem{BJR} B. Bollob\'as, S. Janson and O. Riordan, On covering by translates of a set, \emph{Random Structures Algorithms} 38 (2011), 33--67. \href{https://doi.org/10.1002/rsa.20346}{\underline{DOI}}.
 \end{thebibliography}
 \end{document}

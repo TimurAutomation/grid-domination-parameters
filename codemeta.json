@@ -2,7 +2,7 @@
   "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
   "@type": "SoftwareSourceCode",
   "name": "Exact Densities and Domination Numbers on Grid Graphs",
-  "version": "v3",
+  "version": "3.0.1",
   "author": [
     {
       "@type": "Person",
@@ -20,8 +20,8 @@
   "referencePublication": {
     "@type": "ScholarlyArticle",
     "name": "Exact Densities and Domination Numbers on Grid Graphs",
-    "url": "https://doi.org/10.5281/zenodo.25020020",
-    "version": "v3",
+    "url": "https://doi.org/10.5281/zenodo.25151798",
+    "version": "3.0.1",
     "creativeWorkStatus": "Preprint",
     "author": [
       {
@@ -30,7 +30,7 @@
         "@id": "https://orcid.org/0009-0009-0068-8582"
       }
     ],
-    "identifier": "10.5281/zenodo.25020020"
+    "identifier": "10.5281/zenodo.25151798"
   },
   "codeRepository": "https://github.com/TimurAutomation/grid-domination-parameters",
   "keywords": [

@@ -1,7 +1,7 @@
 {
   "unified": {
     "title": "Exact Densities and Domination Numbers on Grid Graphs",
-    "version": "v3",
+    "version": "3.0.1",
     "authors": [
       {
         "name": "Timur Bakhodirkhodzhaev",
@@ -49,14 +49,15 @@
       "05C63",
       "05C72"
     ],
-    "manuscript_date": "2026-12-12",
+    "manuscript_date": "2026-12-13",
     "manuscript_date_type": "revision",
-    "pages": 27,
-    "version_delta": "Adds exact-distance six, disjunctive torus structural and evaluated families, exact demand-two and all-demand rectangle laws, and a new (3,3) broadcast construction; retains the prior scientific body and its verified formal materials.",
+    "pages": 28,
+    "version_delta": "Editorial typography, page flow, bibliography and attribution; mathematical statements and proofs unchanged.",
     "repository": "https://github.com/TimurAutomation/grid-domination-parameters",
     "previous_version": {
-      "version": "v2",
-      "url": "https://github.com/TimurAutomation/grid-domination-parameters/releases/tag/v2"
+      "version": "v3",
+      "doi": "10.5281/zenodo.25020020",
+      "url": "https://doi.org/10.5281/zenodo.25020020"
     },
     "mathematical_supplement": {
       "title": "Technical Supplement to Exact Densities and Domination Numbers on Grid Graphs",
@@ -66,6 +67,6 @@
       "pages": 11,
       "scope": "Detailed finite premises for the retained broadcast and integer-demand bound proofs"
     },
-    "doi": "10.5281/zenodo.25020020"
+    "doi": "10.5281/zenodo.25151798"
   }
 }
