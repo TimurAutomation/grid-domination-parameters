@@ -1,6 +1,5 @@
 \documentclass[12pt,a4paper]{article}
 \usepackage[T1]{fontenc}
-\AtBeginDocument{\DeclareFontShape{T1}{lmr}{m}{n}{<-10> ec-lmr10 <10-12> ec-lmr10 <12-> ec-lmr12}{}}
 \usepackage[margin=23mm,top=20mm,bottom=20mm]{geometry}
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{booktabs}
@@ -26,8 +25,8 @@
 \newcommand{\ball}{B}
 \title{Exact Densities and Domination Numbers on Grid Graphs}
 \author{Timur Bakhodirkhodzhaev}
-\date{13 December 2026}
-\hypersetup{pdftitle={Exact Densities and Domination Numbers on Grid Graphs},pdfauthor={Timur Bakhodirkhodzhaev},pdfkeywords={broadcast domination; exact-distance domination; disjunctive domination; integer domination; grid graphs; density},pdfsubject={Combinatorics; graph theory; MSC2020 05C69, 05C12, 05C63, 05C72; DOI: 10.5281/zenodo.25151798}}
+\date{16 December 2026 (review draft)}
+\hypersetup{pdftitle={Exact Densities and Domination Numbers on Grid Graphs},pdfauthor={Timur Bakhodirkhodzhaev},pdfkeywords={broadcast domination; exact-distance domination; disjunctive domination; integer domination; grid graphs; density},pdfsubject={Combinatorics; graph theory; MSC2020 05C69, 05C12, 05C63, 05C72}}
 \makeatletter
 \newcommand{\KeepOpening}{\begingroup
 \edef\RestoreOpening{%
@@ -47,7 +46,7 @@
 Exact Densities and Domination\\
 Numbers on Grid Graphs\par}
 \vspace{2mm}{\normalsize Timur Bakhodirkhodzhaev\par}
-\vspace{1mm}{\normalsize\href{https://orcid.org/0009-0009-0068-8582}{\underline{ORCID}}\quad 13 December 2026\quad\href{https://doi.org/10.5281/zenodo.25151798}{\underline{DOI}}\par}
+\vspace{1mm}{\normalsize\href{https://orcid.org/0009-0009-0068-8582}{\underline{ORCID}}\quad 16 December 2026 (review draft)\quad\href{https://doi.org/10.5281/zenodo.25259027}{\underline{DOI}}\par}
 \end{center}\vspace{1mm}
 \par\smallskip\begingroup\leftskip=4mm\rightskip=4mm plus 1.5em\relax\fontsize{11}{13.5}\selectfont\noindent{\fontsize{12}{14}\selectfont\bfseries Abstract}\par\smallskip\noindent
 We study four local covering models on grid graphs. On the truncated square tiling we retain the exact unrestricted broadcast densities $1/2$, $1/8$, $1/6$, and $1/16$ for parameter pairs $(2,2),(3,1),(3,2),(4,1)$, the rectangular radius formula and boundary estimates, and give a $(3,3)$ construction of density $11/45$. For exact-distance domination on the ordinary square grid we give the unrestricted distance-six value $5/101$ by additive component compensation and finite exact checks. For disjunctive domination on Cartesian tori we derive a finite affine-residue formula and evaluate infinite families of widths and seam offsets. For integer-demand domination of path rectangles we give an active-face threshold law, an exact demand-two classification for both dimensions at least eleven, exact residue laws for 38 fixed rectangles at all demands at least three, and twelve all-length families. The general simultaneous dimension-and-demand classification and several unrestricted density questions remain open. The earlier broadcast and demand-bound results retain their machine-checked proof materials; the additional arguments use mathematical proofs and exact finite certificates.
@@ -844,6 +843,23 @@ The accompanying mathematical supplement supplies the detailed finite premises f
 
 This work was carried out with substantial assistance from GPT-6.2.
 
+\clearpage
+\section{Long tori and the fixed-demand perimeter penalty}
+Let $\gamma_d$ denote the unrestricted disjunctive domination number as above. If $a\ge11$ is odd and $n\ge14$, then
+\[
+\gamma_d(C_{2a}\square C_n)\ge
+ \left\lceil an/4+n/[4(a+2)]\right\rceil .
+\]
+For $n=2b$, let $k_0$ be the least positive integer at least $b/(a+2)$ congruent to $b$ modulo two. If $k_0(a-2)\le b$, the lower bound is attained and the value is $(ab+k_0)/2$. In particular the condition holds for $b\ge(a-1)(a-2)/2$. This gives exact values at arbitrarily large aspect ratios, including widths $22$ and $26$. At width $18$ the separately proved lower bound is $\lceil9n/4+n/48\rceil$; it yields, for example, $\gamma_d(C_{18}\square C_{440})=1000$ and $\gamma_d(C_{18}\square C_{506})=1150$. The sharp denominator $44$ at width $18$ remains open.
+
+For the integer closed-neighbourhood demand problem on $P_m\square P_n$, fix a positive integer $q$, choose a prime $p\ge7$ with $p>q$, and put $W=14p+48$. Then
+\[
+\liminf_{\min(m,n)\to\infty}
+\frac{\gamma_q(P_m\square P_n)-qmn/5}{m+n}
+\ \ge\ \frac{q(5-\sqrt5)}{25}+\frac{2}{15W}.
+\]
+Thus the fractional perimeter coefficient cannot be the exact fixed-demand integer coefficient. This is a lower bound, not a determination of the sharp coefficient. Proofs and finite certificates for these additions are described in the companion supplement.
+\paragraph{Joint repair of signed collars.} For demands $q=20,25$ the four periodic families in the supplement give strict upper improvements of four units over separate ghost repairs, uniformly as either side is lengthened by a whole collar period. The resulting bounds are constructive, not optimality claims.
 \begin{thebibliography}{99}
 \small
 \setlength{\itemsep}{0pt}

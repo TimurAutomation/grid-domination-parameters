@@ -1,6 +1,5 @@
 \documentclass[12pt,a4paper]{article}
 \usepackage[T1]{fontenc}
-\AtBeginDocument{\DeclareFontShape{T1}{lmr}{m}{n}{<-10> ec-lmr10 <10-12> ec-lmr10 <12-> ec-lmr12}{}}
 \usepackage[margin=23mm,top=20mm,bottom=20mm]{geometry}
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{booktabs}
@@ -27,15 +26,15 @@
 
 \title{Technical Supplement to Exact Densities and Domination Numbers on Grid Graphs}
 \author{Timur Bakhodirkhodzhaev}
-\date{13 December 2026}
-\hypersetup{pdftitle={Technical Supplement to Exact Densities and Domination Numbers on Grid Graphs},pdfauthor={Timur Bakhodirkhodzhaev},pdfsubject={Companion article; DOI: 10.5281/zenodo.25151798}}
+\date{16 December 2026 (review draft)}
+\hypersetup{pdftitle={Technical Supplement to Exact Densities and Domination Numbers on Grid Graphs},pdfauthor={Timur Bakhodirkhodzhaev},pdfsubject={Companion article}}
 \begin{document}
 \begin{center}\vspace*{-3mm}
 {\fontsize{21}{25}\selectfont\bfseries Technical Supplement to\\
 Exact Densities and Domination\\
 Numbers on Grid Graphs\par}
 \vspace{2mm}{\normalsize Timur Bakhodirkhodzhaev\par}
-\vspace{1mm}{\normalsize\href{https://orcid.org/0009-0009-0068-8582}{\underline{ORCID}}\quad 13 December 2026\quad \href{https://doi.org/10.5281/zenodo.25151798}{\underline{DOI}}\par}
+\vspace{1mm}{\normalsize\href{https://orcid.org/0009-0009-0068-8582}{\underline{ORCID}}\quad 16 December 2026 (review draft)\quad \href{https://doi.org/10.5281/zenodo.25259027}{\underline{DOI}}\par}
 \end{center}
 \par\smallskip\begingroup\leftskip=4mm\rightskip=4mm plus 1.5em\relax\fontsize{11}{13.5}\selectfont\noindent{\fontsize{12}{14}\selectfont\bfseries Abstract}\par\smallskip\noindent
 This supplement specifies the finite certificates and selected local-to-global steps used in the companion article. It gives the complete sparse integer corner-transfer table for unrestricted broadcast density \(1/8\), the four Boolean formulas and their short contradiction traces for density \(1/16\), and detailed boundary estimates. It also explains the directed-credit count and rational packing and demand-scaling steps. All certificate data are exact integers or Boolean literals. The two graph models are distinct. Appendices A and B give the explicit periodic masks, exact residue corrections for 38 rectangles, and seed tables for twelve all-length families stated in the companion article. This supplement does not assert an additional optimum or priority claim.
@@ -460,6 +459,46 @@ For each width $m$ and demand $q$, let the table's triple be $(a,t,b)$. If $n<a+
 \noindent\textbf{$m=5,q=3$.} 6, 9, 12.\par
 
 \par\endgroup
+\clearpage
+\section{Proofs for the long-torus and fixed-demand additions}
+\paragraph{Long tori.}
+Use the signal cut of the disjunctive cover, choosing first minimum mass and then minimum cut. Write $E=2880(\gamma_d-an/4)=40C+B$, where $C$ is cut size and $B$ is total nonnegative local slack. In row $j$ put $e_j=t_{j-1}+2t_j+t_{j+1}-a$, with $t_j$ the number of selected vertices. The exact local cut gauge decomposes row-band charge as $720e_j+K_j-K_{j-1}$. On a clean cut, three consecutive interior rows of the same pure phase have zero $e_j$. The five-row clean strip gives a six-column finite graph of masks with 103 states and 120 edges. Its only cyclic component has 40 states and 52 edges, each of weight $180$ plus an integer potential difference. Consequently $K_j=360a$ on every clean cut. The sum between two clean cuts therefore counts overlap units without discarding adjacent overlap rows.
+
+Partition the period into clean bridges and intervening gaps. The exact bridge and gap estimates, the finite residual reductions for widths $22$, $26$ and $18$, and their literal local checkers are in the accompanying proof files. In the small-gap check, restoration leaves only one component when the cut is at most 34; its box dimensions satisfy $d,p\ge4$, $d+p\le17$. Enumerating its two parity classes, the selected sites, and the zero-signal receivers leaves nine oriented survivors after factor minima. Imposing one actual bit per shared vertex rules out all nine under the charge cap. For width 18 the remaining bridge with 21 partial rows and cut 52 is eliminated by the marked-path charge and an exact eight-row-window recurrence on masks; this step does not give the sharp width-18 coefficient. Summing the disjoint charge gives $E\ge720n/(a+2)$ for odd $a\ge11$, and $E\ge60n$ at width 18. An odd longitudinal period lifts to an even period with twice the mass; applying the result to the independent optimum on the doubled domain and dividing by two proves the odd case. For $n=2b$, the prior literal seam construction has mass $(ab+k_0)/2$ on the displayed representability domain. Since $a$ is odd, rounding gives exactly the same endpoint.
+
+\paragraph{Fixed-demand perimeter.}
+Extend a clipped cover $0\le f\le q$ by zero outside the rectangle. Suppose an exterior receiver box of depth $H=2p+5$ and length $W=14p+48$ has every load exactly $q$. Average $f$ in the middle $T=12(p+4)$ columns to obtain $a_y$. The closed-cross recurrence gives
+\[
+|3a_y+a_{y-1}+a_{y+1}-q|\le2q/T.
+\]
+Writing $r=(3-\sqrt5)/2$ and $b_y=q(1-(-r)^{y+1})/5$, the maximum principle with the two end rows gives $|a_y-b_y|\le2q/T+qr^{H-y}$. Let $P$ denote the cross operator and $P_p$ its dilation by $p$. On points whose radius-$(p-1)$ receiver ball is clean, $P^pf=q5^{p-1}$, so $P_pf\equiv q\bmod p$. Nonnegativity and $q<p$ imply $g=P_pf-q\ge0$. At each middle column of row $p$, its four neighbours also satisfy this nonnegativity and $Pg=0$ by commutation. Thus $g=0$ on row $p-1$, even though one dilated neighbour is outside the rectangle. Averaging there yields $q\le3a_{p-1}+a_{2p-1}+2pq/T$. Substituting the recurrence estimates implies
+\[
+1\le 4/5+(3/5)r^p+(8+2p)/T+4r^6
+ < 2306329/2343750<1.
+\]
+This excludes a clean box. Packing disjoint boxes away from corners yields at least
+$E_0=2\lfloor(m-2H)/W\rfloor+2\lfloor(n-2H)/W\rfloor$ units of integral excess for $\min(m,n)\ge2H$.
+
+Let $u$ be the feasible dual obtained by summing the axis profiles solving $(3I+T_k)a=1$ with zero ghosts, subtracting $1/5$, and subtracting the positive missing-ghost corrections at actual boundary sites. The exact axis solution gives
+\[
+5a_i-1=-\frac{(-r)^i+(-r)^{k+1-i}}{1+(-r)^{k+1}}.
+\]
+Both endpoint values exceed $1/5$; all values are at least $(1-2(2/5)^2/(1-(2/5)^4))/5$. The corrected dual therefore has $u>1/15$ everywhere and $Pu\le1$. For any cover, the identity
+$\sum f=\sum f(1-Pu)+\sum u\,Pf$
+gives mass at least $q\sum u+E_0/15$. The explicit axis sum yields
+$q\sum u=qmn/5+q(5-\sqrt5)(m+n)/25+o(m+n)$.
+Taking the limit proves the claimed penalty. This argument uses the original open rectangle, not a periodic boundary substitution.
+\paragraph{Joint corner repair.} With the four depth-three periodic collars and tuned phases, form the nonnegative raw field $F$. Put $R(v)=(q-PF(v))_+$. The diagonal of $P$ implies $P(F+R)(v)\ge PF(v)+R(v)\ge q$. Earlier separate tangential ghost corrections sum to a field $g$ with $PF+g\ge q$; hence $R\le g$. When both dimensions are at least eight, joint deficits are confined to four disjoint corner neighbourhoods. Their mass depends only on phases and dimension residues. Increasing either side by one period leaves the repair mass unchanged and adds exactly twice one-period collar mass beyond the area term. For dimensions $(b+Li,b+Lj)$, $i,j\ge0$, direct substitution gives the following old and new upper excesses above $qmn/5$:
+\[
+\begin{array}{c|c|c|c|c}
+q&L&b&\text{old excess}&\text{new excess}\\\hline
+20&5&12&72+12(i+j)&68+12(i+j)\\
+25&10&11&80+30(i+j)&76+30(i+j)\\
+25&10&15&104+30(i+j)&100+30(i+j)\\
+25&10&16&112+30(i+j)&108+30(i+j)
+\end{array}
+\]
+The common phases are respectively $0,9,5,4$. The literal arrays and direct integer checker accompany the proof. Only this upper construction is compared with the separate repairs; the sharp integer perimeter coefficient is not determined.
 \begin{thebibliography}{9}
 \small\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
 \bibitem{main} T. Bakhodirkhodzhaev, \emph{Exact Densities and Domination Numbers on Grid Graphs}, companion manuscript.

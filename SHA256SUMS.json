@@ -1,7 +1,7 @@
 {
-  "Article.en.pdf": "b10647a6f9beb92769dcf8d85a26d3330b661137e3964a1190ae808c7386d8cd",
-  "Article.en.tex": "37d2d552b7444a06ba9385e0dd55355f43a4379a3fe0c41888782760673bbcdd",
-  "CITATION.cff": "3cd7e3db6db09eea9298216003a7bf1befd5b3a35fbe4789c1eca69f3d0a9f38",
+  "Article.en.pdf": "43dae2407313e38252692150a74677f5519fd8aaf8efad54f84f58a2295cb023",
+  "Article.en.tex": "fc11dcf3d6aeaf612ce4127e46c915ffe2bd42c3c72768d095b315272ad80baa",
+  "CITATION.cff": "b99523b85584220fec5827222edff659c0b780940f9975812a5a6d5ae75b152a",
   "Demand-Evaluations-Proofs.md": "0d23f78cd527542d109fed0527fbb29d6915049efb0bf1a053944f27278dc6bf",
   "Demand-Supporting-Lemmas.md": "2163dd0ac3dba2cc099bd8077c101e112e3fbaf575bae8f4004e77dba8280597",
   "Demand-Two-Finite-Proof.md": "4d7c20c75aa2e25322b0450f1039e4e1a6fdae2c64b1b6a732e1fefd6d61a864",
@@ -11,8 +11,8 @@
   "LICENSE": "8b28515ffffc5c0fe2807d8ae3735b00b324d9b7ce807dd63ff6ac8922fbce7e",
   "LICENSING.md": "7ce92aa8ac8fa035dd250b66b455efca5122c466ec1f5e480206b6108017894e",
   "README.md": "d40158cd7bd12c52432e9a6804ce77db9b900261fc85656d83e9e72e920d9d95",
-  "Supplement.en.pdf": "695cbffc96de8d5914387bc9274a10267e8d8f8c522f50e9b7bbcca69ead986a",
-  "Supplement.en.tex": "67f63dad795ba7d3a663bfbf726354edf15611564debc04dd9df9a1c3b5e71cc",
+  "Supplement.en.pdf": "6b3c9dde7f31bb94550749e1f196615b275af0f065f44b080078fb3a75187bf1",
+  "Supplement.en.tex": "31eb265366b8302a05d1a366bc64a00a194f25212b50879e33eba39ff6f521f8",
   "THIRD-PARTY-NOTICES.md": "fed74ad93839f4396916b884cb065ec8b393840bb28ac534008001916b81940a",
   "Torus-Seam-Proofs.md": "3f7ce7791fe02eb88f1bc4d619bddb998b5b796e52f849004675dbbe374cf573",
   "Torus-Supporting-Lemmas.md": "052619b02203fd552850c8a0f2bdd120859f3a7f3e805b8518ef5279599f5987",
@@ -20,7 +20,7 @@
   "Torus-Width-9-Proof.md": "770c7ef25237d93d7a30601ed8c93faf2ecd0234f93759760050f84e62c2d364",
   "Torus-Width-Proofs.md": "3f8b1055f4358d58c3c10bcc781d1b0295f2d12cc816469e6244273d80a6e88d",
   "Wide-Rectangle-Proofs.md": "2056872a15e635fedbfe101b553c9d5f41e9ca4087a6ea4f2e23e99b0b274769",
-  "article-metadata.json": "021a33d8c7282a159e73128cddcf0e38fdbdc76459519359686e3830a6a96e3a",
+  $18d8882dd6df71027805fad9e9003d263995ab3b9c48d1aa26ed896aa70b20fda",
   "certificates/README.md": "6ce77d24fe3da5c60bc2b2943b6061888204534704d5c77fc3a4e421f0d4d5c4",
   "certificates/Replay-Guide.md": "5e6be00da7aa299815e0d1ea19be1957dad0ab6a44e2f5db107a57de6a87b240",
   "certificates/component-hall.json": "95886393a36ed2ebd8214324e6d517aad4793c38c1c67539d7893dee2825b934",
@@ -608,6 +608,6 @@
   "certificates/verify-component-hall.py": "90f238bb470850c06e66485164fd3a97197e073271c5d711fbc4518ce92f767a",
   "certificates/verify-corner-charge.py": "8458f18f6a017974f63bbdc025b2e7c95768d1b3e297e8eee29f5e0dfa0764b5",
   "certificates/verify-distance-formula.py": "6084851f84c02c585e1d46509db53dc03a4cff114fe011fd19c21b84f1408dc8",
-  "citation.bib": "8b89a48849b087ab32ffedfe4604c76f9ba7f52484d4b037ab8f2fab85d162eb",
-  "codemeta.json": "4a0d9d426e6e83028b5b1c25229f205bd3ce700288c6c32a057d0aaf126b09a3"
+  "citation.bib": "0cd5131a9b214c88d766a721adc2d9f37adbe1c98ce664a93f0ede5d38a27fd3",
+  "codemeta.json": "5c905419de2876ad8d985ef02034c58e559cbc62b5d6b99256b7ab8b5713cddc"
 }
