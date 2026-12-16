@@ -13,7 +13,7 @@
         "pdf_url_planned": "https://timurautomation.github.io/mathematical-proofs/grid-domination-parameters/Article.en.pdf"
       }
     },
-    "doi": "10.5281/zenodo.25259027",
+    "doi": "10.5281/zenodo.25299598",
     "keywords": [
       "broadcast domination",
       "exact-distance domination",
@@ -68,9 +68,9 @@
     ],
     "pages": 26,
     "previous_version": {
-      "doi": "10.5281/zenodo.25151798",
-      "url": "https://doi.org/10.5281/zenodo.25151798",
-      "version": "3.0.1"
+      "doi": "10.5281/zenodo.25259027",
+      "url": "https://doi.org/10.5281/zenodo.25259027",
+      "version": "3.0.2"
     },
     "repository": "https://github.com/TimurAutomation/grid-domination-parameters",
     "rights": {
@@ -78,7 +78,12 @@
       "original_software": "Apache-2.0"
     },
     "title": "Exact Densities and Domination Numbers on Grid Graphs",
-    "version": "3.0.2",
-    "version_delta": "Adds exact long-torus families, the width-fourteen lower bound, a fixed-demand perimeter correction, exact corner repair and signed collar upper families; the earlier proof archive is unchanged."
+    "version": "3.0.3",
+    "version_delta": "Corrects literature attribution and source navigation, retaining all mathematical results and proof files from version 3.0.2.",
+    "historical_formal_baseline": {
+      "doi": "10.5281/zenodo.25151798",
+      "url": "https://doi.org/10.5281/zenodo.25151798",
+      "version": "3.0.1"
+    }
   }
 }

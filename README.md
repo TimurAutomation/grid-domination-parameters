@@ -1,8 +1,8 @@
 # Exact Densities and Domination Numbers on Grid Graphs
 
-Timur Bakhodirkhodzhaev · [ORCID](https://orcid.org/0009-0009-0068-8582) · Manuscript revision: 16 December 2026 · 3.0.2 · [DOI](https://doi.org/10.5281/zenodo.25259027)
+Timur Bakhodirkhodzhaev · [ORCID](https://orcid.org/0009-0009-0068-8582) · Manuscript revision: 16 December 2026 · 3.0.3 · [DOI](https://doi.org/10.5281/zenodo.25299598) · [Published predecessor 3.0.2](https://doi.org/10.5281/zenodo.25259027)
 
-[Article PDF](https://github.com/TimurAutomation/grid-domination-parameters/releases/download/v3.0.2/Article.en.pdf) · [Article source](Article.en.tex) · [Mathematical supplement](https://github.com/TimurAutomation/grid-domination-parameters/releases/download/v3.0.2/Supplement.en.pdf) · [Supplement source](Supplement.en.tex)
+[Article PDF](Article.en.pdf) · [Article source](Article.en.tex) · [Mathematical supplement](Supplement.en.pdf) · [Supplement source](Supplement.en.tex)
 
 The current publication files are at the repository root; the reading-edition directory is retained as an earlier reading snapshot.
 
@@ -12,7 +12,11 @@ We study four local covering models on grid graphs. On the truncated square tili
 
 **Keywords:** broadcast domination, exact-distance domination, disjunctive domination, integer domination, grid graphs, density.
 
-## Additions in version 3.0.2
+## Editorial changes in version 3.0.3
+
+Added and distinguished the historical integer-domination framework and the separate exact strip results. The mathematical statements, proofs and checking programs are unchanged.
+
+## Additions carried forward from version 3.0.2
 
 Adds exact long-torus families, the width-fourteen lower bound, a fixed-demand perimeter correction, exact corner repair and signed collar upper families; the earlier proof archive is unchanged.
 
