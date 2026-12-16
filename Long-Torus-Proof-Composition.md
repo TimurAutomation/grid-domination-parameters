@@ -25,10 +25,10 @@ For width 18, same- and opposite-gap charges pay at least 60(p+9)+120 and 60(p+9
 
 ## Reproducing the finite parts
 From the root of the separate small-gap and marked-path replay archive, run:
-- python3 oneoff/2026-12-15-m14-small-gap-check.py
-- python3 oneoff/2026-12-15-m14-small-gap-joint.py
-- python3 oneoff/2026-12-15-m14-marked-runs.py 160
-- python3 oneoff/2026-12-15-m14-gap21-geometry.py
+- python3 oneoff/small-gap-check.py
+- python3 oneoff/small-gap-joint.py
+- python3 oneoff/marked-runs.py 160
+- python3 oneoff/gap21-geometry.py
 
 The value 161 is cap-saturated and certifies only a strict lower bound above 160. Exact proof of the cover reduction, cyclic/bridge length estimates, and seam construction requires their separate mathematical arguments and precedes these finite checks; local replay alone is not a proof over all torus sizes.
 ## Explicit no-clean estimate
@@ -53,3 +53,11 @@ At width 18 and length 16, an equality cover at unrounded area would have Delta=
 Normalize the exterior pure boundary to three empty normal rows. Actual tangential windows of six columns and six normal rows are joined on their five-column overlaps, tracking parity. Use the same frozen gauge and attach to each edge the actual central star and triple of square slacks. Build each edge from three overlapping four-column banks passing the cap test. If a necessary bank fails the cap, its surrounding physical terms alone exceed 160. Otherwise every actual anchor maps to a retained edge. Start min-plus distance zero at every possible vertex and successively extend only along marked edges, discarding sums above the nonnegative cap. For lengths 1,2,3 at cap 160 the minima are 0,13,118; at length 4 the cap is exceeded. A triple thus pays at least 118 in the extended physical window, not necessarily in central terms alone. A two-mark path at cost 13 is a negative control for the proposed obstruction.
 
 For the length-21 residual, perimeter bounds give vertical crossing budget at most ten and width four or five. In an eight-row window look at each extremal occupied column x. Three consecutive marked anchors appear when x occurs in rows 2,3,4 (indices starting at zero) and row 5 is occupied, or, reversing orientation, x occurs in rows 3,4,5 and row 2 is occupied. Outside that extreme the three needed normal columns are physically empty for the window. The adjacent occupied row puts the centers in the gap in the appropriate orientation; all extended bank terms remain in the bridge. Thus any flagged window costs >=118, more than the allowable 80 slack. For completeness append every nonempty width-four or width-five row mask for 21 rows, then three zero masks. Retain the last seven masks, OR of seen columns, and minimum excess. Prune flagged windows and states whose excess plus popcount(current mask) plus twice the count of unseen columns exceeds ten. The latter is a lower bound for required terminal removals and first/last transitions of unseen columns. Future feasibility and price depend only on this state. Require all columns seen. Both cases exhaust; length-two controls retain 31 and 49 states, respectively. No convexity assumption on the actual signal component is used.
+
+### Strict boundary-slack replay
+
+Run `python3 oneoff/zero-slack-boundary.py` from the replay archive root (or from `long-torus/` within the source archive). Its integer corner-charge table is the same one used by the small-gap and marked-path replays. The checker enumerates all 65,536 four-by-four squares, keeps the 698 with zero square slack, and stacks three overlapping zero-slack squares into 2,161 six-row banks. In the first four rows it enforces selected A parity, and in the two interior pure rows it requires their literal open-neighbor signals. The 512 parity-tagged banks join by three-column overlap. The central star is required to have zero slack and its four original receiver constraints must hold. The leading and trailing five columns are the two states; each edge flips parity. An edge is marked if either central column has nonempty S in row zero.
+
+The resulting graph has 398 states and 800 edges, with 64 vertices in nontrivial strongly connected components and no marked edge within any component. The parity flip excludes a singleton self-loop. A cyclic horizontal strip with all these slacks zero induces a closed walk in this graph; if row zero has nonempty S, the walk contains a marked edge. A closed walk stays inside one component, which is impossible here. Thus the relevant integer slack is positive. As a negative control the square-only banks of four, five and six rows give 12, 12 and 40 recurrent marked edges, respectively.
+
+At the first gap of each bridge, set row zero to the first row with nonempty or changed S after the preceding clean run. That run supplies at least the three preceding pure rows. The square centres are at -1.5, -0.5 and +0.5 and the star centre is at -0.5, all within the bridge. The nearest already-priced overlap on the preceding pure run is at row -4 or earlier, so its term centres are at most -2. On the following run the nearest overlap is at least p+3, so its term centres are at least 1, even when p=0. Thus the unit of strict slack is outside both paid halos and distinct from the raw cut term 40C. The exact bridge charge therefore satisfies E_bridge >= 720 S_f + 384 N_f + R + 1.
