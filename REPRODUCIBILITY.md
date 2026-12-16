@@ -10,3 +10,5 @@ Run the zero-slack boundary checker with the other long-torus replays; see the p
 The original-rectangle exact corner and signed collar checks are in signed-collar-proof/. Follow its README with standard-library Python 3.
 
 For the width-fourteen companion bound, run python3 width-fourteen-bridge-check.py. The xelatex article and supplement, and prior long-torus certificates, specify the analytic reductions and scope.
+
+The constructive two-column parity-interval restoration and gap-cut reduction are given in the long-torus composition and checked with python3 convex-restoration-and-window-check.py.
