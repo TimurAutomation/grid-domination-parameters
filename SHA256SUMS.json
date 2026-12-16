@@ -1,6 +1,6 @@
 {
   "Article.en.pdf": "43dae2407313e38252692150a74677f5519fd8aaf8efad54f84f58a2295cb023",
-  "Article.en.tex": "fc11dcf3d6aeaf612ce4127e46c915ffe2bd42c3c72768d095b315272ad80baa",
+  "Article.en.tex": "13c47b51931b1bf1642044e74fe3199ee686f61f39e530b28699d7b6f7ac71df",
   "CITATION.cff": "b99523b85584220fec5827222edff659c0b780940f9975812a5a6d5ae75b152a",
   "Demand-Evaluations-Proofs.md": "0d23f78cd527542d109fed0527fbb29d6915049efb0bf1a053944f27278dc6bf",
   "Demand-Supporting-Lemmas.md": "2163dd0ac3dba2cc099bd8077c101e112e3fbaf575bae8f4004e77dba8280597",
@@ -10,9 +10,10 @@
   "Evaluated-Demand-Proofs.md": "9d41919e4af24c64d2758e654b2b85418977cb5c0039986d85fe3b3dd1712599",
   "LICENSE": "8b28515ffffc5c0fe2807d8ae3735b00b324d9b7ce807dd63ff6ac8922fbce7e",
   "LICENSING.md": "7ce92aa8ac8fa035dd250b66b455efca5122c466ec1f5e480206b6108017894e",
+  "Long-Torus-Proof-Composition.md": "8e21bfaa15ae4e66955ceb505c31b9354418d1e9a6d648373698fea146c177e8",
   "README.md": "d40158cd7bd12c52432e9a6804ce77db9b900261fc85656d83e9e72e920d9d95",
   "Supplement.en.pdf": "6b3c9dde7f31bb94550749e1f196615b275af0f065f44b080078fb3a75187bf1",
-  "Supplement.en.tex": "31eb265366b8302a05d1a366bc64a00a194f25212b50879e33eba39ff6f521f8",
+  "Supplement.en.tex": "9cc581bb32db36d86fedcd8c66a6e082d0050754169327c4136d7ee69c370733",
   "THIRD-PARTY-NOTICES.md": "fed74ad93839f4396916b884cb065ec8b393840bb28ac534008001916b81940a",
   "Torus-Seam-Proofs.md": "3f7ce7791fe02eb88f1bc4d619bddb998b5b796e52f849004675dbbe374cf573",
   "Torus-Supporting-Lemmas.md": "052619b02203fd552850c8a0f2bdd120859f3a7f3e805b8518ef5279599f5987",
@@ -609,5 +610,6 @@
   "certificates/verify-corner-charge.py": "8458f18f6a017974f63bbdc025b2e7c95768d1b3e297e8eee29f5e0dfa0764b5",
   "certificates/verify-distance-formula.py": "6084851f84c02c585e1d46509db53dc03a4cff114fe011fd19c21b84f1408dc8",
   "citation.bib": "0cd5131a9b214c88d766a721adc2d9f37adbe1c98ce664a93f0ede5d38a27fd3",
-  "codemeta.json": "5c905419de2876ad8d985ef02034c58e559cbc62b5d6b99256b7ab8b5713cddc"
+  "codemeta.json": "5c905419de2876ad8d985ef02034c58e559cbc62b5d6b99256b7ab8b5713cddc",
+  "cut-restoration.py": "66cea17c42142d48b74abf0f0861a0a52996ab172fa8a9dac42d2057126fbb63"
 }
