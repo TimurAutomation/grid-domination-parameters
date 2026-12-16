@@ -18,6 +18,8 @@ Adds exact long-torus families, the fixed-demand perimeter correction, and joint
 
 ## Proof materials
 
+[Build and replay instructions](REPRODUCIBILITY.md).
+
 - [Long-torus analytic annex](Long-Torus-Proof-Composition.md) and [restoration checker](cut-restoration.py).
 - [Revised source and selected checks](https://github.com/TimurAutomation/grid-domination-parameters/releases/download/v4.0.0/Grid-Domination-4.0.0-source-and-selected-checks.zip).
 - [Exact small-gap and marked-path replay](https://github.com/TimurAutomation/grid-domination-parameters/releases/download/v4.0.0/Long-Torus-Small-Gap-and-Marked-Path-Replay.zip).
