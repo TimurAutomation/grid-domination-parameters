@@ -1,8 +1,8 @@
 # Exact Densities and Domination Numbers on Grid Graphs
 
-Timur Bakhodirkhodzhaev · [ORCID](https://orcid.org/0009-0009-0068-8582) · Manuscript revision: 16 December 2026 · 4.0.0 · [DOI](https://doi.org/10.5281/zenodo.25259027)
+Timur Bakhodirkhodzhaev · [ORCID](https://orcid.org/0009-0009-0068-8582) · Manuscript revision: 16 December 2026 · 3.0.2 · [DOI](https://doi.org/10.5281/zenodo.25259027)
 
-[Article PDF](https://github.com/TimurAutomation/grid-domination-parameters/releases/download/v4.0.0/Article.en.pdf) · [Article source](Article.en.tex) · [Mathematical supplement](https://github.com/TimurAutomation/grid-domination-parameters/releases/download/v4.0.0/Supplement.en.pdf) · [Supplement source](Supplement.en.tex)
+[Article PDF](https://github.com/TimurAutomation/grid-domination-parameters/releases/download/v3.0.2/Article.en.pdf) · [Article source](Article.en.tex) · [Mathematical supplement](https://github.com/TimurAutomation/grid-domination-parameters/releases/download/v3.0.2/Supplement.en.pdf) · [Supplement source](Supplement.en.tex)
 
 The current publication files are at the repository root; the reading-edition directory is retained as an earlier reading snapshot.
 
@@ -12,21 +12,21 @@ We study four local covering models on grid graphs. On the truncated square tili
 
 **Keywords:** broadcast domination, exact-distance domination, disjunctive domination, integer domination, grid graphs, density.
 
-## Additions in version 4.0.0
+## Additions in version 3.0.2
 
 Adds exact long-torus families, the width-fourteen lower bound, a fixed-demand perimeter correction, exact corner repair and signed collar upper families; the earlier proof archive is unchanged.
 
-[Long-torus theorem and stated exact domain](https://github.com/TimurAutomation/grid-domination-parameters/releases/download/v4.0.0/Article.en.pdf#page=24) · [Long-torus proof companion](https://github.com/TimurAutomation/grid-domination-parameters/releases/download/v4.0.0/Supplement.en.pdf#page=15) · [Fixed-demand perimeter correction and joint repair](https://github.com/TimurAutomation/grid-domination-parameters/releases/download/v4.0.0/Supplement.en.pdf#page=16). The [research reader](https://timurautomation.github.io/mathematical-proofs/grid-domination-parameters/) organizes the results by question.
+[Long-torus theorem and stated exact domain](https://github.com/TimurAutomation/grid-domination-parameters/releases/download/v3.0.2/Article.en.pdf#page=24) · [Long-torus proof companion](https://github.com/TimurAutomation/grid-domination-parameters/releases/download/v3.0.2/Supplement.en.pdf#page=15) · [Fixed-demand perimeter correction and joint repair](https://github.com/TimurAutomation/grid-domination-parameters/releases/download/v3.0.2/Supplement.en.pdf#page=16). The [research reader](https://timurautomation.github.io/mathematical-proofs/grid-domination-parameters/) organizes the results by question.
 
-[Exact corner and signed collar construction](https://github.com/TimurAutomation/grid-domination-parameters/releases/download/v4.0.0/Article.en.pdf#page=25) and [complete analytic proof](https://github.com/TimurAutomation/grid-domination-parameters/releases/download/v4.0.0/Supplement.en.pdf#page=17).
+[Exact corner and signed collar construction](https://github.com/TimurAutomation/grid-domination-parameters/releases/download/v3.0.2/Article.en.pdf#page=25) and [complete analytic proof](https://github.com/TimurAutomation/grid-domination-parameters/releases/download/v3.0.2/Supplement.en.pdf#page=17).
 
 ## Proof materials
 
 [Build and replay instructions](REPRODUCIBILITY.md). [Exact corner and signed collar replays](signed-collar-proof/README.md).
 
 - [Long-torus analytic annex](Long-Torus-Proof-Composition.md) and [restoration checker](cut-restoration.py).
-- [Revised source and selected checks](https://github.com/TimurAutomation/grid-domination-parameters/releases/download/v4.0.0/Grid-Domination-4.0.0-source-and-selected-checks.zip).
-- [Exact small-gap and marked-path replay](https://github.com/TimurAutomation/grid-domination-parameters/releases/download/v4.0.0/Long-Torus-Small-Gap-and-Marked-Path-Replay.zip).
+- [Revised source and selected checks](https://github.com/TimurAutomation/grid-domination-parameters/releases/download/v3.0.2/Grid-Domination-3.0.2-source-and-selected-checks.zip).
+- [Exact small-gap and marked-path replay](https://github.com/TimurAutomation/grid-domination-parameters/releases/download/v3.0.2/Long-Torus-Small-Gap-and-Marked-Path-Replay.zip).
 - [Version 3.0.1](https://doi.org/10.5281/zenodo.25151798) retains the earlier formal materials and frozen proof archive.
 
 The current additions use mathematical arguments and exact finite certificates. For the analytic scope and replay conditions, see the mathematical supplement and annex. The general simultaneous dimension-and-demand classification and several unrestricted density questions remain open.

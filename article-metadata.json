@@ -78,7 +78,7 @@
       "original_software": "Apache-2.0"
     },
     "title": "Exact Densities and Domination Numbers on Grid Graphs",
-    "version": "4.0.0",
+    "version": "3.0.2",
     "version_delta": "Adds exact long-torus families, the width-fourteen lower bound, a fixed-demand perimeter correction, exact corner repair and signed collar upper families; the earlier proof archive is unchanged."
   }
 }

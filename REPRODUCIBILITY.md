@@ -1,4 +1,4 @@
-# Grid Domination: version 4.0.0
+# Grid Domination: version 3.0.2
 Build the two English manuscripts using latexmk -xelatex Article.en.tex Supplement.en.tex.
 The argument for the long-torus additions is in Long-Torus-Proof-Composition.md.
 Run python3 cut-restoration.py from this directory. From the long-torus directory run the programs in the annex
