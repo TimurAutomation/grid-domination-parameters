@@ -51,21 +51,21 @@
     ],
     "manuscript_date": "2026-12-16",
     "manuscript_date_type": "revision",
-    "pages": 24,
-    "version_delta": "Four scientific models grouped consecutively, theorem titles clarified, explicit masks and exact residue/seed tables moved to the companion supplement; mathematical results and proof data unchanged.",
+    "pages": 25,
+    "version_delta": "Adds exact long-torus families, the fixed-demand perimeter correction, and joint corner repairs; the earlier proof archive is unchanged.",
     "repository": "https://github.com/TimurAutomation/grid-domination-parameters",
     "previous_version": {
-      "version": "v3",
-      "doi": "10.5281/zenodo.25020020",
-      "url": "https://doi.org/10.5281/zenodo.25020020"
+      "version": "3.0.1",
+      "doi": "10.5281/zenodo.25151798",
+      "url": "https://doi.org/10.5281/zenodo.25151798"
     },
     "mathematical_supplement": {
       "title": "Technical Supplement to Exact Densities and Domination Numbers on Grid Graphs",
       "language": "en",
       "pdf": "Supplement.en.pdf",
       "tex": "Supplement.en.tex",
-      "pages": 14,
-      "scope": "Finite premises for the retained broadcast and integer-demand bound proofs; Appendix A exact periodic masks and witness distances; Appendix B exact residue tables and seed data for 38 rectangles and twelve all-length families"
+      "pages": 16,
+      "scope": "Earlier finite proof premises and exact residue tables; long-torus proof annex and exact local replays; fixed-demand perimeter and joint collar repair."
     },
     "doi": "10.5281/zenodo.25259027",
     "discovery": {
