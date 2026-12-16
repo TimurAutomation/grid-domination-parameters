@@ -1,0 +1,4566 @@
+{
+  "source_sha256": "a12a6ce8817f0f500e0e91b264b4dbc6a9e552496cf5cae108e6e49a2940017e",
+  "scope": "fixed E1 collars, all unordered residue pairs m,n>=8; exact corner repair for given phases, upper only",
+  "rows": [
+    {
+      "t": 3,
+      "m": 8,
+      "n": 8,
+      "L": 15,
+      "old_E2": 32,
+      "same_phase": 32,
+      "same_p": 0,
+      "pointwise": 32,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 32,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 8,
+      "n": 9,
+      "L": 15,
+      "old_E2": 36,
+      "same_phase": 36,
+      "same_p": 0,
+      "pointwise": 36,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 36,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 8,
+      "n": 10,
+      "L": 15,
+      "old_E2": 38,
+      "same_phase": 38,
+      "same_p": 0,
+      "pointwise": 38,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 38,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 8,
+      "n": 11,
+      "L": 15,
+      "old_E2": 40,
+      "same_phase": 40,
+      "same_p": 0,
+      "pointwise": 40,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 38,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 8,
+      "n": 12,
+      "L": 15,
+      "old_E2": 42,
+      "same_phase": 42,
+      "same_p": 0,
+      "pointwise": 42,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 42,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 8,
+      "n": 13,
+      "L": 15,
+      "old_E2": 44,
+      "same_phase": 44,
+      "same_p": 0,
+      "pointwise": 44,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 44,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 8,
+      "n": 14,
+      "L": 15,
+      "old_E2": 44,
+      "same_phase": 44,
+      "same_p": 0,
+      "pointwise": 44,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 44,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 8,
+      "n": 15,
+      "L": 15,
+      "old_E2": 46,
+      "same_phase": 46,
+      "same_p": 0,
+      "pointwise": 46,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 46,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 8,
+      "n": 16,
+      "L": 15,
+      "old_E2": 50,
+      "same_phase": 50,
+      "same_p": 0,
+      "pointwise": 50,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 50,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 8,
+      "n": 17,
+      "L": 15,
+      "old_E2": 52,
+      "same_phase": 52,
+      "same_p": 0,
+      "pointwise": 52,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 50,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 8,
+      "n": 18,
+      "L": 15,
+      "old_E2": 52,
+      "same_phase": 52,
+      "same_p": 0,
+      "pointwise": 52,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 52,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 8,
+      "n": 19,
+      "L": 15,
+      "old_E2": 54,
+      "same_phase": 54,
+      "same_p": 0,
+      "pointwise": 54,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 54,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 8,
+      "n": 20,
+      "L": 15,
+      "old_E2": 56,
+      "same_phase": 56,
+      "same_p": 0,
+      "pointwise": 56,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 56,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 8,
+      "n": 21,
+      "L": 15,
+      "old_E2": 58,
+      "same_phase": 60,
+      "same_p": 0,
+      "pointwise": 58,
+      "pointwise_phases": [
+        8,
+        8,
+        0,
+        0
+      ],
+      "joint_repair": 58,
+      "phases": [
+        5,
+        5,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 8,
+      "n": 22,
+      "L": 15,
+      "old_E2": 60,
+      "same_phase": 60,
+      "same_p": 0,
+      "pointwise": 60,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 60,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 9,
+      "n": 9,
+      "L": 15,
+      "old_E2": 40,
+      "same_phase": 40,
+      "same_p": 0,
+      "pointwise": 40,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 40,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 9,
+      "n": 10,
+      "L": 15,
+      "old_E2": 42,
+      "same_phase": 42,
+      "same_p": 0,
+      "pointwise": 42,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 42,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 9,
+      "n": 11,
+      "L": 15,
+      "old_E2": 44,
+      "same_phase": 44,
+      "same_p": 0,
+      "pointwise": 44,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 42,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 9,
+      "n": 12,
+      "L": 15,
+      "old_E2": 46,
+      "same_phase": 46,
+      "same_p": 0,
+      "pointwise": 46,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 46,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 9,
+      "n": 13,
+      "L": 15,
+      "old_E2": 48,
+      "same_phase": 48,
+      "same_p": 0,
+      "pointwise": 48,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 48,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 9,
+      "n": 14,
+      "L": 15,
+      "old_E2": 48,
+      "same_phase": 48,
+      "same_p": 0,
+      "pointwise": 48,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 48,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 9,
+      "n": 15,
+      "L": 15,
+      "old_E2": 50,
+      "same_phase": 50,
+      "same_p": 0,
+      "pointwise": 50,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 50,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 9,
+      "n": 16,
+      "L": 15,
+      "old_E2": 54,
+      "same_phase": 54,
+      "same_p": 0,
+      "pointwise": 54,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 54,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 9,
+      "n": 17,
+      "L": 15,
+      "old_E2": 56,
+      "same_phase": 56,
+      "same_p": 0,
+      "pointwise": 56,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 54,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 9,
+      "n": 18,
+      "L": 15,
+      "old_E2": 56,
+      "same_phase": 56,
+      "same_p": 0,
+      "pointwise": 56,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 56,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 9,
+      "n": 19,
+      "L": 15,
+      "old_E2": 58,
+      "same_phase": 58,
+      "same_p": 0,
+      "pointwise": 58,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 58,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 9,
+      "n": 20,
+      "L": 15,
+      "old_E2": 60,
+      "same_phase": 60,
+      "same_p": 0,
+      "pointwise": 60,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 60,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 9,
+      "n": 21,
+      "L": 15,
+      "old_E2": 62,
+      "same_phase": 62,
+      "same_p": 9,
+      "pointwise": 62,
+      "pointwise_phases": [
+        8,
+        8,
+        0,
+        0
+      ],
+      "joint_repair": 62,
+      "phases": [
+        5,
+        5,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 9,
+      "n": 22,
+      "L": 15,
+      "old_E2": 64,
+      "same_phase": 64,
+      "same_p": 0,
+      "pointwise": 64,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 64,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 10,
+      "n": 10,
+      "L": 15,
+      "old_E2": 44,
+      "same_phase": 44,
+      "same_p": 0,
+      "pointwise": 44,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 44,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 10,
+      "n": 11,
+      "L": 15,
+      "old_E2": 46,
+      "same_phase": 46,
+      "same_p": 0,
+      "pointwise": 46,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 44,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 10,
+      "n": 12,
+      "L": 15,
+      "old_E2": 48,
+      "same_phase": 48,
+      "same_p": 0,
+      "pointwise": 48,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 48,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 10,
+      "n": 13,
+      "L": 15,
+      "old_E2": 50,
+      "same_phase": 50,
+      "same_p": 0,
+      "pointwise": 50,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 50,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 10,
+      "n": 14,
+      "L": 15,
+      "old_E2": 50,
+      "same_phase": 50,
+      "same_p": 0,
+      "pointwise": 50,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 50,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 10,
+      "n": 15,
+      "L": 15,
+      "old_E2": 52,
+      "same_phase": 52,
+      "same_p": 0,
+      "pointwise": 52,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 52,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 10,
+      "n": 16,
+      "L": 15,
+      "old_E2": 56,
+      "same_phase": 56,
+      "same_p": 0,
+      "pointwise": 56,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 56,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 10,
+      "n": 17,
+      "L": 15,
+      "old_E2": 58,
+      "same_phase": 58,
+      "same_p": 0,
+      "pointwise": 58,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 56,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 10,
+      "n": 18,
+      "L": 15,
+      "old_E2": 58,
+      "same_phase": 58,
+      "same_p": 0,
+      "pointwise": 58,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 58,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 10,
+      "n": 19,
+      "L": 15,
+      "old_E2": 60,
+      "same_phase": 60,
+      "same_p": 0,
+      "pointwise": 60,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 60,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 10,
+      "n": 20,
+      "L": 15,
+      "old_E2": 62,
+      "same_phase": 62,
+      "same_p": 0,
+      "pointwise": 62,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 62,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 10,
+      "n": 21,
+      "L": 15,
+      "old_E2": 64,
+      "same_phase": 64,
+      "same_p": 8,
+      "pointwise": 64,
+      "pointwise_phases": [
+        8,
+        8,
+        0,
+        0
+      ],
+      "joint_repair": 64,
+      "phases": [
+        5,
+        5,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 10,
+      "n": 22,
+      "L": 15,
+      "old_E2": 66,
+      "same_phase": 66,
+      "same_p": 0,
+      "pointwise": 66,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 66,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 11,
+      "n": 11,
+      "L": 15,
+      "old_E2": 48,
+      "same_phase": 48,
+      "same_p": 0,
+      "pointwise": 48,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 44,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 11,
+      "n": 12,
+      "L": 15,
+      "old_E2": 50,
+      "same_phase": 50,
+      "same_p": 0,
+      "pointwise": 50,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 48,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 11,
+      "n": 13,
+      "L": 15,
+      "old_E2": 52,
+      "same_phase": 52,
+      "same_p": 0,
+      "pointwise": 52,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 50,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 11,
+      "n": 14,
+      "L": 15,
+      "old_E2": 52,
+      "same_phase": 52,
+      "same_p": 0,
+      "pointwise": 52,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 50,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 11,
+      "n": 15,
+      "L": 15,
+      "old_E2": 54,
+      "same_phase": 54,
+      "same_p": 0,
+      "pointwise": 54,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 52,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 11,
+      "n": 16,
+      "L": 15,
+      "old_E2": 58,
+      "same_phase": 58,
+      "same_p": 0,
+      "pointwise": 58,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 56,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 11,
+      "n": 17,
+      "L": 15,
+      "old_E2": 60,
+      "same_phase": 60,
+      "same_p": 0,
+      "pointwise": 60,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 56,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 11,
+      "n": 18,
+      "L": 15,
+      "old_E2": 60,
+      "same_phase": 60,
+      "same_p": 0,
+      "pointwise": 60,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 58,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 11,
+      "n": 19,
+      "L": 15,
+      "old_E2": 62,
+      "same_phase": 62,
+      "same_p": 0,
+      "pointwise": 62,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 60,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 11,
+      "n": 20,
+      "L": 15,
+      "old_E2": 64,
+      "same_phase": 64,
+      "same_p": 0,
+      "pointwise": 64,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 62,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 11,
+      "n": 21,
+      "L": 15,
+      "old_E2": 66,
+      "same_phase": 66,
+      "same_p": 8,
+      "pointwise": 66,
+      "pointwise_phases": [
+        8,
+        8,
+        0,
+        0
+      ],
+      "joint_repair": 64,
+      "phases": [
+        5,
+        5,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 11,
+      "n": 22,
+      "L": 15,
+      "old_E2": 68,
+      "same_phase": 68,
+      "same_p": 0,
+      "pointwise": 68,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 66,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 12,
+      "n": 12,
+      "L": 15,
+      "old_E2": 52,
+      "same_phase": 52,
+      "same_p": 0,
+      "pointwise": 52,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 52,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 12,
+      "n": 13,
+      "L": 15,
+      "old_E2": 54,
+      "same_phase": 54,
+      "same_p": 0,
+      "pointwise": 54,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 54,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 12,
+      "n": 14,
+      "L": 15,
+      "old_E2": 54,
+      "same_phase": 54,
+      "same_p": 0,
+      "pointwise": 54,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 54,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 12,
+      "n": 15,
+      "L": 15,
+      "old_E2": 56,
+      "same_phase": 56,
+      "same_p": 0,
+      "pointwise": 56,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 56,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 12,
+      "n": 16,
+      "L": 15,
+      "old_E2": 60,
+      "same_phase": 60,
+      "same_p": 0,
+      "pointwise": 60,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 60,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 12,
+      "n": 17,
+      "L": 15,
+      "old_E2": 62,
+      "same_phase": 62,
+      "same_p": 0,
+      "pointwise": 62,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 60,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 12,
+      "n": 18,
+      "L": 15,
+      "old_E2": 62,
+      "same_phase": 62,
+      "same_p": 0,
+      "pointwise": 62,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 62,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 12,
+      "n": 19,
+      "L": 15,
+      "old_E2": 64,
+      "same_phase": 64,
+      "same_p": 0,
+      "pointwise": 64,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 64,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 12,
+      "n": 20,
+      "L": 15,
+      "old_E2": 66,
+      "same_phase": 66,
+      "same_p": 0,
+      "pointwise": 66,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 66,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 12,
+      "n": 21,
+      "L": 15,
+      "old_E2": 68,
+      "same_phase": 68,
+      "same_p": 8,
+      "pointwise": 68,
+      "pointwise_phases": [
+        8,
+        8,
+        0,
+        0
+      ],
+      "joint_repair": 68,
+      "phases": [
+        5,
+        5,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 12,
+      "n": 22,
+      "L": 15,
+      "old_E2": 70,
+      "same_phase": 70,
+      "same_p": 0,
+      "pointwise": 70,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 70,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 13,
+      "n": 13,
+      "L": 15,
+      "old_E2": 56,
+      "same_phase": 56,
+      "same_p": 0,
+      "pointwise": 56,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 56,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 13,
+      "n": 14,
+      "L": 15,
+      "old_E2": 56,
+      "same_phase": 56,
+      "same_p": 0,
+      "pointwise": 56,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 56,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 13,
+      "n": 15,
+      "L": 15,
+      "old_E2": 58,
+      "same_phase": 58,
+      "same_p": 0,
+      "pointwise": 58,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 58,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 13,
+      "n": 16,
+      "L": 15,
+      "old_E2": 62,
+      "same_phase": 62,
+      "same_p": 0,
+      "pointwise": 62,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 62,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 13,
+      "n": 17,
+      "L": 15,
+      "old_E2": 64,
+      "same_phase": 64,
+      "same_p": 0,
+      "pointwise": 64,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 62,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 13,
+      "n": 18,
+      "L": 15,
+      "old_E2": 64,
+      "same_phase": 64,
+      "same_p": 0,
+      "pointwise": 64,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 64,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 13,
+      "n": 19,
+      "L": 15,
+      "old_E2": 66,
+      "same_phase": 66,
+      "same_p": 0,
+      "pointwise": 66,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 66,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 13,
+      "n": 20,
+      "L": 15,
+      "old_E2": 68,
+      "same_phase": 68,
+      "same_p": 0,
+      "pointwise": 68,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 68,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 13,
+      "n": 21,
+      "L": 15,
+      "old_E2": 70,
+      "same_phase": 70,
+      "same_p": 9,
+      "pointwise": 70,
+      "pointwise_phases": [
+        8,
+        8,
+        0,
+        0
+      ],
+      "joint_repair": 70,
+      "phases": [
+        5,
+        5,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 13,
+      "n": 22,
+      "L": 15,
+      "old_E2": 72,
+      "same_phase": 72,
+      "same_p": 0,
+      "pointwise": 72,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 72,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 14,
+      "n": 14,
+      "L": 15,
+      "old_E2": 56,
+      "same_phase": 56,
+      "same_p": 0,
+      "pointwise": 56,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 56,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 14,
+      "n": 15,
+      "L": 15,
+      "old_E2": 58,
+      "same_phase": 58,
+      "same_p": 0,
+      "pointwise": 58,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 58,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 14,
+      "n": 16,
+      "L": 15,
+      "old_E2": 62,
+      "same_phase": 62,
+      "same_p": 0,
+      "pointwise": 62,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 62,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 14,
+      "n": 17,
+      "L": 15,
+      "old_E2": 64,
+      "same_phase": 64,
+      "same_p": 0,
+      "pointwise": 64,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 62,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 14,
+      "n": 18,
+      "L": 15,
+      "old_E2": 64,
+      "same_phase": 64,
+      "same_p": 0,
+      "pointwise": 64,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 64,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 14,
+      "n": 19,
+      "L": 15,
+      "old_E2": 66,
+      "same_phase": 66,
+      "same_p": 0,
+      "pointwise": 66,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 66,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 14,
+      "n": 20,
+      "L": 15,
+      "old_E2": 68,
+      "same_phase": 68,
+      "same_p": 0,
+      "pointwise": 68,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 68,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 14,
+      "n": 21,
+      "L": 15,
+      "old_E2": 70,
+      "same_phase": 70,
+      "same_p": 9,
+      "pointwise": 70,
+      "pointwise_phases": [
+        8,
+        8,
+        0,
+        0
+      ],
+      "joint_repair": 70,
+      "phases": [
+        5,
+        5,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 14,
+      "n": 22,
+      "L": 15,
+      "old_E2": 72,
+      "same_phase": 72,
+      "same_p": 0,
+      "pointwise": 72,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 72,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 15,
+      "n": 15,
+      "L": 15,
+      "old_E2": 60,
+      "same_phase": 60,
+      "same_p": 0,
+      "pointwise": 60,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 60,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 15,
+      "n": 16,
+      "L": 15,
+      "old_E2": 64,
+      "same_phase": 64,
+      "same_p": 0,
+      "pointwise": 64,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 64,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 15,
+      "n": 17,
+      "L": 15,
+      "old_E2": 66,
+      "same_phase": 66,
+      "same_p": 0,
+      "pointwise": 66,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 64,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 15,
+      "n": 18,
+      "L": 15,
+      "old_E2": 66,
+      "same_phase": 66,
+      "same_p": 0,
+      "pointwise": 66,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 66,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 15,
+      "n": 19,
+      "L": 15,
+      "old_E2": 68,
+      "same_phase": 68,
+      "same_p": 0,
+      "pointwise": 68,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 68,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 15,
+      "n": 20,
+      "L": 15,
+      "old_E2": 70,
+      "same_phase": 70,
+      "same_p": 0,
+      "pointwise": 70,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 70,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 15,
+      "n": 21,
+      "L": 15,
+      "old_E2": 72,
+      "same_phase": 72,
+      "same_p": 8,
+      "pointwise": 72,
+      "pointwise_phases": [
+        8,
+        8,
+        0,
+        0
+      ],
+      "joint_repair": 72,
+      "phases": [
+        5,
+        5,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 15,
+      "n": 22,
+      "L": 15,
+      "old_E2": 74,
+      "same_phase": 74,
+      "same_p": 0,
+      "pointwise": 74,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 74,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 16,
+      "n": 16,
+      "L": 15,
+      "old_E2": 68,
+      "same_phase": 68,
+      "same_p": 0,
+      "pointwise": 68,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 68,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 16,
+      "n": 17,
+      "L": 15,
+      "old_E2": 70,
+      "same_phase": 70,
+      "same_p": 0,
+      "pointwise": 70,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 68,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 16,
+      "n": 18,
+      "L": 15,
+      "old_E2": 70,
+      "same_phase": 70,
+      "same_p": 0,
+      "pointwise": 70,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 70,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 16,
+      "n": 19,
+      "L": 15,
+      "old_E2": 72,
+      "same_phase": 72,
+      "same_p": 0,
+      "pointwise": 72,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 72,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 16,
+      "n": 20,
+      "L": 15,
+      "old_E2": 74,
+      "same_phase": 74,
+      "same_p": 0,
+      "pointwise": 74,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 74,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 16,
+      "n": 21,
+      "L": 15,
+      "old_E2": 76,
+      "same_phase": 76,
+      "same_p": 8,
+      "pointwise": 76,
+      "pointwise_phases": [
+        8,
+        8,
+        0,
+        0
+      ],
+      "joint_repair": 76,
+      "phases": [
+        5,
+        5,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 16,
+      "n": 22,
+      "L": 15,
+      "old_E2": 78,
+      "same_phase": 78,
+      "same_p": 0,
+      "pointwise": 78,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 78,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 17,
+      "n": 17,
+      "L": 15,
+      "old_E2": 72,
+      "same_phase": 72,
+      "same_p": 0,
+      "pointwise": 72,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 68,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 17,
+      "n": 18,
+      "L": 15,
+      "old_E2": 72,
+      "same_phase": 72,
+      "same_p": 0,
+      "pointwise": 72,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 70,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 17,
+      "n": 19,
+      "L": 15,
+      "old_E2": 74,
+      "same_phase": 74,
+      "same_p": 0,
+      "pointwise": 74,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 72,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 17,
+      "n": 20,
+      "L": 15,
+      "old_E2": 76,
+      "same_phase": 76,
+      "same_p": 0,
+      "pointwise": 76,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 74,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 17,
+      "n": 21,
+      "L": 15,
+      "old_E2": 78,
+      "same_phase": 78,
+      "same_p": 8,
+      "pointwise": 78,
+      "pointwise_phases": [
+        8,
+        8,
+        0,
+        0
+      ],
+      "joint_repair": 76,
+      "phases": [
+        5,
+        5,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 17,
+      "n": 22,
+      "L": 15,
+      "old_E2": 80,
+      "same_phase": 80,
+      "same_p": 0,
+      "pointwise": 80,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 78,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 18,
+      "n": 18,
+      "L": 15,
+      "old_E2": 72,
+      "same_phase": 72,
+      "same_p": 0,
+      "pointwise": 72,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 72,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 18,
+      "n": 19,
+      "L": 15,
+      "old_E2": 74,
+      "same_phase": 74,
+      "same_p": 0,
+      "pointwise": 74,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 74,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 18,
+      "n": 20,
+      "L": 15,
+      "old_E2": 76,
+      "same_phase": 76,
+      "same_p": 0,
+      "pointwise": 76,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 76,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 18,
+      "n": 21,
+      "L": 15,
+      "old_E2": 78,
+      "same_phase": 80,
+      "same_p": 0,
+      "pointwise": 78,
+      "pointwise_phases": [
+        8,
+        8,
+        0,
+        0
+      ],
+      "joint_repair": 78,
+      "phases": [
+        5,
+        5,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 18,
+      "n": 22,
+      "L": 15,
+      "old_E2": 80,
+      "same_phase": 80,
+      "same_p": 0,
+      "pointwise": 80,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 80,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 19,
+      "n": 19,
+      "L": 15,
+      "old_E2": 76,
+      "same_phase": 76,
+      "same_p": 0,
+      "pointwise": 76,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 76,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 19,
+      "n": 20,
+      "L": 15,
+      "old_E2": 78,
+      "same_phase": 78,
+      "same_p": 0,
+      "pointwise": 78,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 78,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 19,
+      "n": 21,
+      "L": 15,
+      "old_E2": 80,
+      "same_phase": 82,
+      "same_p": 0,
+      "pointwise": 80,
+      "pointwise_phases": [
+        8,
+        8,
+        0,
+        0
+      ],
+      "joint_repair": 80,
+      "phases": [
+        5,
+        5,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 19,
+      "n": 22,
+      "L": 15,
+      "old_E2": 82,
+      "same_phase": 82,
+      "same_p": 0,
+      "pointwise": 82,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 82,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 20,
+      "n": 20,
+      "L": 15,
+      "old_E2": 80,
+      "same_phase": 80,
+      "same_p": 0,
+      "pointwise": 80,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 80,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 20,
+      "n": 21,
+      "L": 15,
+      "old_E2": 82,
+      "same_phase": 82,
+      "same_p": 9,
+      "pointwise": 82,
+      "pointwise_phases": [
+        8,
+        8,
+        0,
+        0
+      ],
+      "joint_repair": 82,
+      "phases": [
+        5,
+        5,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 20,
+      "n": 22,
+      "L": 15,
+      "old_E2": 84,
+      "same_phase": 84,
+      "same_p": 0,
+      "pointwise": 84,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 84,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 21,
+      "n": 21,
+      "L": 15,
+      "old_E2": 84,
+      "same_phase": 84,
+      "same_p": 8,
+      "pointwise": 84,
+      "pointwise_phases": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "joint_repair": 84,
+      "phases": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 21,
+      "n": 22,
+      "L": 15,
+      "old_E2": 86,
+      "same_phase": 86,
+      "same_p": 8,
+      "pointwise": 86,
+      "pointwise_phases": [
+        0,
+        0,
+        8,
+        8
+      ],
+      "joint_repair": 86,
+      "phases": [
+        0,
+        0,
+        5,
+        5
+      ],
+      "increment": 28
+    },
+    {
+      "t": 3,
+      "m": 22,
+      "n": 22,
+      "L": 15,
+      "old_E2": 88,
+      "same_phase": 88,
+      "same_p": 0,
+      "pointwise": 88,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 88,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 28
+    },
+    {
+      "t": 4,
+      "m": 8,
+      "n": 8,
+      "L": 5,
+      "old_E2": 48,
+      "same_phase": 48,
+      "same_p": 0,
+      "pointwise": 48,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 48,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 12
+    },
+    {
+      "t": 4,
+      "m": 8,
+      "n": 9,
+      "L": 5,
+      "old_E2": 50,
+      "same_phase": 50,
+      "same_p": 3,
+      "pointwise": 50,
+      "pointwise_phases": [
+        3,
+        3,
+        0,
+        0
+      ],
+      "joint_repair": 50,
+      "phases": [
+        3,
+        3,
+        0,
+        0
+      ],
+      "increment": 12
+    },
+    {
+      "t": 4,
+      "m": 8,
+      "n": 10,
+      "L": 5,
+      "old_E2": 52,
+      "same_phase": 52,
+      "same_p": 3,
+      "pointwise": 52,
+      "pointwise_phases": [
+        3,
+        3,
+        0,
+        0
+      ],
+      "joint_repair": 52,
+      "phases": [
+        3,
+        3,
+        0,
+        0
+      ],
+      "increment": 12
+    },
+    {
+      "t": 4,
+      "m": 8,
+      "n": 11,
+      "L": 5,
+      "old_E2": 56,
+      "same_phase": 56,
+      "same_p": 0,
+      "pointwise": 56,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 56,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 12
+    },
+    {
+      "t": 4,
+      "m": 8,
+      "n": 12,
+      "L": 5,
+      "old_E2": 60,
+      "same_phase": 58,
+      "same_p": 0,
+      "pointwise": 58,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 58,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 12
+    },
+    {
+      "t": 4,
+      "m": 9,
+      "n": 9,
+      "L": 5,
+      "old_E2": 52,
+      "same_phase": 52,
+      "same_p": 3,
+      "pointwise": 52,
+      "pointwise_phases": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "joint_repair": 52,
+      "phases": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "increment": 12
+    },
+    {
+      "t": 4,
+      "m": 9,
+      "n": 10,
+      "L": 5,
+      "old_E2": 54,
+      "same_phase": 54,
+      "same_p": 3,
+      "pointwise": 54,
+      "pointwise_phases": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "joint_repair": 54,
+      "phases": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "increment": 12
+    },
+    {
+      "t": 4,
+      "m": 9,
+      "n": 11,
+      "L": 5,
+      "old_E2": 58,
+      "same_phase": 58,
+      "same_p": 3,
+      "pointwise": 58,
+      "pointwise_phases": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "joint_repair": 58,
+      "phases": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "increment": 12
+    },
+    {
+      "t": 4,
+      "m": 9,
+      "n": 12,
+      "L": 5,
+      "old_E2": 62,
+      "same_phase": 60,
+      "same_p": 4,
+      "pointwise": 60,
+      "pointwise_phases": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "joint_repair": 60,
+      "phases": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "increment": 12
+    },
+    {
+      "t": 4,
+      "m": 10,
+      "n": 10,
+      "L": 5,
+      "old_E2": 56,
+      "same_phase": 56,
+      "same_p": 3,
+      "pointwise": 56,
+      "pointwise_phases": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "joint_repair": 56,
+      "phases": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "increment": 12
+    },
+    {
+      "t": 4,
+      "m": 10,
+      "n": 11,
+      "L": 5,
+      "old_E2": 60,
+      "same_phase": 60,
+      "same_p": 3,
+      "pointwise": 60,
+      "pointwise_phases": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "joint_repair": 60,
+      "phases": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "increment": 12
+    },
+    {
+      "t": 4,
+      "m": 10,
+      "n": 12,
+      "L": 5,
+      "old_E2": 64,
+      "same_phase": 62,
+      "same_p": 3,
+      "pointwise": 62,
+      "pointwise_phases": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "joint_repair": 62,
+      "phases": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "increment": 12
+    },
+    {
+      "t": 4,
+      "m": 11,
+      "n": 11,
+      "L": 5,
+      "old_E2": 64,
+      "same_phase": 64,
+      "same_p": 0,
+      "pointwise": 64,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 64,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 12
+    },
+    {
+      "t": 4,
+      "m": 11,
+      "n": 12,
+      "L": 5,
+      "old_E2": 68,
+      "same_phase": 66,
+      "same_p": 0,
+      "pointwise": 66,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 66,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 12
+    },
+    {
+      "t": 4,
+      "m": 12,
+      "n": 12,
+      "L": 5,
+      "old_E2": 72,
+      "same_phase": 68,
+      "same_p": 0,
+      "pointwise": 68,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 68,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 12
+    },
+    {
+      "t": 5,
+      "m": 8,
+      "n": 8,
+      "L": 10,
+      "old_E2": 60,
+      "same_phase": 60,
+      "same_p": 5,
+      "pointwise": 60,
+      "pointwise_phases": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "joint_repair": 60,
+      "phases": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 8,
+      "n": 9,
+      "L": 10,
+      "old_E2": 62,
+      "same_phase": 62,
+      "same_p": 5,
+      "pointwise": 62,
+      "pointwise_phases": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "joint_repair": 62,
+      "phases": [
+        5,
+        5,
+        2,
+        2
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 8,
+      "n": 10,
+      "L": 10,
+      "old_E2": 66,
+      "same_phase": 66,
+      "same_p": 5,
+      "pointwise": 66,
+      "pointwise_phases": [
+        0,
+        0,
+        5,
+        5
+      ],
+      "joint_repair": 66,
+      "phases": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 8,
+      "n": 11,
+      "L": 10,
+      "old_E2": 70,
+      "same_phase": 70,
+      "same_p": 5,
+      "pointwise": 68,
+      "pointwise_phases": [
+        9,
+        9,
+        5,
+        5
+      ],
+      "joint_repair": 68,
+      "phases": [
+        9,
+        9,
+        2,
+        2
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 8,
+      "n": 12,
+      "L": 10,
+      "old_E2": 74,
+      "same_phase": 74,
+      "same_p": 5,
+      "pointwise": 74,
+      "pointwise_phases": [
+        0,
+        0,
+        5,
+        2
+      ],
+      "joint_repair": 72,
+      "phases": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 8,
+      "n": 13,
+      "L": 10,
+      "old_E2": 76,
+      "same_phase": 76,
+      "same_p": 5,
+      "pointwise": 76,
+      "pointwise_phases": [
+        0,
+        0,
+        5,
+        5
+      ],
+      "joint_repair": 76,
+      "phases": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 8,
+      "n": 14,
+      "L": 10,
+      "old_E2": 78,
+      "same_phase": 78,
+      "same_p": 5,
+      "pointwise": 78,
+      "pointwise_phases": [
+        0,
+        0,
+        5,
+        5
+      ],
+      "joint_repair": 78,
+      "phases": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 8,
+      "n": 15,
+      "L": 10,
+      "old_E2": 82,
+      "same_phase": 80,
+      "same_p": 5,
+      "pointwise": 80,
+      "pointwise_phases": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "joint_repair": 80,
+      "phases": [
+        5,
+        5,
+        2,
+        2
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 8,
+      "n": 16,
+      "L": 10,
+      "old_E2": 86,
+      "same_phase": 86,
+      "same_p": 4,
+      "pointwise": 84,
+      "pointwise_phases": [
+        4,
+        4,
+        5,
+        5
+      ],
+      "joint_repair": 84,
+      "phases": [
+        4,
+        4,
+        2,
+        2
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 8,
+      "n": 17,
+      "L": 10,
+      "old_E2": 88,
+      "same_phase": 88,
+      "same_p": 5,
+      "pointwise": 88,
+      "pointwise_phases": [
+        3,
+        3,
+        5,
+        5
+      ],
+      "joint_repair": 88,
+      "phases": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 9,
+      "n": 9,
+      "L": 10,
+      "old_E2": 64,
+      "same_phase": 64,
+      "same_p": 5,
+      "pointwise": 64,
+      "pointwise_phases": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "joint_repair": 64,
+      "phases": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 9,
+      "n": 10,
+      "L": 10,
+      "old_E2": 68,
+      "same_phase": 68,
+      "same_p": 5,
+      "pointwise": 68,
+      "pointwise_phases": [
+        0,
+        0,
+        5,
+        5
+      ],
+      "joint_repair": 68,
+      "phases": [
+        0,
+        0,
+        5,
+        5
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 9,
+      "n": 11,
+      "L": 10,
+      "old_E2": 72,
+      "same_phase": 72,
+      "same_p": 5,
+      "pointwise": 70,
+      "pointwise_phases": [
+        9,
+        9,
+        5,
+        5
+      ],
+      "joint_repair": 70,
+      "phases": [
+        9,
+        9,
+        5,
+        5
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 9,
+      "n": 12,
+      "L": 10,
+      "old_E2": 76,
+      "same_phase": 76,
+      "same_p": 5,
+      "pointwise": 76,
+      "pointwise_phases": [
+        0,
+        0,
+        5,
+        5
+      ],
+      "joint_repair": 74,
+      "phases": [
+        2,
+        2,
+        5,
+        5
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 9,
+      "n": 13,
+      "L": 10,
+      "old_E2": 78,
+      "same_phase": 78,
+      "same_p": 5,
+      "pointwise": 78,
+      "pointwise_phases": [
+        0,
+        0,
+        5,
+        5
+      ],
+      "joint_repair": 78,
+      "phases": [
+        0,
+        0,
+        5,
+        5
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 9,
+      "n": 14,
+      "L": 10,
+      "old_E2": 80,
+      "same_phase": 80,
+      "same_p": 5,
+      "pointwise": 80,
+      "pointwise_phases": [
+        0,
+        0,
+        5,
+        5
+      ],
+      "joint_repair": 80,
+      "phases": [
+        0,
+        0,
+        5,
+        5
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 9,
+      "n": 15,
+      "L": 10,
+      "old_E2": 84,
+      "same_phase": 82,
+      "same_p": 5,
+      "pointwise": 82,
+      "pointwise_phases": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "joint_repair": 82,
+      "phases": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 9,
+      "n": 16,
+      "L": 10,
+      "old_E2": 88,
+      "same_phase": 88,
+      "same_p": 4,
+      "pointwise": 86,
+      "pointwise_phases": [
+        4,
+        4,
+        5,
+        5
+      ],
+      "joint_repair": 86,
+      "phases": [
+        4,
+        4,
+        5,
+        5
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 9,
+      "n": 17,
+      "L": 10,
+      "old_E2": 90,
+      "same_phase": 90,
+      "same_p": 5,
+      "pointwise": 90,
+      "pointwise_phases": [
+        3,
+        3,
+        5,
+        5
+      ],
+      "joint_repair": 90,
+      "phases": [
+        0,
+        0,
+        5,
+        5
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 10,
+      "n": 10,
+      "L": 10,
+      "old_E2": 72,
+      "same_phase": 72,
+      "same_p": 0,
+      "pointwise": 72,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 72,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 10,
+      "n": 11,
+      "L": 10,
+      "old_E2": 76,
+      "same_phase": 74,
+      "same_p": 9,
+      "pointwise": 74,
+      "pointwise_phases": [
+        9,
+        9,
+        0,
+        0
+      ],
+      "joint_repair": 74,
+      "phases": [
+        9,
+        9,
+        0,
+        0
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 10,
+      "n": 12,
+      "L": 10,
+      "old_E2": 80,
+      "same_phase": 80,
+      "same_p": 0,
+      "pointwise": 80,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 78,
+      "phases": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 10,
+      "n": 13,
+      "L": 10,
+      "old_E2": 82,
+      "same_phase": 82,
+      "same_p": 0,
+      "pointwise": 82,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 82,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 10,
+      "n": 14,
+      "L": 10,
+      "old_E2": 84,
+      "same_phase": 84,
+      "same_p": 0,
+      "pointwise": 84,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 84,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 10,
+      "n": 15,
+      "L": 10,
+      "old_E2": 88,
+      "same_phase": 86,
+      "same_p": 5,
+      "pointwise": 86,
+      "pointwise_phases": [
+        5,
+        5,
+        0,
+        0
+      ],
+      "joint_repair": 86,
+      "phases": [
+        5,
+        5,
+        0,
+        0
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 10,
+      "n": 16,
+      "L": 10,
+      "old_E2": 92,
+      "same_phase": 90,
+      "same_p": 4,
+      "pointwise": 90,
+      "pointwise_phases": [
+        4,
+        4,
+        0,
+        0
+      ],
+      "joint_repair": 90,
+      "phases": [
+        4,
+        4,
+        0,
+        0
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 10,
+      "n": 17,
+      "L": 10,
+      "old_E2": 94,
+      "same_phase": 94,
+      "same_p": 5,
+      "pointwise": 94,
+      "pointwise_phases": [
+        3,
+        3,
+        0,
+        0
+      ],
+      "joint_repair": 94,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 11,
+      "n": 11,
+      "L": 10,
+      "old_E2": 80,
+      "same_phase": 76,
+      "same_p": 9,
+      "pointwise": 76,
+      "pointwise_phases": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "joint_repair": 76,
+      "phases": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 11,
+      "n": 12,
+      "L": 10,
+      "old_E2": 84,
+      "same_phase": 82,
+      "same_p": 9,
+      "pointwise": 82,
+      "pointwise_phases": [
+        0,
+        0,
+        9,
+        9
+      ],
+      "joint_repair": 80,
+      "phases": [
+        2,
+        2,
+        9,
+        9
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 11,
+      "n": 13,
+      "L": 10,
+      "old_E2": 86,
+      "same_phase": 84,
+      "same_p": 9,
+      "pointwise": 84,
+      "pointwise_phases": [
+        0,
+        0,
+        9,
+        9
+      ],
+      "joint_repair": 84,
+      "phases": [
+        0,
+        0,
+        9,
+        9
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 11,
+      "n": 14,
+      "L": 10,
+      "old_E2": 88,
+      "same_phase": 86,
+      "same_p": 9,
+      "pointwise": 86,
+      "pointwise_phases": [
+        0,
+        0,
+        9,
+        9
+      ],
+      "joint_repair": 86,
+      "phases": [
+        0,
+        0,
+        9,
+        9
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 11,
+      "n": 15,
+      "L": 10,
+      "old_E2": 92,
+      "same_phase": 88,
+      "same_p": 9,
+      "pointwise": 88,
+      "pointwise_phases": [
+        5,
+        5,
+        9,
+        9
+      ],
+      "joint_repair": 88,
+      "phases": [
+        5,
+        5,
+        9,
+        9
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 11,
+      "n": 16,
+      "L": 10,
+      "old_E2": 96,
+      "same_phase": 92,
+      "same_p": 9,
+      "pointwise": 92,
+      "pointwise_phases": [
+        4,
+        4,
+        9,
+        9
+      ],
+      "joint_repair": 92,
+      "phases": [
+        4,
+        4,
+        9,
+        9
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 11,
+      "n": 17,
+      "L": 10,
+      "old_E2": 98,
+      "same_phase": 96,
+      "same_p": 9,
+      "pointwise": 96,
+      "pointwise_phases": [
+        3,
+        3,
+        9,
+        9
+      ],
+      "joint_repair": 96,
+      "phases": [
+        0,
+        0,
+        9,
+        9
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 12,
+      "n": 12,
+      "L": 10,
+      "old_E2": 88,
+      "same_phase": 88,
+      "same_p": 0,
+      "pointwise": 86,
+      "pointwise_phases": [
+        0,
+        2,
+        0,
+        2
+      ],
+      "joint_repair": 84,
+      "phases": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 12,
+      "n": 13,
+      "L": 10,
+      "old_E2": 90,
+      "same_phase": 89,
+      "same_p": 9,
+      "pointwise": 88,
+      "pointwise_phases": [
+        7,
+        9,
+        2,
+        5
+      ],
+      "joint_repair": 88,
+      "phases": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 12,
+      "n": 14,
+      "L": 10,
+      "old_E2": 92,
+      "same_phase": 92,
+      "same_p": 0,
+      "pointwise": 92,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 90,
+      "phases": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 12,
+      "n": 15,
+      "L": 10,
+      "old_E2": 96,
+      "same_phase": 94,
+      "same_p": 5,
+      "pointwise": 94,
+      "pointwise_phases": [
+        5,
+        5,
+        0,
+        0
+      ],
+      "joint_repair": 92,
+      "phases": [
+        5,
+        5,
+        2,
+        2
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 12,
+      "n": 16,
+      "L": 10,
+      "old_E2": 100,
+      "same_phase": 98,
+      "same_p": 4,
+      "pointwise": 98,
+      "pointwise_phases": [
+        4,
+        4,
+        0,
+        0
+      ],
+      "joint_repair": 96,
+      "phases": [
+        4,
+        4,
+        2,
+        2
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 12,
+      "n": 17,
+      "L": 10,
+      "old_E2": 102,
+      "same_phase": 101,
+      "same_p": 5,
+      "pointwise": 100,
+      "pointwise_phases": [
+        5,
+        7,
+        5,
+        2
+      ],
+      "joint_repair": 100,
+      "phases": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 13,
+      "n": 13,
+      "L": 10,
+      "old_E2": 92,
+      "same_phase": 92,
+      "same_p": 0,
+      "pointwise": 92,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 92,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 13,
+      "n": 14,
+      "L": 10,
+      "old_E2": 94,
+      "same_phase": 94,
+      "same_p": 0,
+      "pointwise": 94,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 94,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 13,
+      "n": 15,
+      "L": 10,
+      "old_E2": 98,
+      "same_phase": 96,
+      "same_p": 5,
+      "pointwise": 96,
+      "pointwise_phases": [
+        5,
+        5,
+        0,
+        0
+      ],
+      "joint_repair": 96,
+      "phases": [
+        5,
+        5,
+        0,
+        0
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 13,
+      "n": 16,
+      "L": 10,
+      "old_E2": 102,
+      "same_phase": 100,
+      "same_p": 9,
+      "pointwise": 100,
+      "pointwise_phases": [
+        4,
+        4,
+        0,
+        0
+      ],
+      "joint_repair": 100,
+      "phases": [
+        4,
+        4,
+        0,
+        0
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 13,
+      "n": 17,
+      "L": 10,
+      "old_E2": 104,
+      "same_phase": 104,
+      "same_p": 5,
+      "pointwise": 104,
+      "pointwise_phases": [
+        0,
+        2,
+        9,
+        7
+      ],
+      "joint_repair": 104,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 14,
+      "n": 14,
+      "L": 10,
+      "old_E2": 96,
+      "same_phase": 96,
+      "same_p": 0,
+      "pointwise": 96,
+      "pointwise_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "joint_repair": 96,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 14,
+      "n": 15,
+      "L": 10,
+      "old_E2": 100,
+      "same_phase": 98,
+      "same_p": 5,
+      "pointwise": 98,
+      "pointwise_phases": [
+        5,
+        5,
+        0,
+        0
+      ],
+      "joint_repair": 98,
+      "phases": [
+        5,
+        5,
+        0,
+        0
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 14,
+      "n": 16,
+      "L": 10,
+      "old_E2": 104,
+      "same_phase": 102,
+      "same_p": 9,
+      "pointwise": 102,
+      "pointwise_phases": [
+        4,
+        4,
+        0,
+        0
+      ],
+      "joint_repair": 102,
+      "phases": [
+        4,
+        4,
+        0,
+        0
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 14,
+      "n": 17,
+      "L": 10,
+      "old_E2": 106,
+      "same_phase": 106,
+      "same_p": 5,
+      "pointwise": 106,
+      "pointwise_phases": [
+        3,
+        3,
+        0,
+        0
+      ],
+      "joint_repair": 106,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 15,
+      "n": 15,
+      "L": 10,
+      "old_E2": 104,
+      "same_phase": 100,
+      "same_p": 5,
+      "pointwise": 100,
+      "pointwise_phases": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "joint_repair": 100,
+      "phases": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 15,
+      "n": 16,
+      "L": 10,
+      "old_E2": 108,
+      "same_phase": 104,
+      "same_p": 9,
+      "pointwise": 104,
+      "pointwise_phases": [
+        4,
+        4,
+        5,
+        5
+      ],
+      "joint_repair": 104,
+      "phases": [
+        4,
+        4,
+        5,
+        5
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 15,
+      "n": 17,
+      "L": 10,
+      "old_E2": 110,
+      "same_phase": 108,
+      "same_p": 5,
+      "pointwise": 108,
+      "pointwise_phases": [
+        3,
+        3,
+        5,
+        5
+      ],
+      "joint_repair": 108,
+      "phases": [
+        0,
+        0,
+        5,
+        5
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 16,
+      "n": 16,
+      "L": 10,
+      "old_E2": 112,
+      "same_phase": 108,
+      "same_p": 4,
+      "pointwise": 108,
+      "pointwise_phases": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "joint_repair": 108,
+      "phases": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 16,
+      "n": 17,
+      "L": 10,
+      "old_E2": 114,
+      "same_phase": 112,
+      "same_p": 9,
+      "pointwise": 112,
+      "pointwise_phases": [
+        3,
+        3,
+        4,
+        4
+      ],
+      "joint_repair": 112,
+      "phases": [
+        0,
+        0,
+        4,
+        4
+      ],
+      "increment": 30
+    },
+    {
+      "t": 5,
+      "m": 17,
+      "n": 17,
+      "L": 10,
+      "old_E2": 116,
+      "same_phase": 116,
+      "same_p": 3,
+      "pointwise": 116,
+      "pointwise_phases": [
+        0,
+        2,
+        5,
+        7
+      ],
+      "joint_repair": 116,
+      "phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "increment": 30
+    }
+  ]
+}

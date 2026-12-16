@@ -50,7 +50,7 @@ Numbers on Grid Graphs\par}
 \vspace{1mm}{\normalsize\href{https://orcid.org/0009-0009-0068-8582}{\underline{ORCID}}\quad 16 December 2026\quad\href{https://doi.org/10.5281/zenodo.25259027}{\underline{DOI}}\par}
 \end{center}\vspace{1mm}
 \par\smallskip\begingroup\leftskip=4mm\rightskip=4mm plus 1.5em\relax\fontsize{11}{13.5}\selectfont\noindent{\fontsize{12}{14}\selectfont\bfseries Abstract}\par\smallskip\noindent
-We study four local covering models on grid graphs. On the truncated square tiling we retain the exact unrestricted broadcast densities $1/2$, $1/8$, $1/6$, and $1/16$ for parameter pairs $(2,2),(3,1),(3,2),(4,1)$, the rectangular radius formula and boundary estimates, and give a $(3,3)$ construction of density $11/45$. For exact-distance domination on the ordinary square grid we give the unrestricted distance-six value $5/101$ by additive component compensation and finite exact checks. For disjunctive domination on Cartesian tori we derive a finite affine-residue formula and evaluate infinite families of widths and seam offsets. For integer-demand domination of path rectangles we give an active-face threshold law, an exact demand-two classification for both dimensions at least eleven, exact residue laws for 38 fixed rectangles at all demands at least three, and twelve all-length families. The general simultaneous dimension-and-demand classification and several unrestricted density questions remain open. The earlier broadcast and demand-bound results retain their machine-checked proof materials; the additional arguments use mathematical proofs and exact finite certificates.
+We study four local covering models on grid graphs. On the truncated square tiling we retain the exact unrestricted broadcast densities $1/2$, $1/8$, $1/6$, and $1/16$ for parameter pairs $(2,2),(3,1),(3,2),(4,1)$, the rectangular radius formula and boundary estimates, and give a $(3,3)$ construction of density $11/45$. For exact-distance domination on the ordinary square grid we give the unrestricted distance-six value $5/101$ by additive component compensation and finite exact checks. For disjunctive domination on Cartesian tori we derive a finite affine-residue formula and evaluate infinite families of widths and seam offsets. For integer-demand domination of path rectangles we give an active-face threshold law, an exact demand-two classification for both dimensions at least eleven, exact residue laws for 38 fixed rectangles at all demands at least three, and twelve all-length families. Exact corner repair and signed collars of arbitrary admissible depth give new upper constructions. The general simultaneous dimension-and-demand classification and several unrestricted density questions remain open. The earlier broadcast and demand-bound results retain their machine-checked proof materials; the additional arguments use mathematical proofs and exact finite certificates.
 \par\smallskip\par\endgroup\smallskip
 
 \begingroup\renewcommand{\thefootnote}{}\footnotetext{\normalfont \textbf{Keywords:} broadcast domination; exact-distance domination; disjunctive domination; integer domination; grid graphs; density. \par\textbf{MSC2020:} 05C69 (primary); 05C12, 05C63, 05C72 (secondary).}\endgroup
@@ -840,7 +840,7 @@ For side length $l$, the phase-average total cost of the signed correction and t
 \section{Scope, limitations and reproducibility}
 The broadcast densities and the distance-six density refer to unrestricted infinite covers, not just periodic constructions. The $(3,3)$ port-graph result and the new signed integer-demand constructions are upper bounds. The known periodic constructions, known compatible torus families and earlier published fractional comparisons are credited as such. Exact families are not a solution of all remaining sizes, distances or demands. The finite structural laws determine individual instances without evaluating an elementary general bivariate formula.
 
-The accompanying mathematical supplement supplies the detailed finite premises for the earlier port-graph and integer-demand bound arguments, the explicit periodic masks (Appendix A), and the complete exact residue and seed tables for the 38 rectangles and twelve all-length families (Appendix B). Both PDF files and their TeX sources are available in the same versioned DOI record. The earlier results retain separate verified Lean and Comparator materials; the preceding public distribution is available in the version history at \href{https://doi.org/10.5281/zenodo.25020020}{the previous release}. The Lean and Comparator materials cover the earlier results. The new exact-distance, toroidal and integer-demand evaluations use mathematical arguments and finite proof-dependent certificates. Necessary finite tables must be read with their checking programs and the universal analytic reductions, rather than as numerical experiments \cite{software}. Earlier unresolved comparisons with the integer-demand literature limit priority claims.
+The accompanying mathematical supplement supplies the detailed finite premises for the earlier port-graph and integer-demand bound arguments, the explicit periodic masks (Appendix A), and the complete exact residue and seed tables for the 38 rectangles and twelve all-length families (Appendix B). Both PDF files and their TeX sources are available in the same versioned DOI record. The earlier results retain separate verified Lean and Comparator materials; the preceding public distribution is available in the version history at \href{https://doi.org/10.5281/zenodo.25151798}{the previous release}. The Lean and Comparator materials cover the earlier results. The new exact-distance, toroidal and integer-demand evaluations use mathematical arguments and finite proof-dependent certificates. Necessary finite tables must be read with their checking programs and the universal analytic reductions, rather than as numerical experiments \cite{software}. Earlier unresolved comparisons with the integer-demand literature limit priority claims.
 
 This work was carried out with substantial assistance from GPT-6.2.
 
@@ -850,7 +850,7 @@ Let $\gamma_d$ denote the unrestricted disjunctive domination number as above. I
 \gamma_d(C_{2a}\square C_n)\ge
  \left\lceil an/4+n/[4(a+2)]\right\rceil .
 \]
-For $n=2b$, let $k_0$ be the least positive integer at least $b/(a+2)$ congruent to $b$ modulo two. If $k_0(a-2)\le b$, the lower bound is attained and the value is $(ab+k_0)/2$. In particular the condition holds for $b\ge(a-1)(a-2)/2$. This gives exact values at arbitrarily large aspect ratios, including widths $22$ and $26$. At width $18$ the separately proved lower bound is $\lceil9n/4+n/48\rceil$; it yields, for example, $\gamma_d(C_{18}\square C_{440})=1000$ and $\gamma_d(C_{18}\square C_{506})=1150$. The sharp denominator $44$ at width $18$ remains open.
+For $n=2b$, let $k_0$ be the least positive integer at least $b/(a+2)$ congruent to $b$ modulo two. If $k_0(a-2)\le b$, the lower bound is attained and the value is $(ab+k_0)/2$. In particular the condition holds for $b\ge(a-1)(a-2)/2$. This gives exact values at arbitrarily large aspect ratios, including widths $22$ and $26$. At width $18$ the separately proved lower bound is $\lceil9n/4+n/48\rceil$; it yields, for example, $\gamma_d(C_{18}\square C_{440})=1000$ and $\gamma_d(C_{18}\square C_{506})=1150$. The sharp denominator $44$ at width $18$ remains open. At width $14$ a separate bridge estimate gives the unrestricted lower bound $\gamma_d(C_{14}\square C_n)\ge\lceil7n/4+n/60\rceil$ for all $n\ge14$. Exactness at width $14$ is not asserted.
 
 For the integer closed-neighbourhood demand problem on $P_m\square P_n$, fix a positive integer $q$, choose a prime $p\ge7$ with $p>q$, and put $W=14p+48$. Then
 \[
@@ -860,6 +860,32 @@ For the integer closed-neighbourhood demand problem on $P_m\square P_n$, fix a p
 \]
 Thus the fractional perimeter coefficient cannot be the exact fixed-demand integer coefficient. This is a lower bound, not a determination of the sharp coefficient. Proofs and finite certificates for these additions are described in the companion supplement.
 \paragraph{Joint repair of signed collars.} For demands $q=20,25$ the four periodic families in the supplement give strict upper improvements of four units over separate ghost repairs, uniformly as either side is lengthened by a whole collar period. The resulting bounds are constructive, not optimality claims.
+\clearpage
+\section{Exact corner repair and signed collar upper bounds}\label{sec:rectangular-collars}
+These results concern the original open rectangle, not a periodic rectangle. For the depth-three profiles of Theorem~\ref{thm:signed-bound}, each corner has at most five deficient receivers: the corner and the first two positions on each of its arms. Write their positive deficits, in the order $(0,0),(0,1),(0,2),(1,0),(2,0)$, as $a,b,c,d,e$. The exact minimum nonnegative repair mass at that corner is
+\[
+ R=\max\{a,b+e,d+c,c+e\}.
+\]
+The supplement gives the constructive primal and dual proof, the simultaneous four-phase minimization, and its residue replay. There are 190 unordered phase-optimized residue cases for demands $15,20,25$ (periods $15,5,10$). On a full block of tested representative dimensions, 37 of these improve the implemented retained upper envelope, including its best pointwise repair and demand partitions: for example, the upper bound changes from $2132$ to $2128$ for $q=15$ on $26\times26$, and from $2566$ to $2564$ for $q=25$ on $22\times22$. The exact common dual on all 465 unordered classes modulo the common period $30$ proves that stacking any number of the three old layers with a shared repair cannot improve on adding their individually optimized masses. This exactness is inside that collar class, not for all covers.
+
+\begin{theorem}[Uniform odd-depth collars]\label{thm:uniform-collars}
+Set $D_0=1$, $D_1=3$, and $D_j=3D_{j-1}-D_{j-2}$. For odd $h\ge1$ put $t=D_h$, $q=5t$, and
+\[
+ S_h=\left\lceil(5-\sqrt5)t/10\right\rceil,\qquad
+ R_h=2D_{h-1}+2\!\!\sum_{\substack{j\ge1\\4j<h}}\!D_{h-1-4j}.
+\]
+If $\min(m,n)\ge2h+2$, then
+\[
+ \gamma_q(P_m\square P_n)\le t mn+2S_h(m+n)+4R_h .
+\]
+The side price $S_h$ is exact among integral row-constant finite-support corrections on baseline $t$ in a half-plane. The repair $R_h$ is exact for this fixed raw corner.
+\end{theorem}
+The proof uses the positive dual of the closed-cross recurrence and an explicit corner placement (supplement). For $h=5$ this supplies the bound $144160448$ at demand $720$ on $1000\times1000$, compared with $144172260$ from the implemented previous envelope.
+
+\begin{theorem}[Periodic impulse collars]\label{thm:periodic-collars}
+Take $(L,h)$ from the following set: $L=3$ and $h$ odd; $L=2,4$ and $h\equiv5\pmod6$; or $L=5$ and $h\equiv9\pmod{10}$, with $h\ge1$. For $t=D_h/L$ and demand $5t$, there is an integral $L$-periodic half-plane correction of mass $S_h^\ast=\lceil(5-\sqrt5)D_h/10\rceil$ per period, optimal among finite-support corrections of that same period and baseline. For $\min(m,n)\ge2h+2$, four independently phased copies give feasible open-rectangle upper constructions after exact minimum local corner repair. Extending either dimension by $L$ increases their optimized excess above $t mn$ by $2S_h^\ast$.
+\end{theorem}
+This supplies infinite evaluated upper families, including $q=35,180,240$. For example, on $1000\times1000$ the implemented retained upper bounds $7008548$, $36042100$, and $48055476$ decrease to $7008020$, $36040112$, and $48053480$, respectively. Exact corner repair uses a weighted path recurrence; the supplement gives the periodic word, admissible periods and proof. No unrestricted minimum or lower bound matching these upper constructions is asserted. The earlier lower results and all earlier feasible constructions are retained.
 \begin{thebibliography}{99}
 \small
 \setlength{\itemsep}{0pt}

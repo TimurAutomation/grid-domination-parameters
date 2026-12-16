@@ -1,15 +1,19 @@
 {
   "unified": {
-    "title": "Exact Densities and Domination Numbers on Grid Graphs",
-    "version": "4.0.0",
+    "abstract": "We study four local covering models on grid graphs. On the truncated square tiling we retain the exact unrestricted broadcast densities 1/2, 1/8, 1/6, and 1/16 for parameter pairs (2,2),(3,1),(3,2),(4,1), the rectangular radius formula and boundary estimates, and give a (3,3) construction of density 11/45. For exact-distance domination on the ordinary square grid we give the unrestricted distance-six value 5/101 by additive component compensation and finite exact checks. For disjunctive domination on Cartesian tori we derive a finite affine-residue formula and evaluate infinite families of widths and seam offsets. For integer-demand domination of path rectangles we give an active-face threshold law, an exact demand-two classification for both dimensions at least eleven, exact residue laws for 38 fixed rectangles at all demands at least three, and twelve all-length families. Exact corner repair and signed collars of arbitrary admissible depth give new upper constructions. The general simultaneous dimension-and-demand classification and several unrestricted density questions remain open. The earlier broadcast and demand-bound results retain their machine-checked proof materials; the additional arguments use mathematical proofs and exact finite certificates.",
     "authors": [
       {
         "name": "Timur Bakhodirkhodzhaev",
         "orcid": "0009-0009-0068-8582"
       }
     ],
-    "language": "en",
-    "abstract": "We study four local covering models on grid graphs. On the truncated square tiling we retain the exact unrestricted broadcast densities 1/2, 1/8, 1/6, and 1/16 for parameter pairs (2,2),(3,1),(3,2),(4,1), the rectangular radius formula and boundary estimates, and give a (3,3) construction of density 11/45. For exact-distance domination on the ordinary square grid we give the unrestricted distance-six value 5/101 by additive component compensation and finite exact checks. For disjunctive domination on Cartesian tori we derive a finite affine-residue formula and evaluate infinite families of widths and seam offsets. For integer-demand domination of path rectangles we give an active-face threshold law, an exact demand-two classification for both dimensions at least eleven, exact residue laws for 38 fixed rectangles at all demands at least three, and twelve all-length families. The general simultaneous dimension-and-demand classification and several unrestricted density questions remain open. The earlier broadcast and demand-bound results retain their machine-checked proof materials; the additional arguments use mathematical proofs and exact finite certificates.",
+    "discovery": {
+      "scholar": {
+        "landing_url_planned": "https://timurautomation.github.io/mathematical-proofs/grid-domination-parameters/",
+        "pdf_url_planned": "https://timurautomation.github.io/mathematical-proofs/grid-domination-parameters/Article.en.pdf"
+      }
+    },
+    "doi": "10.5281/zenodo.25259027",
     "keywords": [
       "broadcast domination",
       "exact-distance domination",
@@ -18,21 +22,11 @@
       "grid graphs",
       "density"
     ],
-    "msc": [
-      "05C69",
-      "05C12",
-      "05C63",
-      "05C72"
-    ],
-    "rights": {
-      "article": "CC-BY-4.0",
-      "original_software": "Apache-2.0"
-    },
+    "language": "en",
     "localized_metadata": {
       "en": {
-        "title": "Exact Densities and Domination Numbers on Grid Graphs",
-        "abstract": "We study four local covering models on grid graphs. On the truncated square tiling we retain the exact unrestricted broadcast densities 1/2, 1/8, 1/6, and 1/16 for parameter pairs (2,2),(3,1),(3,2),(4,1), the rectangular radius formula and boundary estimates, and give a (3,3) construction of density 11/45. For exact-distance domination on the ordinary square grid we give the unrestricted distance-six value 5/101 by additive component compensation and finite exact checks. For disjunctive domination on Cartesian tori we derive a finite affine-residue formula and evaluate infinite families of widths and seam offsets. For integer-demand domination of path rectangles we give an active-face threshold law, an exact demand-two classification for both dimensions at least eleven, exact residue laws for 38 fixed rectangles at all demands at least three, and twelve all-length families. The general simultaneous dimension-and-demand classification and several unrestricted density questions remain open. The earlier broadcast and demand-bound results retain their machine-checked proof materials; the additional arguments use mathematical proofs and exact finite certificates.",
-        "abstract_markdown": "We study four local covering models on grid graphs. On the truncated square tiling we retain the exact unrestricted broadcast densities 1/2, 1/8, 1/6, and 1/16 for parameter pairs (2,2),(3,1),(3,2),(4,1), the rectangular radius formula and boundary estimates, and give a (3,3) construction of density 11/45. For exact-distance domination on the ordinary square grid we give the unrestricted distance-six value 5/101 by additive component compensation and finite exact checks. For disjunctive domination on Cartesian tori we derive a finite affine-residue formula and evaluate infinite families of widths and seam offsets. For integer-demand domination of path rectangles we give an active-face threshold law, an exact demand-two classification for both dimensions at least eleven, exact residue laws for 38 fixed rectangles at all demands at least three, and twelve all-length families. The general simultaneous dimension-and-demand classification and several unrestricted density questions remain open. The earlier broadcast and demand-bound results retain their machine-checked proof materials; the additional arguments use mathematical proofs and exact finite certificates.",
+        "abstract": "We study four local covering models on grid graphs. On the truncated square tiling we retain the exact unrestricted broadcast densities 1/2, 1/8, 1/6, and 1/16 for parameter pairs (2,2),(3,1),(3,2),(4,1), the rectangular radius formula and boundary estimates, and give a (3,3) construction of density 11/45. For exact-distance domination on the ordinary square grid we give the unrestricted distance-six value 5/101 by additive component compensation and finite exact checks. For disjunctive domination on Cartesian tori we derive a finite affine-residue formula and evaluate infinite families of widths and seam offsets. For integer-demand domination of path rectangles we give an active-face threshold law, an exact demand-two classification for both dimensions at least eleven, exact residue laws for 38 fixed rectangles at all demands at least three, and twelve all-length families. Exact corner repair and signed collars of arbitrary admissible depth give new upper constructions. The general simultaneous dimension-and-demand classification and several unrestricted density questions remain open. The earlier broadcast and demand-bound results retain their machine-checked proof materials; the additional arguments use mathematical proofs and exact finite certificates.",
+        "abstract_markdown": "We study four local covering models on grid graphs. On the truncated square tiling we retain the exact unrestricted broadcast densities 1/2, 1/8, 1/6, and 1/16 for parameter pairs (2,2),(3,1),(3,2),(4,1), the rectangular radius formula and boundary estimates, and give a (3,3) construction of density 11/45. For exact-distance domination on the ordinary square grid we give the unrestricted distance-six value 5/101 by additive component compensation and finite exact checks. For disjunctive domination on Cartesian tori we derive a finite affine-residue formula and evaluate infinite families of widths and seam offsets. For integer-demand domination of path rectangles we give an active-face threshold law, an exact demand-two classification for both dimensions at least eleven, exact residue laws for 38 fixed rectangles at all demands at least three, and twelve all-length families. Exact corner repair and signed collars of arbitrary admissible depth give new upper constructions. The general simultaneous dimension-and-demand classification and several unrestricted density questions remain open. The earlier broadcast and demand-bound results retain their machine-checked proof materials; the additional arguments use mathematical proofs and exact finite certificates.",
         "keywords": [
           "broadcast domination",
           "exact-distance domination",
@@ -40,45 +34,51 @@
           "integer domination",
           "grid graphs",
           "density"
-        ]
+        ],
+        "title": "Exact Densities and Domination Numbers on Grid Graphs"
       }
     },
+    "manuscript_date": "2026-12-16",
+    "manuscript_date_type": "revision",
+    "mathematical_supplement": {
+      "language": "en",
+      "pages": 20,
+      "pdf": "Supplement.en.pdf",
+      "scope": "Earlier finite proof premises and exact residue tables; long-torus proof annex and width-fourteen lower; fixed-demand perimeter correction, exact corner repair and periodic signed collars.",
+      "tex": "Supplement.en.tex",
+      "title": "Technical Supplement to Exact Densities and Domination Numbers on Grid Graphs"
+    },
+    "msc": [
+      "05C69",
+      "05C12",
+      "05C63",
+      "05C72"
+    ],
+    "msc2020": [
+      "05C69",
+      "05C12",
+      "05C63",
+      "05C72"
+    ],
     "msc_primary": "05C69",
     "msc_secondary": [
       "05C12",
       "05C63",
       "05C72"
     ],
-    "manuscript_date": "2026-12-16",
-    "manuscript_date_type": "revision",
-    "pages": 25,
-    "version_delta": "Adds exact long-torus families, the fixed-demand perimeter correction, and joint corner repairs; the earlier proof archive is unchanged.",
-    "repository": "https://github.com/TimurAutomation/grid-domination-parameters",
+    "pages": 26,
     "previous_version": {
-      "version": "3.0.1",
       "doi": "10.5281/zenodo.25151798",
-      "url": "https://doi.org/10.5281/zenodo.25151798"
+      "url": "https://doi.org/10.5281/zenodo.25151798",
+      "version": "3.0.1"
     },
-    "mathematical_supplement": {
-      "title": "Technical Supplement to Exact Densities and Domination Numbers on Grid Graphs",
-      "language": "en",
-      "pdf": "Supplement.en.pdf",
-      "tex": "Supplement.en.tex",
-      "pages": 16,
-      "scope": "Earlier finite proof premises and exact residue tables; long-torus proof annex and exact local replays; fixed-demand perimeter and joint collar repair."
+    "repository": "https://github.com/TimurAutomation/grid-domination-parameters",
+    "rights": {
+      "article": "CC-BY-4.0",
+      "original_software": "Apache-2.0"
     },
-    "doi": "10.5281/zenodo.25259027",
-    "discovery": {
-      "scholar": {
-        "landing_url_planned": "https://timurautomation.github.io/mathematical-proofs/grid-domination-parameters/",
-        "pdf_url_planned": "https://timurautomation.github.io/mathematical-proofs/grid-domination-parameters/Article.en.pdf"
-      }
-    },
-    "msc2020": [
-      "05C69",
-      "05C12",
-      "05C63",
-      "05C72"
-    ]
+    "title": "Exact Densities and Domination Numbers on Grid Graphs",
+    "version": "4.0.0",
+    "version_delta": "Adds exact long-torus families, the width-fourteen lower bound, a fixed-demand perimeter correction, exact corner repair and signed collar upper families; the earlier proof archive is unchanged."
   }
 }

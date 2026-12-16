@@ -6,3 +6,7 @@ from their oneoff directory or with oneoff/ paths as shown. Python 3 and Rust ar
 The finite programs cover local sublemmas; the analytic argument gives their global scope.
 The earlier baseline archive belongs to version 3.0.1, DOI 10.5281/zenodo.25151798.
 Run the zero-slack boundary checker with the other long-torus replays; see the proof composition for the graph argument.
+
+The original-rectangle exact corner and signed collar checks are in signed-collar-proof/. Follow its README with standard-library Python 3.
+
+For the width-fourteen companion bound, run python3 width-fourteen-bridge-check.py. The xelatex article and supplement, and prior long-torus certificates, specify the analytic reductions and scope.
